@@ -9,17 +9,17 @@ const debate = await genOs.streamCouncil({
   span: '1883-2069 (186 years)',
   model: 'Gemini / Smart Era Vector RAG'
 });`,
-    description: 'Architected a full-stack MERN + AI generational intelligence platform uniting ChronoShift and CuspLab to explore 11 human generations across 186 years (1883–2069, from Lost Generation through Generation Delta). Features the ChronoShift 11-era live CSS design token & texture engine, a real-time SSE AI Debate Arena (Council of 11), Cross-Era Message Translator (1918 Telegraph to 2062 Shared Node), CuspLab 6D Behavioral DNA Profiler with SVG Radar charts and MongoDB $facet analytics, Policy Stress-Tester, and 2025–2069 Future Scenario Lab.',
-    shortDescription: 'Full-stack MERN + AI platform exploring 11 generations (1883–2069) with live 11-era theme switching, SSE AI debates, 6D DNA radar profiler & cross-era translator.',
-    technologies: ['React 19', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS 4', 'SSE Streaming', 'Gemini AI'],
+    description: 'Architected a full-stack MERN + AI generational & cultural platform exploring 11 human generations across 186 years (1883–2069, from Lost Generation through speculative Generation Delta). Features an instant birth-year finder with shareable deep links, scannable timeline & generation cards (defining events, tech, music, slang, values), cited Pew vs. McCrindle boundaries, accessible Light/Dark era accents, offline Service Worker support, plus interactive Mindset Quiz, Generational Roundtable (SSE), Tone Shift Translator, Policy Message Check, and 2025–2069 Future Simulator.',
+    shortDescription: 'Full-stack MERN + AI guide to 11 generations (1883–2069) featuring instant birth-year finder, events/tech/music/slang cards, cited Pew/McCrindle boundaries & offline PWA.',
+    technologies: ['React 19', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS 4', 'SSE Streaming', 'PWA Offline'],
     features: [
-      'ChronoShift 11-Era UI Engine dynamically switching CSS tokens, fonts & textures (1890s broadsheet to 2065 holographic HUD)',
-      'Chrono-Explorer & Pew/McCrindle cusp overlap classifier across 186 years (1883–2069) with semantic vector search',
-      'Council of 11 real-time Server-Sent Events (SSE) AI Debate Arena with moderator bridge synthesis & upvotes',
-      'Cross-Era Message Translator converting pitches into era-native formats (1918 Telegraph, 1997 Email, 2062 Node)',
-      'CuspLab 8-scenario Behavioral DNA Profiler with SVG Radar Charts & live MongoDB $facet analytics',
-      'Message & Policy Stress-Tester plus 2025–2069 Future Scenario Lab for Gen Beta, Gamma & Delta cohorts',
-      'Express REST APIs secured with Zod validation, JWT + bcryptjs, Helmet, Rate Limiting & hybrid Gemini/RAG fallback'
+      'Instant Birth-Year Finder (1883–2069) with shareable URLs & Pew/McCrindle cusp boundary notes',
+      'Scannable horizontal timeline & 11 generation cards covering events, tech, music, slang & values',
+      'Explicit speculative warnings for 2025–2069 projections plus cited Pew, McCrindle & Census sources',
+      'WCAG AA high-contrast Light/Dark modes, 2-font clean typography & offline Service Worker caching',
+      'Interactive Mindset Quiz with SVG Radar chart, Generational Roundtable (SSE) & Cross-Era Tone Shift',
+      'Message & Policy Stress-Tester plus 2025–2069 Future Scenario Simulator',
+      'Express + MongoDB REST APIs with Zod validation, Helmet, Rate Limiting & zero-login static fallback'
     ],
     github: 'https://github.com/MeetAj369/GenOS',
     liveDemo: 'https://meetaj369.github.io/GenOS/',
