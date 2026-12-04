@@ -36,7 +36,6 @@ const Footer = () => {
                 alt="Meet Chauhan Logo"
                 className={`${styles.footerLogoImg} ${styles.footerLogoLight}`}
               />
-              <div className={styles.name}>Meet Chauhan</div>
             </button>
             <p className={styles.tagline}>
               Full Stack &amp; Frontend Developer crafting scalable web applications and intelligent systems.

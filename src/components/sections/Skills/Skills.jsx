@@ -125,10 +125,18 @@ const Skills = () => {
                             alt={`${skill.name} icon`} 
                             className={styles.chipIconImg} 
                             loading="lazy"
+                            onError={(e) => {
+                              e.target.style.display = 'none';
+                              if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'inline';
+                            }}
                           />
-                        ) : (
-                          <span className={styles.chipIconText}>{skill.icon || '⚡'}</span>
-                        )}
+                        ) : null}
+                        <span
+                          className={styles.chipIconText}
+                          style={skill.icon && skill.icon.startsWith('http') ? { display: 'none' } : undefined}
+                        >
+                          {skill.icon && !skill.icon.startsWith('http') ? skill.icon : '⚡'}
+                        </span>
                       </div>
                       <span className={styles.chipName}>{skill.name}</span>
                       <span className={styles.chipLevel}>{skill.level}%</span>

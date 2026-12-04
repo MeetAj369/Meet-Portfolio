@@ -152,8 +152,6 @@ button.footerContactItem:hover {
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-specular);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -224,7 +222,14 @@ button.footerContactItem:hover {
     flex-direction: column;
   }
 
-  .footerLinks {
+  .footerLinksCol .footerLinks {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 10px 30px;
+  }
+
+  .footerContactCol .footerLinks {
     align-items: center;
   }
 

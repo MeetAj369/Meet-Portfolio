@@ -67,8 +67,8 @@ export const skillCategories = [
     name: 'AI & Workflows',
     icon: 'Brain',
     skills: [
-      { name: 'Claude AI', level: 98, icon: 'https://cdn.simpleicons.org/anthropic/CC9B7A' },
-      { name: 'ChatGPT / LLMs', level: 98, icon: 'https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg' },
+      { name: 'Claude AI', level: 98, icon: '🧠' },
+      { name: 'ChatGPT / LLMs', level: 98, icon: '🤖' },
       { name: 'Machine Learning', level: 85, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg' },
       { name: 'Data Science', level: 82, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg' }
     ]
@@ -78,10 +78,10 @@ export const skillCategories = [
     name: 'Soft Skills',
     icon: 'Sparkles',
     skills: [
-      { name: 'Problem Solving', level: 95, icon: 'https://cdn.simpleicons.org/leetcode/FFA116' },
+      { name: 'Problem Solving', level: 95, icon: '🧩' },
       { name: 'Analytical Thinking', level: 92, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chrome/chrome-original.svg' },
-      { name: 'Team Collaboration', level: 90, icon: 'https://cdn.simpleicons.org/slack/4A154B' },
-      { name: 'Clean Code Practices', level: 92, icon: 'https://cdn.simpleicons.org/githubcopilot/6366f1' }
+      { name: 'Team Collaboration', level: 90, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg' },
+      { name: 'Clean Code Practices', level: 92, icon: '✨' }
     ]
   }
 ];

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { Eye, Download, FileText, Briefcase, GraduationCap, Award, ExternalLink, X } from 'lucide-react';
 import { useScrollReveal } from '../../../hooks/useScrollReveal';
 import styles from './Resume.module.css';
@@ -6,10 +7,10 @@ import styles from './Resume.module.css';
 const RESUME_URL = '/Meet-Portfolio/uploads/Meet_Chauhan_Resume.pdf';
 
 const highlights = [
-  { icon: Briefcase, label: 'Full Stack', desc: 'ReactJS / NodeJS / Python' },
+  { icon: Briefcase, label: 'Full Stack', desc: 'MERN, Next.js & Python' },
   { icon: GraduationCap, label: 'BCA (8.73)', desc: 'Charutar Vidya Mandal Univ' },
-  { icon: Award, label: '5+ Core', desc: 'AI, ML & Web Certs' },
-  { icon: FileText, label: 'TechSprint', desc: 'Hackathon & Enterprise Apps' },
+  { icon: Award, label: '8+ Certs', desc: 'AI, ML, SQL & Web Certs' },
+  { icon: FileText, label: '7+ Flagships', desc: 'GenOS, CareerSync & POS' },
 ];
 
 const Resume = () => {
@@ -80,8 +81,8 @@ const Resume = () => {
         </div>
       </div>
 
-      {/* In-Page Interactive PDF Viewer Modal */}
-      {showModal && (
+      {/* In-Page Interactive PDF Viewer Modal via Portal cleanly above AI Orb & Navbar */}
+      {showModal && createPortal(
         <div 
           className={styles.modalBackdrop} 
           onClick={() => setShowModal(false)}
@@ -141,7 +142,8 @@ const Resume = () => {
               />
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </section>
   );

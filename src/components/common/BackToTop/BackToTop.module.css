@@ -43,9 +43,9 @@
 
 @media (max-width: 768px) {
   .backToTop {
-    bottom: 72px;
-    right: 18px;
-    width: 38px;
-    height: 38px;
+    bottom: max(20px, env(safe-area-inset-bottom, 20px));
+    right: 74px;
+    width: 42px;
+    height: 42px;
   }
 }
