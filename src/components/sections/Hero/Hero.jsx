@@ -1,95 +1,23 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useRef } from 'react';
 import {
   Mail,
   ChevronDown,
-  ChevronLeft,
-  ChevronRight,
   Download,
   ArrowRight,
-  ArrowUpRight,
   Code2,
   Terminal,
   Sparkles,
   Database,
-  Cpu,
-  ShoppingCart,
-  Wallet,
-  Award,
+  Rocket,
   GraduationCap,
-  ShieldCheck,
-  Rocket
+  Award,
+  ShieldCheck
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from '../../common/Icons/BrandIcons';
 import styles from './Hero.module.css';
 import { personalInfo } from '../../../data/personalInfo';
 import { useTypewriter } from '../../../hooks/useTypewriter';
 import { scrollToSection } from '../../../utils/helpers';
-
-const SHOWCASE_SLIDES = [
-  {
-    id: 'genos',
-    badge: 'LIVE MERN + AI FLAGSHIP',
-    title: 'GenOS — Generational Intelligence OS',
-    metric: '1883–2069 • 11-Era Live Theme Engine • SSE AI Council & MongoDB',
-    accent: '#7c8cff',
-    icons: [
-      { label: 'React 19', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
-      { label: 'Node.js', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg' },
-      { label: 'Express', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg' },
-      { label: 'MongoDB', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg' },
-      { label: 'Tailwind CSS', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg' }
-    ],
-    ctaLabel: 'Explore GenOS',
-    target: 'projects'
-  },
-  {
-    id: 'careersync',
-    badge: 'HACKATHON FLAGSHIP',
-    title: 'CareerSync — AI Career Platform',
-    metric: '49+ Career Paths • Next.js 16 + FastAPI + PostgreSQL (18 Tables)',
-    accent: '#6366f1',
-    icons: [
-      { label: 'Next.js', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg' },
-      { label: 'React 19', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
-      { label: 'Python', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg' },
-      { label: 'FastAPI', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg' },
-      { label: 'PostgreSQL', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg' }
-    ],
-    ctaLabel: 'Explore Project',
-    target: 'projects'
-  },
-  {
-    id: 'techpulse',
-    badge: 'ENTERPRISE SYSTEM',
-    title: 'HP TechPulse — Asset Intelligence',
-    metric: 'Digital QR Passports • 0–100 Health Engine • 14-Table MySQL',
-    accent: '#22d3ee',
-    icons: [
-      { label: 'PHP', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg' },
-      { label: 'MySQL', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg' },
-      { label: 'JavaScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
-      { label: 'HTML5', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg' },
-      { label: 'CSS3', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg' }
-    ],
-    ctaLabel: 'View Architecture',
-    target: 'projects'
-  },
-  {
-    id: 'mobilestore',
-    badge: 'E-COMMERCE & POS',
-    title: 'HP Mobile Store — Retail Portal',
-    metric: '25+ Flagship Devices • Express POS Checkout • Automated GST PDF',
-    accent: '#a855f7',
-    icons: [
-      { label: 'PHP', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg' },
-      { label: 'MySQL', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg' },
-      { label: 'JavaScript', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
-      { label: 'CSS3', src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg' }
-    ],
-    ctaLabel: 'See Live Demo',
-    target: 'projects'
-  }
-];
 
 const MARQUEE_ITEMS = [
   { icon: Sparkles, label: 'GenOS Live (MERN + AI)' },
@@ -104,53 +32,7 @@ const MARQUEE_ITEMS = [
 
 const Hero = () => {
   const { text } = useTypewriter(personalInfo.roles, { typeSpeed: 80, deleteSpeed: 40, delaySpeed: 1800 });
-  const [slideIdx, setSlideIdx] = useState(0);
-  const [slideDir, setSlideDir] = useState('next');
-  const [isPaused, setIsPaused] = useState(false);
-  const touchStartX = useRef(null);
   const photoCardRef = useRef(null);
-
-  const goNext = () => {
-    setSlideDir('next');
-    setSlideIdx((prev) => (prev + 1) % SHOWCASE_SLIDES.length);
-  };
-
-  const goPrev = () => {
-    setSlideDir('prev');
-    setSlideIdx((prev) => (prev - 1 + SHOWCASE_SLIDES.length) % SHOWCASE_SLIDES.length);
-  };
-
-  const goToSlide = (idx) => {
-    if (idx === slideIdx) return;
-    setSlideDir(idx > slideIdx ? 'next' : 'prev');
-    setSlideIdx(idx);
-  };
-
-  useEffect(() => {
-    if (isPaused) return;
-    const timer = setInterval(() => {
-      setSlideDir('next');
-      setSlideIdx((prev) => (prev + 1) % SHOWCASE_SLIDES.length);
-    }, 4500);
-    return () => clearInterval(timer);
-  }, [isPaused]);
-
-  const handleTouchStart = (e) => {
-    touchStartX.current = e.touches[0].clientX;
-    setIsPaused(true);
-  };
-
-  const handleTouchEnd = (e) => {
-    if (touchStartX.current !== null) {
-      const diff = touchStartX.current - e.changedTouches[0].clientX;
-      if (Math.abs(diff) > 40) {
-        if (diff > 0) goNext();
-        else goPrev();
-      }
-      touchStartX.current = null;
-    }
-    setIsPaused(false);
-  };
 
   const handlePhotoTilt = (e) => {
     if (typeof window !== 'undefined' && window.matchMedia && !window.matchMedia('(hover: hover)').matches) {
@@ -161,7 +43,7 @@ const Hero = () => {
     const rect = card.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width - 0.5;
     const y = (e.clientY - rect.top) / rect.height - 0.5;
-    card.style.transform = `perspective(900px) rotateY(${(x * 10).toFixed(2)}deg) rotateX(${(-y * 10).toFixed(2)}deg) translateY(-4px)`;
+    card.style.transform = `perspective(900px) rotateY(${(x * 8).toFixed(2)}deg) rotateX(${(-y * 8).toFixed(2)}deg) translateY(-4px)`;
   };
 
   const resetPhotoTilt = () => {
@@ -170,53 +52,49 @@ const Hero = () => {
     }
   };
 
-  const activeSlide = SHOWCASE_SLIDES[slideIdx];
-
   return (
     <section id="hero" className={styles.hero} aria-label="Introduction">
       <div className={`container ${styles.grid}`}>
         {/* LEFT */}
         <div className={styles.left}>
-          <div className={styles.mobileHeaderRow}>
-            <div className={styles.mobileAvatarWrap}>
-              <picture>
-                <source srcSet="/Meet-Portfolio/uploads/Photo.webp" type="image/webp" />
-                <img
-                  src="/Meet-Portfolio/uploads/Photo.png"
-                  alt="Meet Chauhan"
-                  className={styles.mobileAvatarImg}
-                  width="64"
-                  height="64"
-                  loading="eager"
-                />
-              </picture>
-            </div>
-            <div className={`${styles.badge} ${styles.heroReveal}`} style={{ animationDelay: '0.03s' }}>
-              <span className={styles.dot} />
-              Available for Full-Stack &amp; AI Roles
-            </div>
+          <div className={`${styles.badge} ${styles.heroReveal}`} style={{ animationDelay: '0.03s' }}>
+            <span className={styles.dot} />
+            Available for opportunities
           </div>
 
-          <p className={`${styles.greeting} ${styles.heroReveal}`} style={{ animationDelay: '0.06s' }}>
+          <p className={`${styles.greeting} ${styles.heroReveal}`} style={{ animationDelay: '0.07s' }}>
             Hi there, I'm
           </p>
-          <h1 className={`${styles.name} ${styles.heroReveal}`} style={{ animationDelay: '0.1s' }}>
+          <h1 className={`${styles.name} ${styles.heroReveal}`} style={{ animationDelay: '0.11s' }}>
             <span className="gradient-text-animated">Meet</span>{' '}Chauhan
           </h1>
 
-          <div className={`${styles.typeRow} ${styles.heroReveal}`} style={{ animationDelay: '0.14s' }}>
+          <div className={`${styles.typeRow} ${styles.heroReveal}`} style={{ animationDelay: '0.15s' }}>
             <span className={styles.typePre}>I'm a </span>
             <span className={styles.typeText}>{text}</span>
             <span className={styles.typeCursor} aria-hidden="true">|</span>
           </div>
 
-          <p className={`${styles.bio} ${styles.heroReveal}`} style={{ animationDelay: '0.18s' }}>
-            Full Stack &amp; AI Developer crafting scalable <strong>MERN, React 19, Next.js 16 &amp; Python FastAPI</strong> applications. BCA Honors (<strong>8.73 CGPA</strong>) at Charutar Vidya Mandal University.
+          <p className={`${styles.bio} ${styles.heroReveal}`} style={{ animationDelay: '0.19s' }}>
+            Full Stack &amp; Frontend Developer passionate about building high-performance
+            web applications, enterprise platforms, and AI-powered systems. BCA undergraduate
+            (<strong>CGPA: 8.73</strong>) at Charutar Vidya Mandal University, Anand, Gujarat.
           </p>
 
-          <div className={`${styles.cta} ${styles.heroReveal}`} style={{ animationDelay: '0.22s' }}>
+          {/* Recruiter Context Banner */}
+          <div className={`${styles.currentlyBanner} ${styles.heroReveal}`} style={{ animationDelay: '0.23s' }}>
+            <div className={styles.currentlyHeader}>
+              <span className={styles.currentlyPulse} />
+              <span className={styles.currentlyTag}>CURRENT FOCUS</span>
+            </div>
+            <p className={styles.currentlyText}>
+              Shipping full-stack AI platforms like <strong>GenOS</strong> &amp; <strong>CareerSync</strong>, strengthening <strong>MERN, ReactJS, Next.js 16 &amp; Python FastAPI</strong>, and open for <strong>Job opportunities</strong>.
+            </p>
+          </div>
+
+          <div className={`${styles.cta} ${styles.heroReveal}`} style={{ animationDelay: '0.27s' }}>
             <button className={styles.btnPrimary} onClick={() => scrollToSection('projects', { transition: true })}>
-              <span>Explore Projects</span>
+              <span>View Projects</span>
               <ArrowRight size={17} className={styles.btnArrow} />
             </button>
             <div className={styles.secondaryActionsRow}>
@@ -229,7 +107,7 @@ const Hero = () => {
             </div>
           </div>
 
-          <div className={`${styles.socials} ${styles.heroReveal}`} style={{ animationDelay: '0.26s' }}>
+          <div className={`${styles.socials} ${styles.heroReveal}`} style={{ animationDelay: '0.31s' }}>
             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="LinkedIn">
               <LinkedinIcon size={19} />
             </a>
@@ -254,10 +132,10 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* RIGHT: INTERACTIVE 3D PORTRAIT + SWIPEABLE SPOTLIGHT CAROUSEL */}
+        {/* RIGHT: COMPLETE FULL PORTRAIT SHOWCASE (DESKTOP + MOBILE) */}
         <div className={styles.right}>
           <div className={styles.showcaseWrap}>
-            {/* Portrait Card on Desktop with 3D tilt */}
+            {/* Complete Framed Portrait Card */}
             <div
               ref={photoCardRef}
               className={styles.photoCard}
@@ -293,99 +171,36 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* Live Role Status Pill */}
+            {/* Status Pill Cleanly Below Portrait */}
             <div className={styles.statusBadge}>
               <span className={styles.statusDot} />
-              <span className={styles.statusText}>Full Stack Developer • Open to Work</span>
+              <span className={styles.statusText}>Full Stack Developer</span>
             </div>
 
-            {/* Interactive Swipeable Spotlight Carousel Deck */}
-            <div
-              className={styles.deckContainer}
-              onMouseEnter={() => setIsPaused(true)}
-              onMouseLeave={() => setIsPaused(false)}
-              onTouchStart={handleTouchStart}
-              onTouchEnd={handleTouchEnd}
-              aria-label="Interactive Project & Stack Showcase Carousel"
-            >
-              <div className={styles.deckCard}>
-                <div
-                  key={`${activeSlide.id}-${slideIdx}`}
-                  className={`${styles.deckSlide} ${slideDir === 'next' ? styles.slideEnterNext : styles.slideEnterPrev}`}
-                >
-                  <div className={styles.deckTopRow}>
-                    <span className={styles.deckEyebrow}>{activeSlide.badge}</span>
-                    <span className={styles.deckCounter}>
-                      0{slideIdx + 1} / 0{SHOWCASE_SLIDES.length}
-                    </span>
-                  </div>
-
-                  <h3 className={styles.deckTitle}>{activeSlide.title}</h3>
-                  <p className={styles.deckMetric}>{activeSlide.metric}</p>
-
-                  <div className={styles.deckStackSection}>
-                    <span className={styles.deckStackLabel}>CORE ARCHITECTURE</span>
-                    <div className={styles.deckIconsRow}>
-                      {activeSlide.icons.map((ic, idx) => (
-                        <div key={idx} className={styles.deckIconCircle} title={ic.label}>
-                          <img src={ic.src} alt={ic.label} className={styles.deckIconImg} loading="lazy" />
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className={styles.deckFooter}>
-                    <button
-                      type="button"
-                      className={styles.deckExploreBtn}
-                      onClick={() => scrollToSection(activeSlide.target, { transition: true })}
-                    >
-                      <span>{activeSlide.ctaLabel}</span>
-                      <ArrowUpRight size={14} />
-                    </button>
-
-                    <div className={styles.deckArrows}>
-                      <button
-                        type="button"
-                        onClick={goPrev}
-                        className={styles.deckArrowBtn}
-                        aria-label="Previous highlight"
-                      >
-                        <ChevronLeft size={16} />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={goNext}
-                        className={styles.deckArrowBtn}
-                        aria-label="Next highlight"
-                      >
-                        <ChevronRight size={16} />
-                      </button>
-                    </div>
-                  </div>
-                </div>
+            {/* Clean 2x2 Tech Pill Grid Below Portrait */}
+            <div className={styles.techPillGrid}>
+              <div className={styles.techPill}>
+                <Code2 size={15} className={styles.pillIcon} />
+                <span>React &amp; Next.js</span>
               </div>
-
-              {/* Expanding Pill Pagination Dots */}
-              <div className={styles.deckDots} role="tablist" aria-label="Carousel Slides">
-                {SHOWCASE_SLIDES.map((s, idx) => (
-                  <button
-                    key={s.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={idx === slideIdx}
-                    aria-label={`View ${s.title}`}
-                    className={`${styles.deckDot} ${idx === slideIdx ? styles.deckDotActive : ''}`}
-                    onClick={() => goToSlide(idx)}
-                  />
-                ))}
+              <div className={styles.techPill}>
+                <Terminal size={15} className={styles.pillIcon} />
+                <span>Python &amp; FastAPI</span>
+              </div>
+              <div className={styles.techPill}>
+                <Sparkles size={15} className={styles.pillIcon} />
+                <span>GenOS &amp; AI</span>
+              </div>
+              <div className={styles.techPill}>
+                <Database size={15} className={styles.pillIcon} />
+                <span>MERN &amp; SQL</span>
               </div>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Smooth Infinite Tech & Credential Marquee Strip */}
+      {/* Smooth Running Tech & Credential Marquee Strip */}
       <div className={styles.marqueeOuter} aria-label="Key Credentials & Tech Highlights">
         <div className={styles.marqueeTrack}>
           {[0, 1].map((dup) => (
@@ -411,7 +226,7 @@ const Hero = () => {
         className={styles.scrollDown}
         aria-label="Scroll down to About section"
       >
-        <ChevronDown size={24} />
+        <ChevronDown size={26} />
       </button>
     </section>
   );
