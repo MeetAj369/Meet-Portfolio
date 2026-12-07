@@ -27,14 +27,20 @@ const Footer = () => {
           <div className={styles.footerBrand}>
             <button onClick={() => scrollToSection('hero')} className={styles.footerLogoWrap} aria-label="Go to Home" style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}>
               <img
-                src="/Meet-Portfolio/uploads/logo-dark.png"
+                src="/Meet-Portfolio/uploads/logo-dark.webp"
                 alt="Meet Chauhan Logo"
                 className={`${styles.footerLogoImg} ${styles.footerLogoDark}`}
+                width="124"
+                height="34"
+                decoding="async"
               />
               <img
-                src="/Meet-Portfolio/uploads/logo-light.png"
+                src="/Meet-Portfolio/uploads/logo-light.webp"
                 alt="Meet Chauhan Logo"
                 className={`${styles.footerLogoImg} ${styles.footerLogoLight}`}
+                width="124"
+                height="34"
+                decoding="async"
               />
             </button>
             <p className={styles.tagline}>
@@ -56,7 +62,7 @@ const Footer = () => {
 
           {/* Quick Links Column */}
           <div className={styles.footerLinksCol}>
-            <h4 className={styles.footerTitle}>Quick Links</h4>
+            <h2 className={styles.footerTitle}>Quick Links</h2>
             <div className={styles.footerLinks}>
               <button onClick={() => scrollToSection('hero')} className={styles.footerLink}>Home</button>
               <button onClick={() => scrollToSection('about')} className={styles.footerLink}>About</button>
@@ -72,14 +78,14 @@ const Footer = () => {
 
           {/* Contact Column */}
           <div className={styles.footerContactCol}>
-            <h4 className={styles.footerTitle}>Contact</h4>
+            <h2 className={styles.footerTitle}>Contact</h2>
             <div className={styles.footerLinks}>
               <a
                 href={`mailto:${personalInfo.email}?subject=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`}
                 className={styles.footerContactItem}
                 onClick={handleEmailCopy}
                 title="Click to email Meet Chauhan"
-                aria-label="Send email to Meet Chauhan"
+                aria-label={`Email ${personalInfo.email}`}
               >
                 <Mail size={16} />
                 <span>{personalInfo.email}</span>

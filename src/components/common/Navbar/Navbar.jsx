@@ -123,14 +123,20 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
       <div className={`container ${styles.inner}`}>
         <button className={styles.logo} onClick={() => handleNav('hero')} aria-label="Go to top">
           <img
-            src="/Meet-Portfolio/uploads/logo-dark.png"
+            src="/Meet-Portfolio/uploads/logo-dark.webp"
             alt="Meet Chauhan Logo"
             className={`${styles.logoImage} ${styles.logoDark}`}
+            width="124"
+            height="34"
+            decoding="async"
           />
           <img
-            src="/Meet-Portfolio/uploads/logo-light.png"
+            src="/Meet-Portfolio/uploads/logo-light.webp"
             alt="Meet Chauhan Logo"
             className={`${styles.logoImage} ${styles.logoLight}`}
+            width="124"
+            height="34"
+            decoding="async"
           />
         </button>
 
@@ -180,14 +186,20 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
                 aria-label="Go to Home"
               >
                 <img
-                  src="/Meet-Portfolio/uploads/logo-dark.png"
+                  src="/Meet-Portfolio/uploads/logo-dark.webp"
                   alt="Meet Chauhan Logo"
                   className={`${styles.logoImage} ${styles.logoDark}`}
+                  width="124"
+                  height="34"
+                  decoding="async"
                 />
                 <img
-                  src="/Meet-Portfolio/uploads/logo-light.png"
+                  src="/Meet-Portfolio/uploads/logo-light.webp"
                   alt="Meet Chauhan Logo"
                   className={`${styles.logoImage} ${styles.logoLight}`}
+                  width="124"
+                  height="34"
+                  decoding="async"
                 />
               </button>
 

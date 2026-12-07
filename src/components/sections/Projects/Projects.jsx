@@ -12,6 +12,7 @@ const Projects = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedProject, setSelectedProject] = useState(null);
+  const [showAllProjects, setShowAllProjects] = useState(false);
   const revealRef = useScrollReveal({ children: true });
 
   const categories = useMemo(() => {
@@ -31,6 +32,10 @@ const Projects = () => {
       return matchesCategory && (inTitle || inDesc || inTech);
     });
   }, [activeFilter, searchQuery]);
+
+  const isDefaultView = activeFilter === 'All' && !searchQuery.trim();
+  const visibleProjects = isDefaultView && !showAllProjects ? filteredProjects.slice(0, 3) : filteredProjects;
+  const hasMoreProjects = isDefaultView && filteredProjects.length > 3;
 
   return (
     <section id="projects" className={styles.section} ref={revealRef}>
@@ -77,8 +82,9 @@ const Projects = () => {
             </button>
           </div>
         ) : (
-          <div key={activeFilter} className={styles.projectsGrid}>
-            {filteredProjects.map((project, index) => (
+          <>
+            <div key={`${activeFilter}-${showAllProjects}`} className={styles.projectsGrid}>
+              {visibleProjects.map((project, index) => (
               <div 
                 key={project.id || index} 
                 className={`${styles.projectCard} spotlight-surface`}
@@ -107,7 +113,10 @@ const Projects = () => {
                       src={project.image} 
                       alt={project.title} 
                       className={styles.cardImg}
+                      width="960"
+                      height="540"
                       loading="lazy"
+                      decoding="async"
                     />
                     <div className={styles.cardImgOverlay}>
                       <div className={styles.overlayAction}>
@@ -180,8 +189,22 @@ const Projects = () => {
                   </div>
                 </div>
               </div>
-            ))}
-          </div>
+              ))}
+            </div>
+            {hasMoreProjects && (
+              <div className={styles.showMoreWrap}>
+                <button
+                  type="button"
+                  onClick={() => setShowAllProjects((prev) => !prev)}
+                  className={styles.showMoreBtn}
+                >
+                  {showAllProjects
+                    ? 'Show Flagship 3 Only'
+                    : `Show All ${filteredProjects.length} Projects (${filteredProjects.length - 3} More)`}
+                </button>
+              </div>
+            )}
+          </>
         )}
 
         <Modal isOpen={!!selectedProject} onClose={() => setSelectedProject(null)}>
@@ -202,6 +225,9 @@ const Projects = () => {
                     src={selectedProject.image} 
                     alt={selectedProject.title} 
                     className={styles.modalImage} 
+                    width="960"
+                    height="540"
+                    decoding="async"
                   />
                 </div>
               )}

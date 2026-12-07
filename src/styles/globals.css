@@ -59,11 +59,12 @@ ul, ol { list-style: none; }
   --bg-card-hover: rgba(18, 30, 58, 0.8);
   --bg-elevated: rgba(16, 27, 52, 0.78);
   --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-tertiary: #64748b;
-  --text-muted: #475569;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --text-muted: #94a3b8;
   --accent-primary: #6366f1;
   --accent-primary-hover: #818cf8;
+  --accent-text: #818cf8;
   --accent-secondary: #22d3ee;
   --accent-tertiary: #a855f7;
   --accent-gradient: linear-gradient(135deg, #6366f1 0%, #22d3ee 100%);
@@ -107,7 +108,7 @@ ul, ol { list-style: none; }
   --radius-lg: 22px;
   --radius-xl: 30px;
   --radius-full: 9999px;
-  --section-padding: 46px 0;
+  --section-padding: 36px 0;
   --container-max: 1320px;
   --container-padding: 0 32px;
   --t-fast: 0.15s ease;
@@ -136,11 +137,12 @@ ul, ol { list-style: none; }
   --bg-card-hover: rgba(255, 255, 255, 0.92);
   --bg-elevated: rgba(255, 255, 255, 0.88);
   --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-tertiary: #64748b;
-  --text-muted: #94a3b8;
+  --text-secondary: #334155;
+  --text-tertiary: #475569;
+  --text-muted: #475569;
   --accent-primary: #4f46e5;
   --accent-primary-hover: #6366f1;
+  --accent-text: #4338ca;
   
   /* Liquid Glass Light Tokens - Fast Composited Surfaces */
   --glass-bg: rgba(255, 255, 255, 0.94);
@@ -496,7 +498,7 @@ ul, ol { list-style: none; }
   gap: 6px;
   background: rgba(99, 102, 241, 0.1);
   border: 1px solid rgba(99, 102, 241, 0.25);
-  color: var(--accent-primary);
+  color: var(--accent-text);
   padding: 4px 14px;
   border-radius: var(--radius-full);
   font-size: 0.78rem;
@@ -546,4 +548,11 @@ ul, ol { list-style: none; }
     padding-left: env(safe-area-inset-left, 0px);
     padding-right: env(safe-area-inset-right, 0px);
   }
+}
+
+/* Defer layout & paint cost of offscreen sections below the fold for faster mobile TBT & LCP */
+main > section:not(#hero),
+footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 620px;
 }

@@ -411,7 +411,7 @@
 
   .tabs {
     gap: 8px;
-    margin-bottom: 24px;
+    margin-bottom: 18px;
     justify-content: center;
   }
 
@@ -429,7 +429,7 @@
   }
 
   .skills {
-    padding: calc(var(--section-padding) * 0.7) 0;
+    padding: 24px 0;
   }
 
   .bentoCard {

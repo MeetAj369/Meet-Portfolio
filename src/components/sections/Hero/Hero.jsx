@@ -146,7 +146,7 @@ const Hero = () => {
                 <picture>
                   <source srcSet="/Meet-Portfolio/uploads/Photo.webp" type="image/webp" />
                   <img
-                    src="/Meet-Portfolio/uploads/Photo.png"
+                    src="/Meet-Portfolio/uploads/photo.jpg"
                     alt="Meet Chauhan — Full Stack & Frontend Developer"
                     className={styles.photo}
                     width="380"
@@ -155,13 +155,8 @@ const Hero = () => {
                     fetchPriority="high"
                     decoding="async"
                     onError={(e) => {
-                      if (!e.target.dataset.triedJpg) {
-                        e.target.dataset.triedJpg = 'true';
-                        e.target.src = '/Meet-Portfolio/uploads/photo.jpg';
-                      } else {
-                        e.target.style.display = 'none';
-                        if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'flex';
-                      }
+                      e.target.style.display = 'none';
+                      if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'flex';
                     }}
                   />
                 </picture>

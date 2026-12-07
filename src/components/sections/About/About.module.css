@@ -510,13 +510,13 @@
 }
 
 .termIcon {
-  color: var(--accent-primary);
+  color: var(--accent-text);
 }
 
 .termTag {
   font-size: 0.7rem;
   background: rgba(99, 102, 241, 0.15);
-  color: var(--accent-primary);
+  color: var(--accent-text);
   padding: 2px 8px;
   border-radius: var(--radius-full);
   font-weight: 600;
@@ -661,7 +661,7 @@
 .year {
   display: block;
   font-weight: 700;
-  color: var(--accent-primary);
+  color: var(--accent-text);
   margin-bottom: 4px;
 }
 

@@ -47,7 +47,7 @@ const Resume = () => {
               <button 
                 onClick={() => setShowModal(true)} 
                 className={styles.btnPrimary} 
-                aria-label="Preview Resume in Page"
+                aria-label="Preview in Page"
               >
                 <Eye size={19} /> Preview in Page
               </button>
@@ -56,7 +56,7 @@ const Resume = () => {
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className={styles.btnOutline} 
-                aria-label="Open Resume in New Tab"
+                aria-label="New Tab — Open Resume PDF"
               >
                 <ExternalLink size={18} /> New Tab
               </a>
@@ -64,7 +64,7 @@ const Resume = () => {
                 href={RESUME_URL} 
                 download="Meet_Chauhan_Resume.pdf" 
                 className={styles.btnOutline} 
-                aria-label="Download Resume PDF"
+                aria-label="Download PDF — Meet Chauhan Resume"
               >
                 <Download size={18} /> Download PDF
               </a>

@@ -426,8 +426,8 @@ const renderFormattedText = (text) => {
   });
 };
 
-const AIAssistant = () => {
-  const [isOpen, setIsOpen] = useState(false);
+const AIAssistant = ({ initialOpen = false }) => {
+  const [isOpen, setIsOpen] = useState(initialOpen);
   const [messages, setMessages] = useState([
     {
       id: 1,
@@ -844,7 +844,7 @@ const AIAssistant = () => {
           className={styles.fabBtn}
           onClick={() => setIsOpen(true)}
           title="Ask Meet's AI Anything"
-          aria-label="Open Meet's AI Assistant"
+          aria-label="Ask Meet's AI Assistant"
         >
           <div className={styles.fabIconWrap}>
             <Bot size={20} className={styles.botIcon} />

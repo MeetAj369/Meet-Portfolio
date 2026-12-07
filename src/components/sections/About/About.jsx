@@ -101,7 +101,7 @@ const About = () => {
                       <div className={styles.strengthIconWrap}>
                         <IconComponent size={18} />
                       </div>
-                      <h4 className={styles.strengthTitle}>{item.title}</h4>
+                      <h3 className={styles.strengthTitle}>{item.title}</h3>
                     </div>
                     <p className={styles.strengthDesc}>{item.description}</p>
                   </div>
@@ -147,7 +147,6 @@ const About = () => {
                 }}
                 style={{ textAlign: 'left', cursor: 'pointer', fontFamily: 'inherit', width: '100%' }}
                 title="Click to compose in Gmail (copies address to clipboard)"
-                aria-label="Email Meet Chauhan"
               >
                 <div className={styles.iconWrapper}><Mail className={styles.icon} /></div>
                 <span className={styles.label}>Email</span>

@@ -19,16 +19,34 @@ const Contact = () => {
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [draftCopied, setDraftCopied] = useState(false);
   const [lastEmailDetails, setLastEmailDetails] = useState(null);
 
   const linkedinLink = socialLinks.find(s => s.name === 'LinkedIn') || { url: 'https://www.linkedin.com/in/meetaj0369/' };
   const githubLink = socialLinks.find(s => s.name === 'GitHub') || { url: 'https://github.com/MeetAj369' };
   const whatsappUrl = `https://wa.me/919106477426?text=${encodeURIComponent('Hi Meet, I came across your portfolio and would love to connect!')}`;
 
+  const copyTextSafely = (text) => {
+    try {
+      navigator.clipboard?.writeText(text)?.catch(() => {});
+    } catch (_) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (_) {}
+  };
+
   const handleCopyEmail = (e) => {
     e.preventDefault();
     e.stopPropagation();
-    navigator.clipboard.writeText(personalInfo.email);
+    copyTextSafely(personalInfo.email);
     setCopied(true);
     setTimeout(() => setCopied(false), 3000);
   };
@@ -72,11 +90,10 @@ const Contact = () => {
     const subject = encodeURIComponent(subjectStr);
     const body = encodeURIComponent(bodyStr);
 
-    setLastEmailDetails({ subject, body });
+    setLastEmailDetails({ subject, body, plainText: bodyStr });
+    setDraftCopied(false);
 
-    try {
-      navigator.clipboard.writeText(bodyStr);
-    } catch (_) {}
+    copyTextSafely(bodyStr);
 
     if (mode === 'gmail') {
       const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}&su=${subject}&body=${body}`;
@@ -234,6 +251,18 @@ const Contact = () => {
                       >
                         <Mail size={16} /> Open in Mail App
                       </a>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          copyTextSafely(lastEmailDetails.plainText);
+                          setDraftCopied(true);
+                          setTimeout(() => setDraftCopied(false), 3000);
+                        }}
+                        className={styles.secondarySubmitBtn}
+                      >
+                        {draftCopied ? <Check size={16} /> : <Copy size={16} />}
+                        <span>{draftCopied ? 'Copied Formatted Draft!' : 'Copy Message Text'}</span>
+                      </button>
                     </>
                   )}
                   <button 

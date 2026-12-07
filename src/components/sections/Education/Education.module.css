@@ -146,7 +146,7 @@
 
 .gradeBadge {
   background: rgba(99, 102, 241, 0.12);
-  color: var(--accent-primary);
+  color: var(--accent-text);
   border: 1px solid rgba(99, 102, 241, 0.3);
   padding: 4px 14px;
   border-radius: var(--radius-full);
@@ -159,11 +159,11 @@
 [data-theme='light'] .gradeBadge {
   background: rgba(79, 70, 229, 0.08);
   border: 1px solid rgba(79, 70, 229, 0.25);
-  color: var(--accent-primary);
+  color: var(--accent-text);
 }
 
 .eduInstitution {
-  color: var(--accent-primary);
+  color: var(--accent-text);
   font-weight: 600;
   font-size: 1.1rem;
   margin-bottom: 12px;

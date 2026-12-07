@@ -124,7 +124,10 @@ const Skills = () => {
                             src={skill.icon} 
                             alt={`${skill.name} icon`} 
                             className={styles.chipIconImg} 
+                            width="20"
+                            height="20"
                             loading="lazy"
+                            decoding="async"
                             onError={(e) => {
                               e.target.style.display = 'none';
                               if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'inline';
