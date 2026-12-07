@@ -36,10 +36,10 @@ const TERMINAL_COMMANDS = [
   },
   {
     cmd: 'meet --projects',
-    output: `Flagship: GenOS — 11-Era MERN + AI OS (Live)
+    output: `Flagship: HP Expense Tracker — MERN + PWA Finance OS (Live)
+Live AI:  GenOS — 11-Era MERN + AI OS (Live)
 Hackathon: CareerSync — 49+ Career Paths (Next+FastAPI)
-Enterprise: HP TechPulse — QR Passports & Health Engine
-Portal:   HP Mobile Store & Expense Tracker`
+Systems:  HP TechPulse (QR Passports) & HP Mobile Store`
   },
   {
     cmd: 'meet --status',

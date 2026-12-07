@@ -10,7 +10,7 @@ const highlights = [
   { icon: Briefcase, label: 'Full Stack', desc: 'MERN, Next.js & Python' },
   { icon: GraduationCap, label: 'BCA (8.73)', desc: 'Charutar Vidya Mandal Univ' },
   { icon: Award, label: '8+ Certs', desc: 'AI, ML, SQL & Web Certs' },
-  { icon: FileText, label: '7+ Flagships', desc: 'GenOS, CareerSync & POS' },
+  { icon: FileText, label: '7+ Flagships', desc: 'Expense Tracker, GenOS & AI' },
 ];
 
 const Resume = () => {

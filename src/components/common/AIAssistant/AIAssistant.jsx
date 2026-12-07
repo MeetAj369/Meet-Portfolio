@@ -18,13 +18,13 @@ import { personalInfo } from '../../../data/personalInfo';
 import styles from './AIAssistant.module.css';
 
 const QUICK_PROMPTS = [
+  { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker — his WealthPulse MERN + PWA finance app." },
   { label: "🌐 GenOS (MERN + AI Live)", query: "Tell me about GenOS — his live generational intelligence platform." },
   { label: "🚀 CareerSync (Hackathon)", query: "What did Meet build in the TechSprint 2.0 Hackathon?" },
   { label: "💡 Why Hire Meet?", query: "Why should we hire Meet for a Full-Stack developer role?" },
   { label: "🛠️ Tech Stack & MERN/Python", query: "What are his strongest database & backend skills?" },
   { label: "📄 Download Resume (PDF)", query: "Where can I view & download Meet's verified Resume?" },
-  { label: "🎓 Education & CGPA", query: "What is Meet's academic history & CGPA?" },
-  { label: "📬 Contact & Availability", query: "How can I contact Meet or check his job availability?" }
+  { label: "🎓 Education & CGPA", query: "What is Meet's academic history & CGPA?" }
 ];
 
 // Conversational AI Engine for Meet Chauhan's Portfolio
@@ -38,11 +38,11 @@ const getAIResponse = (query) => {
 
   if (isGreeting) {
     return {
-      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's personal AI assistant. I can walk you through his latest live MERN + AI platform (**GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
+      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's personal AI assistant. I can walk you through his latest live MERN + PWA/AI platforms (**HP Personal Expense Tracker**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
       actions: [
+        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
-        { label: 'View All Projects', onClick: () => scrollToSection('projects') },
-        { label: 'Download Resume (PDF)', url: personalInfo.resumePath, download: true }
+        { label: 'View All Projects', onClick: () => scrollToSection('projects') }
       ]
     };
   }
@@ -160,7 +160,7 @@ const getAIResponse = (query) => {
 
   if (q.includes('react') || q.includes('next') || q.includes('frontend')) {
     return {
-      text: `React and Next.js are the foundation of Meet's frontend engineering stack!\n\n• **Modern Tech**: Builds with **React 19** and **Next.js 16** with TypeScript and Tailwind CSS 4.\n• **Architectural Strengths**: Component-driven architecture, dark/light adaptive glassmorphism, responsive mobile layouts, and JWT session handling.\n• **Hackathon Impact**: Delivered complete responsive UI for CareerSync in Next.js 16 during TechSprint 2.0.`,
+      text: `React and Next.js are the foundation of Meet's frontend engineering stack!\n\n• **Modern Tech**: Builds with **React 19** and **Next.js 16** with TypeScript, Vite 6, React Router 7, and Tailwind CSS 4.\n• **Live MERN & PWA Apps**: Delivered **HP Personal Expense Tracker** (WealthPulse PWA with Service Worker offline queue & Ctrl+K Command Palette) and **GenOS** on React 19 + Tailwind CSS 4.\n• **Hackathon Impact**: Delivered complete responsive UI for CareerSync in Next.js 16 during TechSprint 2.0.`,
       actions: [
         { label: 'Explore Frontend Projects', onClick: () => scrollToSection('projects') },
         { label: 'Skills Section', onClick: () => scrollToSection('skills') }
@@ -170,8 +170,9 @@ const getAIResponse = (query) => {
 
   if (q.includes('database') || q.includes('sql') || q.includes('postgres') || q.includes('mysql') || q.includes('mongodb') || q.includes('mern') || q.includes('backend')) {
     return {
-      text: `Meet has strong full-stack database and backend architecture skills:\n\n• **MERN & NoSQL**: Architected **GenOS** using **MongoDB & Mongoose** (6 models, \`$facet\` analytics) with Node.js + Express REST APIs, Zod validation, JWT auth & SSE streaming.\n• **Relational SQL**: **PostgreSQL** (18 normalized tables in CareerSync via SQLAlchemy), **MySQL** (14 tables in HP TechPulse), and SQLite.\n• **Python & PHP Backends**: Async **FastAPI** microservices and OOP PHP/PDO systems.`,
+      text: `Meet has strong full-stack database and backend architecture skills:\n\n• **MERN & NoSQL**: Architected **HP Personal Expense Tracker** (9 Mongoose 8 models, 11 Express REST routes, embedded MongoDB persistence, Zod, JWT, Helmet) and **GenOS** (6 models, \`$facet\` analytics, SSE streaming).\n• **Relational SQL**: **PostgreSQL** (18 normalized tables in CareerSync via SQLAlchemy), **MySQL** (14 tables in HP TechPulse), and SQLite.\n• **Python & PHP Backends**: Async **FastAPI** microservices and OOP PHP/PDO systems.`,
       actions: [
+        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View Database Skills', onClick: () => scrollToSection('skills') }
       ]
@@ -271,19 +272,21 @@ const getAIResponse = (query) => {
     };
   }
 
-  // 11. HP Expense Tracker
+  // 11. HP Personal Expense Tracker
   if (
     q.includes('expense') ||
+    q.includes('wealthpulse') ||
     q.includes('budget') ||
     q.includes('ledger') ||
+    q.includes('wallet') ||
     q.includes('spending') ||
     q.includes('finance') ||
     q.includes('money')
   ) {
     return {
-      text: `💰 **HP Expense Tracker (Financial Intelligence & Ledger Platform)**:\n\n• **Core Scope**: Comprehensive personal finance dashboard with real-time budget threshold warnings, multi-account ledgering, and cashflow analytics.\n• **Relational Architecture**: Powered by an **11-table MySQL schema** (\`hp_expense_tracker\`) mapping users, accounts, categories, payment methods, transactions, recurring budgets, subscriptions, and savings goals.\n• **C-Calculation Engine**: Retains Meet's compiled C financial calculation core (\`calc.c\` / \`calc.exe\`) alongside modern PHP REST API endpoints under \`api/\`.\n• **Interactive Visuals**: Real-time Chart.js cashflow charts, category distribution donuts, and live transaction search with CSV statement export.\n• **Tech Stack**: PHP (PDO), MySQL (11 tables), C Engine, Chart.js, Bootstrap 5 & CSS3.`,
+      text: `💰 **HP Personal Expense Tracker (WealthPulse MERN & PWA Finance OS — Live)**:\n\n• **Core Concept**: Built around **"understand your money in seconds"** — one-line smart NLP transaction parsing (\`"₹595 fuel UPI Shell pump"\`), wallet transfers, custom categories & bill splitting (\`Paid / Pending\`).\n• **Multi-Wallet & Intelligence**: Atomic balance tracking across Bank Accounts, UPI Wallets, Credit Cards & Cash, dynamic **WealthPulse Score (0–100)**, Safe-to-Spend daily runway & What-If financial simulator.\n• **Fixed Bills & Statements**: 30-day upcoming due queue with 1-tap recording, annual subscription reality check, Chart.js 4 analytics, Command Palette (\`Ctrl+K\`), and CSV/JSON/PDF export.\n• **MERN + Offline PWA Stack**: React 19, Vite 6, Tailwind CSS 4, React Router 7, Express, MongoDB + Mongoose 8 (9 models, 11 API routes, Zod, JWT, Helmet, embedded MongoDB persistence), plus Service Worker (\`sw.js\`) offline queue & static client engine.`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/' },
+        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
         { label: 'View GitHub Repository', url: 'https://github.com/MeetAj369/HP-Expense-Tracker' },
         { label: 'View in Projects', onClick: () => scrollToSection('projects') }
       ]
@@ -321,11 +324,11 @@ const getAIResponse = (query) => {
     q.includes('app')
   ) {
     return {
-      text: `💻 **Meet's Key Engineering Projects**:\n\n1. **GenOS (Live App)**: Full-stack MERN + AI Generational Intelligence OS spanning 11 eras (1883–2069), SSE AI debates & 6D DNA radar profiler.\n2. **CareerSync**: AI Career Navigation Platform (Next.js 16, React 19, FastAPI, PostgreSQL, 49+ career paths).\n3. **HP TechPulse**: Enterprise IT Asset Lifecycle & Gadget Health platform with digital QR Passports & WDV depreciation.\n4. **HP Mobile Store**: Full-stack retail e-commerce portal with 25+ smartphone catalog & automated PDF GST invoicing.\n5. **HP Expense Tracker & AI Chat Assistant**: Finance intelligence ledger & real-time SSE AI chat.`,
+      text: `💻 **Meet's Key Engineering Projects**:\n\n1. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet atomic ledgers, 0–100 health score & offline support.\n2. **GenOS (Live MERN + AI App)**: Generational Intelligence OS spanning 11 eras (1883–2069), SSE AI debates & 6D DNA radar profiler.\n3. **CareerSync**: AI Career Navigation Platform (Next.js 16, React 19, FastAPI, PostgreSQL, 49+ career paths).\n4. **HP TechPulse**: Enterprise IT Asset Lifecycle & Gadget Health platform with digital QR Passports & WDV depreciation.\n5. **HP Mobile Store & AI Chat Assistant**: Full-stack e-commerce POS & real-time SSE AI chat.`,
       actions: [
+        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
-        { label: 'View All Featured Projects', onClick: () => scrollToSection('projects') },
-        { label: 'GitHub Repositories', url: personalInfo.github }
+        { label: 'View All Featured Projects', onClick: () => scrollToSection('projects') }
       ]
     };
   }

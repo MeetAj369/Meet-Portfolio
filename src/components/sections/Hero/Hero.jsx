@@ -11,7 +11,8 @@ import {
   Rocket,
   GraduationCap,
   Award,
-  ShieldCheck
+  ShieldCheck,
+  Wallet
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from '../../common/Icons/BrandIcons';
 import styles from './Hero.module.css';
@@ -20,6 +21,7 @@ import { useTypewriter } from '../../../hooks/useTypewriter';
 import { scrollToSection } from '../../../utils/helpers';
 
 const MARQUEE_ITEMS = [
+  { icon: Wallet, label: 'HP Expense Tracker (MERN + PWA)' },
   { icon: Sparkles, label: 'GenOS Live (MERN + AI)' },
   { icon: Code2, label: 'React 19 & Next.js 16' },
   { icon: Rocket, label: 'TechSprint 2.0 Hackathon' },
@@ -88,7 +90,7 @@ const Hero = () => {
               <span className={styles.currentlyTag}>CURRENT FOCUS</span>
             </div>
             <p className={styles.currentlyText}>
-              Shipping full-stack AI platforms like <strong>GenOS</strong> &amp; <strong>CareerSync</strong>, strengthening <strong>MERN, ReactJS, Next.js 16 &amp; Python FastAPI</strong>, and open for <strong>Job opportunities</strong>.
+              Shipping full-stack MERN &amp; PWA apps like <strong>HP Expense Tracker</strong> &amp; <strong>GenOS</strong> alongside <strong>CareerSync</strong>, strengthening <strong>React 19, Next.js 16 &amp; Python FastAPI</strong>, and open for <strong>Job opportunities</strong>.
             </p>
           </div>
 

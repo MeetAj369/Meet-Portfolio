@@ -1,6 +1,32 @@
 export const projects = [
   {
     id: 1,
+    title: 'HP Personal Expense Tracker — WealthPulse MERN & PWA Finance OS',
+    fileName: 'nlpParser.js',
+    codeSnippet: `// One-line NLP Quick Entry + WealthPulse MERN Engine
+const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
+  categories, paymentMethods, accounts
+}); // Atomic balance update + offline sw.js sync`,
+    description: 'Architected a full-stack MERN + PWA personal finance operating system built to help users understand their money in seconds. Features natural-language one-line transaction parsing ("₹595 fuel UPI Shell pump"), multi-wallet atomic accounting across banks, UPI, credit cards, and cash, interactive bill splitting (Paid/Pending), a dynamic WealthPulse Score (0–100), Safe-to-Spend & What-If simulators, 30-day upcoming fixed bills queue, annual statements with CSV/JSON/PDF export, Command Palette (Ctrl+K), adaptive Light/Dark/System branding, Service Worker offline queue (sw.js), Express + Zod + JWT + Mongoose 8 backend (9 models, 11 REST routes with embedded MongoDB persistence), and standalone static engine fallback.',
+    shortDescription: 'Full-stack MERN + PWA personal finance OS with 1-line NLP quick entry, multi-wallet atomic accounting, WealthPulse 0–100 health score & offline support.',
+    technologies: ['React 19', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS 4', 'Chart.js 4', 'PWA Offline'],
+    features: [
+      'One-line smart NLP transaction parser ("₹595 fuel UPI Shell pump"), wallet transfers & bill splitting',
+      'Multi-wallet atomic accounting unifying bank accounts, UPI wallets, credit cards & cash',
+      'Dynamic WealthPulse Score (0–100), Safe-to-Spend daily runway & What-If financial simulator',
+      '30-day fixed bills due queue with 1-tap recording & annual subscription reality check',
+      'Chart.js 4 cashflow analytics, Command Palette (Ctrl+K) & CSV/JSON/PDF statement export',
+      'Express + Mongoose 8 API (9 models, 11 REST routes), Zod, JWT, Helmet & embedded MongoDB persistence',
+      'Offline-first PWA Service Worker (sw.js), local tx sync queue & static GitHub Pages engine'
+    ],
+    github: 'https://github.com/MeetAj369/HP-Expense-Tracker',
+    liveDemo: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login',
+    image: '/Meet-Portfolio/uploads/live-hp-expensetracker.webp',
+    featured: true,
+    category: 'Financial / Full Stack'
+  },
+  {
+    id: 2,
     title: 'GenOS — Generational Intelligence & Chrono-Cultural OS',
     fileName: 'GenOS.jsx',
     codeSnippet: `// ChronoShift + CuspLab Unified MERN + AI Engine
@@ -28,7 +54,7 @@ const debate = await genOs.streamCouncil({
     category: 'AI / Full Stack'
   },
   {
-    id: 2,
+    id: 3,
     title: 'CareerSync — AI Career Guidance Platform',
     fileName: 'CareerSync.tsx',
     codeSnippet: `const careerSync = new AIPlatform({
@@ -55,7 +81,7 @@ await careerSync.matchMentor(assessment);`,
     category: 'AI / Full Stack'
   },
   {
-    id: 3,
+    id: 4,
     title: 'HP TechPulse — Enterprise IT Asset Lifecycle & Gadget Health Intelligence',
     fileName: 'gadget_passport.php',
     codeSnippet: `function calculate_health_score($conn, $gadget_id) {
@@ -86,7 +112,7 @@ await careerSync.matchMentor(assessment);`,
     category: 'Enterprise / Full Stack'
   },
   {
-    id: 4,
+    id: 5,
     title: 'HP Mobile Store — Full-Stack E-Commerce & Retail POS Platform',
     fileName: 'invoice.php',
     codeSnippet: `// Pure PHP PDF Tax Invoice & POS Billing Engine
@@ -110,35 +136,6 @@ $pdf->drawInvoice($order, $items, $grand_total, $gst_18);`,
     image: '/Meet-Portfolio/uploads/live-hp-mobilestore.webp',
     featured: true,
     category: 'E-Commerce / Full Stack'
-  },
-  {
-    id: 5,
-    title: 'HP Expense Tracker — Financial Intelligence & Budgeting Platform',
-    fileName: 'dashboard.php',
-    codeSnippet: `// Dynamic Monthly Spending Summary & Budget Calculation
-$stmt = $pdo->prepare("SELECT c.name, SUM(t.amount) as total_spent, b.monthly_limit 
-  FROM transactions t JOIN categories c ON t.category_id = c.id 
-  LEFT JOIN budgets b ON b.category_id = c.id AND b.user_id = ?
-  WHERE t.user_id = ? AND MONTH(t.date) = MONTH(CURRENT_DATE())
-  GROUP BY c.id");
-$stmt->execute([$userId, $userId]);
-$analytics = $stmt->fetchAll(PDO::FETCH_ASSOC);`,
-    description: 'Full-stack personal finance and budget intelligence platform designed to manage multi-account cashflows, expense categorization, and savings milestones. Engineered with an 11-table relational MySQL schema (hp_expense_tracker), it features real-time budget threshold warnings, active recurring subscription trackers (Netflix, Spotify, Cloud Hosting), interactive Chart.js cashflow visualizations, CSV ledger export, and a compiled C calculation engine (calc.c) alongside modular PHP REST APIs.',
-    shortDescription: 'Modern financial intelligence dashboard with 11-table schema, dynamic budget alerts, subscriptions tracker & ledger analytics.',
-    technologies: ['PHP (PDO)', 'MySQL (11 Tables)', 'C Engine', 'Chart.js', 'REST APIs', 'CSS3'],
-    features: [
-      'Comprehensive 11-table relational schema managing accounts, transactions, budgets, and goals',
-      'Interactive Chart.js donut and multi-month inflow vs outflow cashflow analytics',
-      'Dynamic budget consumption meters with automated threshold warning indicators',
-      'Active recurring bill & subscription monitor (Netflix, Spotify, Cloud VPS)',
-      'Live transaction ledger with instant multi-criteria filtering and CSV statement export',
-      'Compiled C calculation engine (calc.c) integrated with modern PHP PDO REST endpoints'
-    ],
-    github: 'https://github.com/MeetAj369/HP-Expense-Tracker',
-    liveDemo: 'https://meetaj369.github.io/HP-Expense-Tracker/',
-    image: '/Meet-Portfolio/uploads/live-hp-expensetracker.webp',
-    featured: true,
-    category: 'Financial / Full Stack'
   },
   {
     id: 6,

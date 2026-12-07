@@ -14,12 +14,12 @@ const BUILD_PILLARS = [
     icon: Globe,
     description: 'Responsive, fast, and accessible single-page web applications with modern component architecture, state management, and intuitive UX.',
     capabilities: [
-      'React 19, Next.js 16 & Vite frontend engineering',
-      'Dynamic multi-era theming & Apple Liquid Glass UI systems',
+      'React 19, Next.js 16, Vite & Offline-First PWA engineering',
+      'Dynamic multi-era theming, Command Palettes & Liquid Glass UI',
       'Mobile-first responsive layouts across all device viewports',
-      'Per-tab JWT session management & secure API routing'
+      'JWT session management, Service Workers & secure API routing'
     ],
-    proofProject: 'GenOS (Live) & CareerSync',
+    proofProject: 'HP Expense Tracker & GenOS',
     proofTarget: 'projects',
     tech: ['React 19', 'Next.js 16', 'TypeScript', 'Tailwind CSS 4', 'Vite']
   },
@@ -51,7 +51,7 @@ const BUILD_PILLARS = [
       '5-stage IT support ticket lifecycles with full audit logging',
       'Automated Written Down Value (WDV) asset depreciation schedules'
     ],
-    proofProject: 'HP TechPulse & HP Expense Tracker',
+    proofProject: 'HP TechPulse & CareerSync',
     proofTarget: 'projects',
     tech: ['PostgreSQL', 'MySQL', 'SQLAlchemy', 'PDO', 'Relational Schemas']
   },
@@ -67,7 +67,7 @@ const BUILD_PILLARS = [
       'MongoDB $facet analytics, 6D DNA radar scoring & automated Word/PDF exports',
       'Zod request validation, Helmet security & multi-tier AI routing'
     ],
-    proofProject: 'GenOS AI & CareerSync',
+    proofProject: 'GenOS, HP Expense Tracker & CareerSync',
     proofTarget: 'projects',
     tech: ['Node.js / Express', 'MongoDB', 'FastAPI', 'Gemini / Claude AI', 'SSE']
   }

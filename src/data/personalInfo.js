@@ -10,7 +10,7 @@ export const personalInfo = {
   github: 'https://github.com/MeetAj369',
   portfolio: 'https://meetaj369.github.io/Meet-Portfolio/',
   resumePath: '/Meet-Portfolio/uploads/Meet_Chauhan_Resume.pdf',
-  about: `Tech-enthusiastic BCA undergraduate with hands-on experience in Full Stack Web Development across MERN (MongoDB, Express, ReactJS, NodeJS), Next.js, Python FastAPI, TypeScript, PHP, and PostgreSQL/MySQL. Proven ability to architect, build, and deploy scalable AI and enterprise web applications such as GenOS, CareerSync, and HP TechPulse. Holds certifications in AI, Machine Learning, and Data Science.`,
+  about: `Tech-enthusiastic BCA undergraduate with hands-on experience in Full Stack Web Development across MERN (MongoDB, Express, ReactJS, NodeJS), Next.js, Python FastAPI, TypeScript, PHP, and PostgreSQL/MySQL. Proven ability to architect, build, and deploy scalable MERN, PWA, and AI web applications such as HP Expense Tracker, GenOS, CareerSync, and HP TechPulse. Holds certifications in AI, Machine Learning, and Data Science.`,
   roles: [
     'Full Stack Developer',
     'MERN & Next.js Engineer',
