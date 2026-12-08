@@ -40,7 +40,7 @@ const getAIResponse = (query) => {
     return {
       text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's personal AI assistant. I can walk you through his latest live MERN + PWA/AI platforms (**HP Personal Expense Tracker**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
+        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View All Projects', onClick: () => scrollToSection('projects') }
       ]
@@ -172,7 +172,7 @@ const getAIResponse = (query) => {
     return {
       text: `Meet has strong full-stack database and backend architecture skills:\n\n• **MERN & NoSQL**: Architected **HP Personal Expense Tracker** (9 Mongoose 8 models, 11 Express REST routes, embedded MongoDB persistence, Zod, JWT, Helmet) and **GenOS** (6 models, \`$facet\` analytics, SSE streaming).\n• **Relational SQL**: **PostgreSQL** (18 normalized tables in CareerSync via SQLAlchemy), **MySQL** (14 tables in HP TechPulse), and SQLite.\n• **Python & PHP Backends**: Async **FastAPI** microservices and OOP PHP/PDO systems.`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
+        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View Database Skills', onClick: () => scrollToSection('skills') }
       ]
@@ -284,9 +284,9 @@ const getAIResponse = (query) => {
     q.includes('money')
   ) {
     return {
-      text: `💰 **HP Personal Expense Tracker (WealthPulse MERN & PWA Finance OS — Live)**:\n\n• **Core Concept**: Built around **"understand your money in seconds"** — one-line smart NLP transaction parsing (\`"₹595 fuel UPI Shell pump"\`), wallet transfers, custom categories & bill splitting (\`Paid / Pending\`).\n• **Multi-Wallet & Intelligence**: Atomic balance tracking across Bank Accounts, UPI Wallets, Credit Cards & Cash, dynamic **WealthPulse Score (0–100)**, Safe-to-Spend daily runway & What-If financial simulator.\n• **Fixed Bills & Statements**: 30-day upcoming due queue with 1-tap recording, annual subscription reality check, Chart.js 4 analytics, Command Palette (\`Ctrl+K\`), and CSV/JSON/PDF export.\n• **MERN + Offline PWA Stack**: React 19, Vite 6, Tailwind CSS 4, React Router 7, Express, MongoDB + Mongoose 8 (9 models, 11 API routes, Zod, JWT, Helmet, embedded MongoDB persistence), plus Service Worker (\`sw.js\`) offline queue & static client engine.`,
+      text: `💰 **HP Personal Expense Tracker (WealthPulse MERN & PWA Finance OS — Live)**:\n\n• **Core Concept**: Built around **"understand your money in seconds"** — one-line smart NLP transaction parsing (\`"₹595 fuel UPI Shell pump"\`), wallet transfers, custom categories & bill splitting (\`Paid / Pending\`).\n• **Multi-Wallet & Intelligence**: Atomic balance tracking across Bank Accounts, UPI Wallets, Credit Cards & Cash, dynamic **WealthPulse Score (0–100)**, Safe-to-Spend daily runway & What-If financial simulator.\n• **Fixed Bills & Statements**: 30-day upcoming due queue with 1-tap recording, annual subscription reality check, Chart.js 4 analytics, Command Palette (\`Ctrl+K\`), and CSV/JSON/PDF export.\n• **MERN + Offline PWA Stack**: React 19, Vite 6, Tailwind CSS 4, React Router 7, Express, MongoDB + Mongoose 8 (9 models, 11 API routes, Zod, JWT, Helmet, embedded MongoDB persistence), Service Worker (\`sw.js\`) offline queue & live Render cloud deployment.`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
+        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'View GitHub Repository', url: 'https://github.com/MeetAj369/HP-Expense-Tracker' },
         { label: 'View in Projects', onClick: () => scrollToSection('projects') }
       ]
@@ -326,7 +326,7 @@ const getAIResponse = (query) => {
     return {
       text: `💻 **Meet's Key Engineering Projects**:\n\n1. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet atomic ledgers, 0–100 health score & offline support.\n2. **GenOS (Live MERN + AI App)**: Generational Intelligence OS spanning 11 eras (1883–2069), SSE AI debates & 6D DNA radar profiler.\n3. **CareerSync**: AI Career Navigation Platform (Next.js 16, React 19, FastAPI, PostgreSQL, 49+ career paths).\n4. **HP TechPulse**: Enterprise IT Asset Lifecycle & Gadget Health platform with digital QR Passports & WDV depreciation.\n5. **HP Mobile Store & AI Chat Assistant**: Full-stack e-commerce POS & real-time SSE AI chat.`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login' },
+        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View All Featured Projects', onClick: () => scrollToSection('projects') }
       ]

@@ -7,7 +7,7 @@ export const projects = [
 const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
   categories, paymentMethods, accounts
 }); // Atomic balance update + offline sw.js sync`,
-    description: 'Architected a full-stack MERN + PWA personal finance operating system built to help users understand their money in seconds. Features natural-language one-line transaction parsing ("₹595 fuel UPI Shell pump"), multi-wallet atomic accounting across banks, UPI, credit cards, and cash, interactive bill splitting (Paid/Pending), a dynamic WealthPulse Score (0–100), Safe-to-Spend & What-If simulators, 30-day upcoming fixed bills queue, annual statements with CSV/JSON/PDF export, Command Palette (Ctrl+K), adaptive Light/Dark/System branding, Service Worker offline queue (sw.js), Express + Zod + JWT + Mongoose 8 backend (9 models, 11 REST routes with embedded MongoDB persistence), and standalone static engine fallback.',
+    description: 'Architected a full-stack MERN + PWA personal finance operating system built to help users understand their money in seconds. Features natural-language one-line transaction parsing ("₹595 fuel UPI Shell pump"), multi-wallet atomic accounting across banks, UPI, credit cards, and cash, interactive bill splitting (Paid/Pending), a dynamic WealthPulse Score (0–100), Safe-to-Spend & What-If simulators, 30-day upcoming fixed bills queue, annual statements with CSV/JSON/PDF export, Command Palette (Ctrl+K), adaptive Light/Dark/System branding, Service Worker offline queue (sw.js), and Express + Zod + JWT + Mongoose 8 backend (9 models, 11 REST routes with embedded MongoDB persistence) deployed live on Render.',
     shortDescription: 'Full-stack MERN + PWA personal finance OS with 1-line NLP quick entry, multi-wallet atomic accounting, WealthPulse 0–100 health score & offline support.',
     technologies: ['React 19', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS 4', 'Chart.js 4', 'PWA Offline'],
     features: [
@@ -17,10 +17,10 @@ const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
       '30-day fixed bills due queue with 1-tap recording & annual subscription reality check',
       'Chart.js 4 cashflow analytics, Command Palette (Ctrl+K) & CSV/JSON/PDF statement export',
       'Express + Mongoose 8 API (9 models, 11 REST routes), Zod, JWT, Helmet & embedded MongoDB persistence',
-      'Offline-first PWA Service Worker (sw.js), local tx sync queue & static GitHub Pages engine'
+      'Offline-first PWA Service Worker (sw.js), local tx sync queue & full-stack Render deployment'
     ],
     github: 'https://github.com/MeetAj369/HP-Expense-Tracker',
-    liveDemo: 'https://meetaj369.github.io/HP-Expense-Tracker/#/login',
+    liveDemo: 'https://hp-expense-tracker.onrender.com',
     image: '/Meet-Portfolio/uploads/live-hp-expensetracker.webp',
     featured: true,
     category: 'Financial / Full Stack'
