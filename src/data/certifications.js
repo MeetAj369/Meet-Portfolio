@@ -8,7 +8,7 @@ export const certifications = [
     category: 'AI / ML',
     icon: 'Brain',
     skills: ['Artificial Intelligence', 'Neural Networks', 'Deep Learning', 'AI Pipelines', 'Problem Solving'],
-    credentialUrl: '/Meet-Portfolio/Certificates/Artificial Intelligence (AI) - Fundamentals and Applications.pdf'
+    credentialUrl: '/Certificates/Artificial Intelligence (AI) - Fundamentals and Applications.pdf'
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ export const certifications = [
     category: 'AI / ML',
     icon: 'Cpu',
     skills: ['Supervised Learning', 'Unsupervised Learning', 'Model Evaluation', 'Feature Engineering', 'Python'],
-    credentialUrl: '/Meet-Portfolio/Certificates/Machine Learning (ML) - Core Concepts and Algorithms.pdf'
+    credentialUrl: '/Certificates/Machine Learning (ML) - Core Concepts and Algorithms.pdf'
   },
   {
     id: 3,

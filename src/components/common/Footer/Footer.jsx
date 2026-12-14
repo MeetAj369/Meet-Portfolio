@@ -27,7 +27,7 @@ const Footer = () => {
           <div className={styles.footerBrand}>
             <button onClick={() => scrollToSection('hero')} className={styles.footerLogoWrap} aria-label="Go to Home" style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}>
               <img
-                src="/Meet-Portfolio/uploads/logo-dark.webp"
+                src="/uploads/logo-dark.webp"
                 alt="Meet Chauhan Logo"
                 className={`${styles.footerLogoImg} ${styles.footerLogoDark}`}
                 width="124"
@@ -35,7 +35,7 @@ const Footer = () => {
                 decoding="async"
               />
               <img
-                src="/Meet-Portfolio/uploads/logo-light.webp"
+                src="/uploads/logo-light.webp"
                 alt="Meet Chauhan Logo"
                 className={`${styles.footerLogoImg} ${styles.footerLogoLight}`}
                 width="124"

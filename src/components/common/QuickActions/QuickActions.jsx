@@ -9,7 +9,7 @@ const QuickActions = ({ visible = false }) => {
   return (
     <div className={styles.mobileBar} aria-label="Quick Actions">
       <a 
-        href="/Meet-Portfolio/uploads/Meet_Chauhan_Resume.pdf" 
+        href="/uploads/Meet_Chauhan_Resume.pdf" 
         target="_blank" 
         rel="noopener noreferrer" 
         className={styles.actionBtn}

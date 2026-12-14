@@ -100,7 +100,7 @@ const Hero = () => {
               <ArrowRight size={17} className={styles.btnArrow} />
             </button>
             <div className={styles.secondaryActionsRow}>
-              <a href="/Meet-Portfolio/uploads/Meet_Chauhan_Resume.pdf" download="Meet_Chauhan_Resume.pdf" className={styles.btnSecondary}>
+              <a href="/uploads/Meet_Chauhan_Resume.pdf" download="Meet_Chauhan_Resume.pdf" className={styles.btnSecondary}>
                 <Download size={17} /> <span>Resume</span>
               </a>
               <button className={styles.btnGhost} onClick={() => scrollToSection('contact', { transition: true })}>
@@ -146,9 +146,9 @@ const Hero = () => {
             >
               <div className={styles.innerFrame}>
                 <picture>
-                  <source srcSet="/Meet-Portfolio/uploads/Photo.webp" type="image/webp" />
+                  <source srcSet="/uploads/Photo.webp" type="image/webp" />
                   <img
-                    src="/Meet-Portfolio/uploads/photo.jpg"
+                    src="/uploads/photo.jpg"
                     alt="Meet Chauhan — Full Stack & Frontend Developer"
                     className={styles.photo}
                     width="380"

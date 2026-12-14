@@ -4,7 +4,7 @@ import { Eye, Download, FileText, Briefcase, GraduationCap, Award, ExternalLink,
 import { useScrollReveal } from '../../../hooks/useScrollReveal';
 import styles from './Resume.module.css';
 
-const RESUME_URL = '/Meet-Portfolio/uploads/Meet_Chauhan_Resume.pdf';
+const RESUME_URL = '/uploads/Meet_Chauhan_Resume.pdf';
 
 const highlights = [
   { icon: Briefcase, label: 'Full Stack', desc: 'MERN, Next.js & Python' },
