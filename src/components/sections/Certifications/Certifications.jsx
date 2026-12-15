@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Award, ExternalLink, ShieldCheck, Code, BookOpen, Medal, Star, CheckCircle, Brain, Bot, Zap, Cpu, Rocket, Globe, Database, Palette } from 'lucide-react';
+import { Award, ExternalLink, ShieldCheck, Code, BookOpen, Medal, Star, CheckCircle, Brain, Bot, Zap, Cpu, Rocket, Globe, Database, Palette, FileText } from 'lucide-react';
 import styles from './Certifications.module.css';
 import { certifications } from '../../../data/certifications';
 import Modal from '../../common/Modal/Modal';
@@ -95,16 +95,28 @@ const Certifications = () => {
                 </div>
               )}
               
-              {selectedCert.credentialUrl ? (
+              {selectedCert.credentialUrl || selectedCert.pdfUrl ? (
                 <div className={styles.modalActions}>
-                  <a 
-                    href={selectedCert.credentialUrl} 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    className={styles.credentialBtn}
-                  >
-                    <ExternalLink size={18} /> View Credential
-                  </a>
+                  {selectedCert.credentialUrl && (
+                    <a 
+                      href={selectedCert.credentialUrl} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className={styles.credentialBtn}
+                    >
+                      <ExternalLink size={18} /> View Credential
+                    </a>
+                  )}
+                  {selectedCert.pdfUrl && (
+                    <a 
+                      href={selectedCert.pdfUrl} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className={styles.secondaryCredentialBtn}
+                    >
+                      <FileText size={18} /> Open Certificate PDF
+                    </a>
+                  )}
                 </div>
               ) : (
                 <div className={styles.modalActions}>

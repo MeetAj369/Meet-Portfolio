@@ -170,7 +170,7 @@ const getAIResponse = (query) => {
 
   if (q.includes('database') || q.includes('sql') || q.includes('postgres') || q.includes('mysql') || q.includes('mongodb') || q.includes('mern') || q.includes('backend')) {
     return {
-      text: `Meet has strong full-stack database and backend architecture skills:\n\n• **MERN & NoSQL**: Architected **HP Personal Expense Tracker** (9 Mongoose 8 models, 11 Express REST routes, embedded MongoDB persistence, Zod, JWT, Helmet) and **GenOS** (6 models, \`$facet\` analytics, SSE streaming).\n• **Relational SQL**: **PostgreSQL** (18 normalized tables in CareerSync via SQLAlchemy), **MySQL** (14 tables in HP TechPulse), and SQLite.\n• **Python & PHP Backends**: Async **FastAPI** microservices and OOP PHP/PDO systems.`,
+      text: `Meet has strong full-stack database and backend architecture skills:\n\n• **MERN & NoSQL**: Architected **HP Personal Expense Tracker** (9 Mongoose 8 models, 11 Express REST routes, embedded MongoDB persistence, Zod, JWT, Helmet) and **GenOS** (6 models, \`$facet\` analytics, SSE streaming), and holds the official **MongoDB Vector Search** skill badge.\n• **Relational SQL**: **PostgreSQL** (18 normalized tables in CareerSync via SQLAlchemy), **MySQL** (14 tables in HP TechPulse), and SQLite.\n• **Python & PHP Backends**: Async **FastAPI** microservices and OOP PHP/PDO systems.`,
       actions: [
         { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
@@ -333,11 +333,13 @@ const getAIResponse = (query) => {
     };
   }
 
-  // 11. Certifications (IIT Bombay, Anthropic)
+  // 11. Certifications (MongoDB, IIT Bombay, Anthropic)
   if (
     q.includes('certif') ||
     q.includes('course') ||
     q.includes('credential') ||
+    q.includes('credly') ||
+    q.includes('vector') ||
     q.includes('iit') ||
     q.includes('bombay') ||
     q.includes('anthropic') ||
@@ -346,8 +348,9 @@ const getAIResponse = (query) => {
     q.includes('data science')
   ) {
     return {
-      text: `🏆 **Meet's Verified Certifications**:\n\n1. **Artificial Intelligence (AI)** — Techfest @IIT Bombay\n2. **Machine Learning (ML)** — Techfest @IIT Bombay\n3. **Claude AI** — AI-Assisted Coding, Debugging & Developer Workflows (Anthropic)\n4. **Data Science** — Data Analysis & Visualization Fundamentals\n5. **Web Development** — Full Stack Fundamentals (HTML, CSS, JS, PHP)\n6. **SQL Database Management** — Relational Schemas & Normalization`,
+      text: `🏆 **Meet's Verified Certifications**:\n\n1. **Building AI-Powered Search with MongoDB Vector Search** — MongoDB, Inc. (Dec 2026 · Credly Verified)\n2. **Artificial Intelligence (AI)** — Techfest @IIT Bombay\n3. **Machine Learning (ML)** — Techfest @IIT Bombay\n4. **Claude AI** — AI-Assisted Coding, Debugging & Developer Workflows (Anthropic)\n5. **Data Science** — Data Analysis & Visualization Fundamentals\n6. **Web Development & SQL Database Management** — Full Stack, Relational Schemas & Normalization`,
       actions: [
+        { label: 'Verify MongoDB Credly Badge', url: 'https://www.credly.com/badges/9c86e183-0701-462c-b0cc-f588eddd556d' },
         { label: 'View Verified Credentials', onClick: () => scrollToSection('certifications') }
       ]
     };

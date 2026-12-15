@@ -27,6 +27,7 @@ const MARQUEE_ITEMS = [
   { icon: Rocket, label: 'TechSprint 2.0 Hackathon' },
   { icon: GraduationCap, label: '8.73 / 10 CGPA @ CVMU' },
   { icon: Terminal, label: 'Python FastAPI & Node.js' },
+  { icon: Award, label: 'MongoDB Vector Search Certified' },
   { icon: Award, label: 'IIT Bombay AI & ML Certified' },
   { icon: Database, label: 'MongoDB, PostgreSQL & MySQL' },
   { icon: ShieldCheck, label: 'Available for Internships & Jobs' }

@@ -10,7 +10,7 @@ export const personalInfo = {
   github: 'https://github.com/MeetAj369',
   portfolio: 'https://meetportfolio.dev/',
   resumePath: '/uploads/Meet_Chauhan_Resume.pdf',
-  about: `Tech-enthusiastic BCA undergraduate with hands-on experience in Full Stack Web Development across MERN (MongoDB, Express, ReactJS, NodeJS), Next.js, Python FastAPI, TypeScript, PHP, and PostgreSQL/MySQL. Proven ability to architect, build, and deploy scalable MERN, PWA, and AI web applications such as HP Expense Tracker, GenOS, CareerSync, and HP TechPulse. Holds certifications in AI, Machine Learning, and Data Science.`,
+  about: `Tech-enthusiastic BCA undergraduate with hands-on experience in Full Stack Web Development across MERN (MongoDB, Express, ReactJS, NodeJS), Next.js, Python FastAPI, TypeScript, PHP, and PostgreSQL/MySQL. Proven ability to architect, build, and deploy scalable MERN, PWA, and AI web applications such as HP Expense Tracker, GenOS, CareerSync, and HP TechPulse. Holds certifications in AI, Machine Learning, MongoDB Vector Search, and Data Science.`,
   roles: [
     'Full Stack Developer',
     'MERN & Next.js Engineer',
@@ -47,7 +47,7 @@ export const socialLinks = [
 
 export const stats = [
   { label: 'Projects Built', value: 15, suffix: '+', icon: 'FolderGit2' },
-  { label: 'Certificates Earned', value: 8, suffix: '+', icon: 'Award' },
+  { label: 'Certificates Earned', value: 9, suffix: '+', icon: 'Award' },
   { label: 'Technologies', value: 18, suffix: '+', icon: 'Code2' },
   { label: 'Learning Hours', value: 600, suffix: '+', icon: 'Clock' },
   { label: 'Git Commits', value: 250, suffix: '+', icon: 'GitCommitHorizontal' },

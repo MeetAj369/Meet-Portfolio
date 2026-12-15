@@ -1,5 +1,17 @@
 export const certifications = [
   {
+    id: 9,
+    title: 'Building AI-Powered Search with MongoDB Vector Search',
+    issuer: 'MongoDB, Inc.',
+    date: 'Dec 2026',
+    description: 'MongoDB Skill credential (Vector Search Fundamentals) covering vector embeddings, HNSW vector indexing, semantic similarity search, and building AI-powered RAG search pipelines on MongoDB.',
+    category: 'AI / Database',
+    icon: 'Database',
+    skills: ['MongoDB Vector Search', 'Vector Embeddings', 'Semantic Search', 'RAG Pipelines', 'AI Search'],
+    credentialUrl: 'https://www.credly.com/badges/9c86e183-0701-462c-b0cc-f588eddd556d',
+    pdfUrl: '/Certificates/Building AI-Powered Search with MongoDB Vector Search.pdf'
+  },
+  {
     id: 1,
     title: 'Artificial Intelligence (AI) - Fundamentals and Applications',
     issuer: 'Techfest @IIT Bombay',
