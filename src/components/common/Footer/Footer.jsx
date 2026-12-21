@@ -10,10 +10,10 @@ const Footer = () => {
   const linkedinLink = socialLinks.find(s => s.name === 'LinkedIn');
   const githubLink = socialLinks.find(s => s.name === 'GitHub');
 
-  const handleEmailCopy = (e) => {
+  const handleEmailCopy = () => {
     // Copy to clipboard on click (but let the <a> href do the opening)
     try {
-      navigator.clipboard.writeText(personalInfo.email);
+      navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {});
       setEmailCopied(true);
       setTimeout(() => setEmailCopied(false), 2500);
     } catch (_) {}
@@ -25,7 +25,7 @@ const Footer = () => {
         <div className={styles.footerGrid}>
           {/* Brand Column */}
           <div className={styles.footerBrand}>
-            <button onClick={() => scrollToSection('hero')} className={styles.footerLogoWrap} aria-label="Go to Home" style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}>
+            <button type="button" onClick={() => scrollToSection('hero')} className={styles.footerLogoWrap} aria-label="Go to Home" style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 0 }}>
               <img
                 src="/uploads/logo-dark.webp"
                 alt="Meet Chauhan Logo"

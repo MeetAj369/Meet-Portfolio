@@ -4,7 +4,7 @@ export const personalInfo = {
   lastName: 'Chauhan',
   headline: 'Full Stack & Frontend Developer (ReactJS / NodeJS / Python) | Anand, Gujarat, India',
   location: 'Anand, Gujarat, India',
-  email: 'meetaj369@gmail.com',
+  email: 'contact@meetportfolio.dev',
   phone: '+91 91064 77426',
   linkedin: 'https://www.linkedin.com/in/meetaj0369/',
   github: 'https://github.com/MeetAj369',
@@ -41,7 +41,7 @@ export const personalInfo = {
 export const socialLinks = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/meetaj0369/', icon: 'Linkedin' },
   { name: 'GitHub', url: 'https://github.com/MeetAj369', icon: 'Github' },
-  { name: 'Email', url: 'mailto:meetaj369@gmail.com', icon: 'Mail' },
+  { name: 'Email', url: 'mailto:contact@meetportfolio.dev', icon: 'Mail' },
   { name: 'Phone', url: 'tel:+919106477426', icon: 'Phone' },
 ];
 

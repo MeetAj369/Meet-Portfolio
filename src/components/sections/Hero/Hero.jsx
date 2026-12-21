@@ -96,7 +96,7 @@ const Hero = () => {
           </div>
 
           <div className={`${styles.cta} ${styles.heroReveal}`} style={{ animationDelay: '0.27s' }}>
-            <button className={styles.btnPrimary} onClick={() => scrollToSection('projects', { transition: true })}>
+            <button type="button" className={styles.btnPrimary} onClick={() => scrollToSection('projects', { transition: true })}>
               <span>View Projects</span>
               <ArrowRight size={17} className={styles.btnArrow} />
             </button>
@@ -104,7 +104,7 @@ const Hero = () => {
               <a href="/uploads/Meet_Chauhan_Resume.pdf" download="Meet_Chauhan_Resume.pdf" className={styles.btnSecondary}>
                 <Download size={17} /> <span>Resume</span>
               </a>
-              <button className={styles.btnGhost} onClick={() => scrollToSection('contact', { transition: true })}>
+              <button type="button" className={styles.btnGhost} onClick={() => scrollToSection('contact', { transition: true })}>
                 <span>Contact Me</span>
               </button>
             </div>
@@ -118,8 +118,9 @@ const Hero = () => {
               <GithubIcon size={19} />
             </a>
             <button
+              type="button"
               onClick={() => {
-                try { navigator.clipboard.writeText(personalInfo.email); } catch (_) {}
+                try { navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {}); } catch (_) {}
                 const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`;
                 const win = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
                 if (!win || win.closed || typeof win.closed === 'undefined') {
@@ -147,7 +148,11 @@ const Hero = () => {
             >
               <div className={styles.innerFrame}>
                 <picture>
-                  <source srcSet="/uploads/Photo.webp" type="image/webp" />
+                  <source
+                    srcSet="/uploads/Photo-320.webp 320w, /uploads/Photo-640.webp 640w, /uploads/Photo.webp 760w"
+                    sizes="(max-width: 480px) 210px, (max-width: 900px) 245px, 320px"
+                    type="image/webp"
+                  />
                   <img
                     src="/uploads/photo.jpg"
                     alt="Meet Chauhan — Full Stack & Frontend Developer"

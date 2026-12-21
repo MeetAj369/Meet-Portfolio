@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import {
   Menu,
@@ -13,8 +13,7 @@ import {
   GraduationCap,
   FileText,
   Mail,
-  Download,
-  Layers
+  Download
 } from 'lucide-react';
 import styles from './Navbar.module.css';
 import ThemeToggle from '../ThemeToggle/ThemeToggle';
@@ -37,10 +36,20 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const closeTimerRef = useRef(null);
+  const navTimerRef = useRef(null);
 
   const desktopLinks = NAV_LINKS.filter((l) => !l.mobileOnly);
 
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+      if (navTimerRef.current) clearTimeout(navTimerRef.current);
+    };
+  }, []);
+
   const openMenu = () => {
+    if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
     setIsClosing(false);
     setMenuOpen(true);
   };
@@ -48,9 +57,10 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
   const closeMenu = useCallback(() => {
     if (!menuOpen || isClosing) return;
     setIsClosing(true);
-    setTimeout(() => {
+    closeTimerRef.current = setTimeout(() => {
       setMenuOpen(false);
       setIsClosing(false);
+      closeTimerRef.current = null;
     }, 240);
   }, [menuOpen, isClosing]);
 
@@ -106,11 +116,14 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
   const handleNav = (id) => {
     const wasDrawerOpen = menuOpen;
     if (wasDrawerOpen) {
+      if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+      if (navTimerRef.current) clearTimeout(navTimerRef.current);
       setIsClosing(true);
       document.body.style.overflow = '';
-      setTimeout(() => {
+      navTimerRef.current = setTimeout(() => {
         setMenuOpen(false);
         setIsClosing(false);
+        navTimerRef.current = null;
         scrollToSection(id, { transition: true });
       }, 170);
     } else {
@@ -121,7 +134,7 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
   return (
     <header className={`${styles.navbar} ${isScrolled ? styles.scrolled : ''} ${menuOpen ? styles.menuIsOpen : ''}`}>
       <div className={`container ${styles.inner}`}>
-        <button className={styles.logo} onClick={() => handleNav('hero')} aria-label="Go to top">
+        <button type="button" className={styles.logo} onClick={() => handleNav('hero')} aria-label="Go to top">
           <img
             src="/uploads/logo-dark.webp"
             alt="Meet Chauhan Logo"
@@ -143,6 +156,7 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
         <nav className={styles.desktopNav} aria-label="Primary Navigation">
           {desktopLinks.map(({ id, label }) => (
             <button
+              type="button"
               key={id}
               className={`${styles.navLink} ${activeSection === id ? styles.active : ''}`}
               onClick={() => handleNav(id)}
@@ -155,6 +169,7 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
         <div className={styles.actions}>
           <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
           <button
+            type="button"
             className={`${styles.menuBtn} ${menuOpen ? styles.menuBtnActive : ''}`}
             onClick={() => (menuOpen ? closeMenu() : openMenu())}
             aria-label={menuOpen ? 'Close navigation drawer' : 'Open navigation drawer'}

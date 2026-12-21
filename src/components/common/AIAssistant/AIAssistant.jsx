@@ -6,8 +6,6 @@ import {
   Sparkles, 
   ExternalLink, 
   Download, 
-  ChevronUp, 
-  ChevronDown, 
   Mic, 
   MicOff, 
   Volume2, 

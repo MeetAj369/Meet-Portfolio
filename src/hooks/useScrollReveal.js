@@ -13,43 +13,34 @@ export const useScrollReveal = (options = {}) => {
       target.classList.add('revealed');
     };
 
-    // Immediately reveal elements already within viewport on initial page mount
-    const immediateCheck = (el) => {
-      const rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight + 60) {
-        revealTarget(el);
-        return true;
-      }
-      return false;
-    };
+    const targets = options.children
+      ? [element, ...element.querySelectorAll(observeSelector)]
+      : [element];
 
+    // Fallback when IntersectionObserver is unavailable
+    if (typeof IntersectionObserver === 'undefined') {
+      targets.forEach(revealTarget);
+      return undefined;
+    }
+
+    // Rely strictly on IntersectionObserver callbacks (no synchronous getBoundingClientRect() forced reflow on mount)
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 40) {
+          if (entry.isIntersecting || entry.boundingClientRect.top <= (entry.rootBounds?.bottom ?? 0)) {
             revealTarget(entry.target);
             observer.unobserve(entry.target);
           }
         });
       },
       {
-        threshold: options.threshold ?? 0.02,
-        rootMargin: options.rootMargin ?? '60px 0px 60px 0px'
+        threshold: options.threshold ?? 0.01,
+        rootMargin: options.rootMargin ?? '80px 0px 80px 0px'
       }
     );
 
-    if (options.children) {
-      if (!immediateCheck(element)) observer.observe(element);
-      const children = element.querySelectorAll(observeSelector);
-      children.forEach((child) => {
-        if (!immediateCheck(child)) observer.observe(child);
-      });
-
-      return () => observer.disconnect();
-    } else {
-      if (!immediateCheck(element)) observer.observe(element);
-      return () => observer.disconnect();
-    }
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
   }, [options.threshold, options.rootMargin, options.children]);
 
   return ref;

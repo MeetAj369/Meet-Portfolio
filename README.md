@@ -1,171 +1,147 @@
 # Meet Chauhan — Personal Portfolio
 
-A premium, production-ready personal portfolio website built with React and modern web technologies.
+Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer — MERN, React, Next.js, Python FastAPI & AI), hosted on GitHub Pages with a custom domain at **[https://meetportfolio.dev/](https://meetportfolio.dev/)**.
 
+![Live](https://img.shields.io/badge/Live-meetportfolio.dev-6366f1?style=flat)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat&logo=vite)
-![CSS3](https://img.shields.io/badge/CSS3-Modules-1572B6?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat&logo=javascript)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat&logo=vite)
+![CSS3](https://img.shields.io/badge/CSS-Modules-1572B6?style=flat&logo=css3)
+![CI](https://img.shields.io/badge/Deploy-GitHub%20Actions-2088FF?style=flat&logo=githubactions)
 
-## ✨ Features
+## Highlights
 
-- 🎨 **Dark & Light Themes** — Premium dark mode with elegant gradients, smooth theme transitions, persisted in localStorage
-- ⚡ **Performance Optimized** — Lazy loading, code splitting, optimized builds
-- 🎭 **Rich Animations** — Scroll reveal, typewriter effect, animated counters, particle background, custom cursor
-- 📱 **Fully Responsive** — Pixel-perfect on desktop, tablet, and mobile
-- 🔍 **SEO Optimized** — Meta tags, Open Graph, Twitter Cards, JSON-LD structured data, semantic HTML
-- ♿ **Accessible** — ARIA labels, keyboard navigation, proper contrast, focus management
-- 🧩 **Component-Based** — Clean, reusable React components with CSS Modules
-- 🚀 **Deploy Ready** — One-click deploy to Vercel, Netlify, or GitHub Pages
+- **Dark & Light Themes** — Persisted in `localStorage` with `Alt + T` keyboard shortcut and FOUC prevention.
+- **Performance First** — Responsive WebP portrait (`320w` / `640w` / `760w`) with LCP preload, metric-adjusted font fallbacks, non-blocking Google Fonts, and `React.lazy` section code splitting.
+- **Accessible & Responsive** — Desktop (`1440px+`) through mobile (`390px`) layouts, portal-isolated right slide-in mobile drawer, keyboard `Escape` handling, and ARIA labels.
+- **Ask Meet's AI** — Lazy-loaded conversational assistant with voice input/readout (Web Speech API) covering projects, stack, education, certifications, and resume download.
+- **SEO & Discoverability** — Canonical URL, Open Graph/Twitter cards, JSON-LD `Person` schema (including `hasCredential`), `manifest.json`, `robots.txt`, and `sitemap.xml`.
+- **Contact Options** — Direct email (`contact@meetportfolio.dev`), LinkedIn, GitHub, WhatsApp, draft composer (Gmail Web / mail app / copy text), and optional env-gated in-page POST form (`VITE_CONTACT_ENDPOINT`).
 
-## 📋 Sections
+## Sections
 
-1. **Hero** — Full-screen introduction with typing animation
-2. **About Me** — Professional story with info cards and timeline
-3. **Skills & Technologies** — Categorized skill cards with animated progress bars
-4. **Featured Projects** — Project showcase with detail modals
-5. **Experience** — Interactive timeline UI
-6. **Certifications** — Certificate grid with modals
-7. **Education** — Academic timeline
-8. **Statistics** — Animated number counters
-9. **Resume** — View & download resume
-10. **Contact** — Contact form with validation
-11. **Footer** — Quick links, social, copyright
+1. **Hero** — Introduction, typewriter role strip, portrait showcase, and credential marquee
+2. **About Me** — Bio, core strengths, active R&D strip, and interactive CLI card
+3. **Statistics** — Animated key metrics
+4. **What I Build** — Core engineering domains
+5. **Skills** — Categorized technical stack
+6. **Projects** — Featured projects with code preview & detail modals
+7. **Experience** — Career and hackathon timeline
+8. **Certifications** — Verified credentials (including **MongoDB Vector Search** Credly badge + PDF viewer)
+9. **Education** — Academic background (CVMU BCA `8.73 CGPA` & LSBU Foundation)
+10. **Resume** — In-page PDF preview modal, new-tab view, and download
+11. **Contact** — Primary channels, direct message form, availability status, and WhatsApp link
+12. **Footer** — Quick navigation, branded contact links, and copyright
 
-## 🛠 Tech Stack
+## Featured Projects
+
+- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** — [Live](https://hp-expense-tracker.onrender.com) · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
+- **GenOS (Generational Intelligence OS)** — [Live](https://meetaj369.github.io/GenOS/) · [GitHub](https://github.com/MeetAj369/GenOS)
+- **CareerSync (TechSprint 2.0 Hackathon)** — Next.js 16, React 19, FastAPI & PostgreSQL
+- **HP TechPulse (Enterprise IT Asset Lifecycle)** — [GitHub](https://github.com/MeetAj369/HP-TechPulse)
+- **HP Mobile Store (E-Commerce & POS)** — [Live](https://meetaj369.github.io/HP_MobileStore_Final/) · [GitHub](https://github.com/MeetAj369/HP_MobileStore_Final)
+- **AI Chat Assistant** — [GitHub](https://github.com/MeetAj369/AI-Chat-Assistant)
+
+## Tech Stack
 
 | Technology | Purpose |
-|-----------|---------|
-| React 18 | UI Framework |
-| Vite 5 | Build Tool |
-| CSS Modules | Scoped Styling |
-| Lucide React | Icons |
-| JavaScript ES6+ | Logic |
+| --- | --- |
+| React 18 | UI library |
+| Vite 8 | Build tool & dev server |
+| CSS Modules | Scoped component styles |
+| Lucide React | Iconography |
+| Matter.js | Interactive physics effects |
+| GitHub Actions + `gh-pages` | Automated CI build & deployment |
 
-## 🚀 Getting Started
+## Getting Started
 
-### Prerequisites
-
-- Node.js 18+ installed
-- npm or yarn
-
-### Installation
+Prerequisites: **Node.js 20+** and **npm**.
 
 ```bash
-# Clone the repository
-git clone https://github.com/meetaj0369/meet-portfolio.git
-cd meet-portfolio
-
-# Install dependencies
-npm install
-
-# Start development server
+git clone https://github.com/MeetAj369/Meet-Portfolio.git
+cd Meet-Portfolio
+npm ci
 npm run dev
 ```
 
-The app will open at [http://localhost:3000](http://localhost:3000)
+The dev server opens at `http://localhost:3000`.
 
-### Build for Production
-
-```bash
-npm run build
-```
-
-The optimized build will be in the `dist/` folder.
-
-### Preview Production Build
+### Scripts
 
 ```bash
-npm run preview
+npm run dev       # Start local Vite dev server
+npm run build     # Build production bundle into dist/
+npm run preview   # Preview dist/ locally
+npm run deploy    # Manual build + publish dist/ to gh-pages
 ```
 
-## 📁 Project Structure
+## Optional Environment Variables
 
-```
-meet-portfolio/
+Copy [`.env.example`](.env.example) to `.env.local` for local testing, or configure them as **GitHub repository secrets** for automated builds:
+
+| Variable | Purpose | Default when unset |
+| --- | --- | --- |
+| `VITE_CONTACT_ENDPOINT` | POST URL (e.g., Formspree or Web3Forms) for direct in-page form submissions | Uses Gmail Web / Mail App / Copy Draft workflow |
+| `VITE_CF_ANALYTICS_TOKEN` | Cloudflare Web Analytics beacon token | Disabled (zero analytics requests) |
+| `VITE_UMAMI_WEBSITE_ID` | Umami site ID (requires `VITE_UMAMI_SCRIPT_URL`) | Disabled |
+| `VITE_UMAMI_SCRIPT_URL` | HTTPS URL of Umami tracker script | Disabled |
+
+## Project Structure
+
+```text
+Meet-Portfolio/
+├── .github/workflows/deploy.yml   # CI build + gh-pages deployment
+├── .env.example                   # Optional contact/analytics env vars
 ├── public/
-│   ├── resume/              # Place Meet_Chauhan_Resume.pdf here
+│   ├── CNAME                      # Custom domain (meetportfolio.dev)
+│   ├── 404.html                   # GitHub Pages SPA/resume redirect
 │   ├── favicon.svg
+│   ├── manifest.json
 │   ├── robots.txt
 │   ├── sitemap.xml
-│   └── manifest.json
+│   ├── google62a3740877bd1c91.html
+│   ├── Certificates/              # Verified certificate PDFs
+│   └── uploads/                   # Optimized WebP images, OG card & resume PDF
 ├── src/
 │   ├── components/
-│   │   ├── common/          # Reusable components
-│   │   │   ├── Navbar/
-│   │   │   ├── Footer/
-│   │   │   ├── ThemeToggle/
-│   │   │   ├── ScrollProgress/
-│   │   │   ├── BackToTop/
-│   │   │   ├── Loader/
-│   │   │   ├── Modal/
-│   │   │   ├── SectionTitle/
-│   │   │   ├── AnimatedCounter/
-│   │   │   ├── ParticleBackground/
-│   │   │   └── CustomCursor/
-│   │   └── sections/        # Page sections
-│   │       ├── Hero/
-│   │       ├── About/
-│   │       ├── Skills/
-│   │       ├── Projects/
-│   │       ├── Experience/
-│   │       ├── Certifications/
-│   │       ├── Education/
-│   │       ├── Statistics/
-│   │       ├── Resume/
-│   │       └── Contact/
-│   ├── data/                # Content data files
-│   ├── hooks/               # Custom React hooks
-│   ├── styles/              # Global styles
-│   ├── utils/               # Utility functions
+│   │   ├── common/                # Navbar, Footer, AIAssistant, ThemeToggle, Modal, etc.
+│   │   └── sections/              # Hero, About, Statistics, WhatIBuild, Skills, Projects, Experience, Certifications, Education, Resume, Contact
+│   ├── data/                      # Structured content (personalInfo, projects, skills, certifications, etc.)
+│   ├── hooks/                     # Custom React hooks
+│   ├── styles/                    # Typography, animations & global tokens
+│   ├── utils/                     # Navigation & helper utilities
 │   ├── App.jsx
-│   ├── App.module.css
 │   └── main.jsx
 ├── index.html
 ├── vite.config.js
-├── package.json
-└── README.md
+└── package.json
 ```
 
-## 📄 Resume Setup
+## Resume Path
 
-Place your resume PDF at:
+Replace the resume PDF at:
+
+```text
+public/uploads/Meet_Chauhan_Resume.pdf
 ```
-public/resume/Meet_Chauhan_Resume.pdf
-```
 
-The "View Resume" button will open it in a new tab, and "Download Resume" will trigger a download.
+All in-page previews, new-tab links, and download buttons point to `/uploads/Meet_Chauhan_Resume.pdf`.
 
-## 🌐 Deployment
+## Deployment
 
-### Vercel (Recommended)
-1. Push to GitHub
-2. Import project on [vercel.com](https://vercel.com)
-3. Vite is auto-detected — click Deploy
+Pushing to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which installs dependencies with `npm ci`, builds `dist/`, verifies critical files (`index.html`, `CNAME`, `robots.txt`, `sitemap.xml`, `manifest.json`), and publishes `dist/` to the `gh-pages` branch served at `https://meetportfolio.dev/`.
 
-### Netlify
-1. Push to GitHub
-2. Connect repo on [netlify.com](https://netlify.com)
-3. Build command: `npm run build`
-4. Publish directory: `dist`
-
-### GitHub Pages
-1. Install gh-pages: `npm install -D gh-pages`
-2. Add to package.json scripts: `"deploy": "gh-pages -d dist"`
-3. Run: `npm run build && npm run deploy`
-
-## ⌨️ Keyboard Shortcuts
+## Keyboard Shortcuts
 
 | Shortcut | Action |
-|----------|--------|
-| `Alt + T` | Toggle dark/light theme |
+| --- | --- |
+| `Alt + T` | Toggle dark / light theme |
+| `Escape` | Close open mobile menu, modal, or AI assistant |
 
-## 📝 Customization
+## Contact
 
-- **Content**: Edit files in `src/data/` to update personal information, skills, projects, etc.
-- **Theme Colors**: Modify CSS custom properties in `src/styles/globals.css`
-- **Fonts**: Change font imports in `src/styles/typography.css`
-
-## 📜 License
+- Portfolio: [https://meetportfolio.dev/](https://meetportfolio.dev/)
+- Email: [contact@meetportfolio.dev](mailto:contact@meetportfolio.dev)
+- LinkedIn: [linkedin.com/in/meetaj0369](https://www.linkedin.com/in/meetaj0369/)
+- GitHub: [github.com/MeetAj369](https://github.com/MeetAj369)
 
 © 2026 Meet Chauhan. All rights reserved.

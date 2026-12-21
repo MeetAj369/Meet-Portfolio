@@ -46,7 +46,7 @@ Systems:  HP TechPulse (QR Passports) & HP Mobile Store`
     output: `Status:   Available Immediately
 Seek:     Internships, Full Stack Roles
 Location: Anand, Gujarat (Remote OK)
-Email:    meetaj369@gmail.com`
+Email:    contact@meetportfolio.dev`
   }
 ];
 
@@ -138,7 +138,7 @@ const About = () => {
               <button
                 className={styles.infoCard}
                 onClick={() => {
-                  try { navigator.clipboard.writeText(personalInfo.email); } catch (_) {}
+                  try { navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {}); } catch (_) {}
                   const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`;
                   const win = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
                   if (!win || win.closed || typeof win.closed === 'undefined') {

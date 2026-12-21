@@ -178,9 +178,9 @@ while (true) {
 import { PageTransition, ShowcaseDeck } from './components';
 const theme = useTheme();
 export default function Portfolio() { return <AnimatedPortfolio />; }`,
-    description: 'A personal portfolio engineered with React 19 featuring dark/light adaptive theming, zero-lag multi-page slide transitions, custom interactive CLI terminal, interactive AI assistant, and responsive UI across desktop and mobile.',
+    description: 'A personal portfolio engineered with React 18 and Vite 8 featuring dark/light adaptive theming, zero-lag multi-page slide transitions, custom interactive CLI terminal, interactive AI assistant, and responsive UI across desktop and mobile.',
     shortDescription: 'Fast multi-page interactive portfolio with slide transitions, AI assistant, CLI & responsive mobile UI.',
-    technologies: ['React 19', 'Vite', 'CSS Modules', 'JavaScript', 'Liquid Glass'],
+    technologies: ['React 18', 'Vite 8', 'CSS Modules', 'JavaScript', 'Liquid Glass'],
     features: [
       'Hardware-accelerated multi-page horizontal slide transitions',
       'Interactive right slide-in mobile navigation drawer with portal isolation',

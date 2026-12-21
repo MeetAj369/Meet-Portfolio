@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, Copy, Check, ExternalLink, Clock, Sparkles, ArrowUpRight, MessageSquare, User, FileText } from 'lucide-react';
+import { Mail, MapPin, Send, Copy, Check, ExternalLink, Clock, Sparkles, ArrowUpRight, MessageSquare, User, FileText, AlertCircle, Loader2 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, WhatsappIcon } from '../../common/Icons/BrandIcons';
 import SectionTitle from '../../common/SectionTitle/SectionTitle';
 import { useScrollReveal } from '../../../hooks/useScrollReveal';
-import { handleSpotlightMove, handleSpotlightLeave } from '../../../hooks/useCardSpotlight';
 import { isValidEmail } from '../../../utils/helpers';
 import { personalInfo, socialLinks } from '../../../data/personalInfo';
 import styles from './Contact.module.css';
+
+const CONTACT_ENDPOINT = (import.meta.env.VITE_CONTACT_ENDPOINT || '').trim();
+const HAS_DIRECT_ENDPOINT = /^https:\/\//i.test(CONTACT_ENDPOINT);
 
 const Contact = () => {
   const revealRef = useScrollReveal({ children: true });
@@ -14,14 +16,19 @@ const Contact = () => {
     name: '',
     email: '',
     subject: '',
-    message: ''
+    message: '',
+    _gotcha: ''
   });
   const [errors, setErrors] = useState({});
   const [submitted, setSubmitted] = useState(false);
+  const [submitMode, setSubmitMode] = useState('draft'); // 'direct' | 'draft'
+  const [isSending, setIsSending] = useState(false);
+  const [sendError, setSendError] = useState('');
   const [copied, setCopied] = useState(false);
   const [draftCopied, setDraftCopied] = useState(false);
   const [lastEmailDetails, setLastEmailDetails] = useState(null);
 
+  const encodedEmail = encodeURIComponent(personalInfo.email);
   const linkedinLink = socialLinks.find(s => s.name === 'LinkedIn') || { url: 'https://www.linkedin.com/in/meetaj0369/' };
   const githubLink = socialLinks.find(s => s.name === 'GitHub') || { url: 'https://github.com/MeetAj369' };
   const whatsappUrl = `https://wa.me/919106477426?text=${encodeURIComponent('Hi Meet, I came across your portfolio and would love to connect!')}`;
@@ -92,19 +99,83 @@ const Contact = () => {
 
     setLastEmailDetails({ subject, body, plainText: bodyStr });
     setDraftCopied(false);
+    setSendError('');
 
     copyTextSafely(bodyStr);
 
     if (mode === 'gmail') {
-      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}&su=${subject}&body=${body}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodedEmail}&su=${subject}&body=${body}`;
       window.open(gmailUrl, '_blank', 'noopener,noreferrer');
     } else {
       const mailtoUrl = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
       window.location.href = mailtoUrl;
     }
 
+    setSubmitMode('draft');
     setSubmitted(true);
-    setFormData({ name: '', email: '', subject: '', message: '' });
+    setFormData({ name: '', email: '', subject: '', message: '', _gotcha: '' });
+  };
+
+  const handleDirectSubmit = async (e) => {
+    e.preventDefault();
+    if (!HAS_DIRECT_ENDPOINT) {
+      handleSendEmail('gmail');
+      return;
+    }
+
+    const newErrors = validate();
+    if (Object.keys(newErrors).length > 0) {
+      setErrors(newErrors);
+      return;
+    }
+
+    // Honeypot check: quietly ignore automated spam bots without claiming a real send
+    if (formData._gotcha.trim()) {
+      return;
+    }
+
+    const subjectStr = formData.subject.trim() || 'Portfolio Inquiry';
+    const bodyStr = `Hi Meet,\n\n${formData.message.trim()}\n\n---\nSent by: ${formData.name.trim()}\nReply-to: ${formData.email.trim()}`;
+    const encodedDetails = {
+      subject: encodeURIComponent(subjectStr),
+      body: encodeURIComponent(bodyStr),
+      plainText: bodyStr
+    };
+
+    setLastEmailDetails(encodedDetails);
+    setSendError('');
+    setIsSending(true);
+
+    try {
+      const res = await fetch(CONTACT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          subject: subjectStr,
+          message: formData.message.trim(),
+          _subject: `Portfolio Inquiry: ${subjectStr}`
+        })
+      });
+
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+
+      setSubmitMode('direct');
+      setSubmitted(true);
+      setFormData({ name: '', email: '', subject: '', message: '', _gotcha: '' });
+    } catch (_) {
+      setSendError(
+        `Could not send directly right now. Use Gmail Web, your Mail App, or copy the message below for ${personalInfo.email}.`
+      );
+    } finally {
+      setIsSending(false);
+    }
   };
 
   return (
@@ -118,7 +189,7 @@ const Contact = () => {
 
         {/* Floating Toast Notification */}
         {copied && (
-          <div className={styles.toast}>
+          <div className={styles.toast} role="status" aria-live="polite">
             <Check size={16} />
             <span>Copied {personalInfo.email} to clipboard!</span>
           </div>
@@ -145,7 +216,7 @@ const Contact = () => {
             </div>
             <div className={styles.channelBtnRow}>
               <a 
-                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}`} 
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodedEmail}`} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className={styles.channelBtnPrimary}
@@ -220,25 +291,36 @@ const Contact = () => {
           <div className={`${styles.formColumn} reveal`}>
             <div className={styles.formHeader}>
               <h3 className={styles.formTitle}>Send a Direct Message</h3>
-              <p className={styles.formSubtitle}>Fills a formatted draft ready to send via Gmail or your mail app</p>
+              <p className={styles.formSubtitle}>
+                {HAS_DIRECT_ENDPOINT
+                  ? `Sends directly to ${personalInfo.email}, with Gmail & Mail App options below`
+                  : `Prepares a formatted draft for ${personalInfo.email} via Gmail, Mail App, or copy`}
+              </p>
             </div>
 
             {submitted ? (
               <div className={styles.successMessage}>
                 <div className={styles.successIconWrap}>
-                  <Send size={36} className={styles.successIcon} />
+                  {submitMode === 'direct' ? (
+                    <Check size={36} className={styles.successIcon} />
+                  ) : (
+                    <Send size={36} className={styles.successIcon} />
+                  )}
                 </div>
-                <h3>Message Draft Generated!</h3>
+                <h3>{submitMode === 'direct' ? 'Message Sent!' : 'Message Draft Generated!'}</h3>
                 <p>
-                  Your message has been formatted for <strong>{personalInfo.email}</strong>. 
-                  Choose an option below to open and dispatch anytime:
+                  {submitMode === 'direct' ? (
+                    <>Thanks for reaching out! Your message was delivered to <strong>{personalInfo.email}</strong>. I&apos;ll reply within 24 hours.</>
+                  ) : (
+                    <>Your message has been formatted for <strong>{personalInfo.email}</strong>. Choose an option below to open and dispatch anytime:</>
+                  )}
                 </p>
 
                 <div className={styles.successActions}>
-                  {lastEmailDetails && (
+                  {submitMode === 'draft' && lastEmailDetails && (
                     <>
                       <a 
-                        href={`https://mail.google.com/mail/?view=cm&fs=1&to=${personalInfo.email}&su=${lastEmailDetails.subject}&body=${lastEmailDetails.body}`}
+                        href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodedEmail}&su=${lastEmailDetails.subject}&body=${lastEmailDetails.body}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.submitBtn}
@@ -266,7 +348,11 @@ const Contact = () => {
                     </>
                   )}
                   <button 
-                    onClick={() => setSubmitted(false)} 
+                    type="button"
+                    onClick={() => {
+                      setSubmitted(false);
+                      setSendError('');
+                    }} 
                     className={styles.resetFormBtn}
                   >
                     Write Another Message
@@ -274,7 +360,19 @@ const Contact = () => {
                 </div>
               </div>
             ) : (
-              <form className={styles.form} onSubmit={(e) => { e.preventDefault(); handleSendEmail('gmail'); }} noValidate>
+              <form className={styles.form} onSubmit={handleDirectSubmit} noValidate>
+                {/* Honeypot anti-spam trap (hidden from real users & assistive tech) */}
+                <input
+                  type="text"
+                  name="_gotcha"
+                  value={formData._gotcha}
+                  onChange={handleChange}
+                  className={styles.honeypot}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                />
+
                 <div className={styles.formGroup}>
                   <label htmlFor="name" className={styles.formLabel}>Your Name</label>
                   <div className={styles.inputIconWrap}>
@@ -283,6 +381,7 @@ const Contact = () => {
                       type="text" 
                       id="name" 
                       name="name" 
+                      autoComplete="name"
                       value={formData.name} 
                       onChange={handleChange} 
                       className={`${styles.formInput} ${styles.formInputWithIcon} ${errors.name ? styles.inputError : ''}`} 
@@ -301,6 +400,7 @@ const Contact = () => {
                       type="email" 
                       id="email" 
                       name="email" 
+                      autoComplete="email"
                       value={formData.email} 
                       onChange={handleChange} 
                       className={`${styles.formInput} ${styles.formInputWithIcon} ${errors.email ? styles.inputError : ''}`} 
@@ -345,26 +445,57 @@ const Contact = () => {
                   </div>
                   {errors.message && <span className={styles.formError}>{errors.message}</span>}
                 </div>
+
+                {sendError && (
+                  <div className={styles.sendErrorBox} role="alert">
+                    <AlertCircle size={16} />
+                    <span>{sendError}</span>
+                  </div>
+                )}
                 
                 <div className={styles.formBtnGroup}>
-                  <button 
-                    type="button" 
-                    onClick={() => handleSendEmail('gmail')} 
-                    className={styles.submitBtn}
-                    title="Open pre-filled draft directly in Gmail Web"
-                  >
-                    <ExternalLink size={18} />
-                    <span>Send via Gmail Web</span>
-                  </button>
-                  <button 
-                    type="button" 
-                    onClick={() => handleSendEmail('mailto')} 
-                    className={styles.secondarySubmitBtn}
-                    title="Open in your default mail app (Outlook, Apple Mail, etc.)"
-                  >
-                    <Mail size={18} />
-                    <span>Send via Default Mail App</span>
-                  </button>
+                  {HAS_DIRECT_ENDPOINT ? (
+                    <>
+                      <button
+                        type="submit"
+                        disabled={isSending}
+                        className={styles.submitBtn}
+                      >
+                        {isSending ? <Loader2 size={18} className={styles.spinIcon} /> : <Send size={18} />}
+                        <span>{isSending ? 'Sending...' : 'Send Message'}</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleSendEmail('gmail')}
+                        className={styles.secondarySubmitBtn}
+                        title="Open pre-filled draft directly in Gmail Web"
+                      >
+                        <ExternalLink size={18} />
+                        <span>Open in Gmail Web</span>
+                      </button>
+                    </>
+                  ) : (
+                    <>
+                      <button 
+                        type="button" 
+                        onClick={() => handleSendEmail('gmail')} 
+                        className={styles.submitBtn}
+                        title="Open pre-filled draft directly in Gmail Web"
+                      >
+                        <ExternalLink size={18} />
+                        <span>Send via Gmail Web</span>
+                      </button>
+                      <button 
+                        type="button" 
+                        onClick={() => handleSendEmail('mailto')} 
+                        className={styles.secondarySubmitBtn}
+                        title="Open in your default mail app (Outlook, Apple Mail, etc.)"
+                      >
+                        <Mail size={18} />
+                        <span>Send via Default Mail App</span>
+                      </button>
+                    </>
+                  )}
                 </div>
               </form>
             )}
