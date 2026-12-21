@@ -3,7 +3,7 @@ import {
   MapPin, 
   GraduationCap, 
   Mail, 
-  Circle, 
+  Briefcase, 
   Terminal as TerminalIcon,
   Zap,
   Award,
@@ -126,16 +126,21 @@ const About = () => {
           <div className={styles.rightColumn}>
             <div className={styles.infoGrid}>
               <div className={styles.infoCard}>
-                <div className={styles.iconWrapper}><MapPin className={styles.icon} /></div>
-                <span className={styles.label}>Location</span>
-                <span className={styles.value}>{personalInfo.location}</span>
+                <div className={styles.iconWrapper}><MapPin size={18} className={styles.icon} /></div>
+                <div className={styles.infoMeta}>
+                  <span className={styles.label}>Location</span>
+                  <span className={styles.value}>{personalInfo.location}</span>
+                </div>
               </div>
               <div className={styles.infoCard}>
-                <div className={styles.iconWrapper}><GraduationCap className={styles.icon} /></div>
-                <span className={styles.label}>Education</span>
-                <span className={styles.value}>BCA (CGPA: 8.73), CVMU</span>
+                <div className={styles.iconWrapper}><GraduationCap size={18} className={styles.icon} /></div>
+                <div className={styles.infoMeta}>
+                  <span className={styles.label}>Education</span>
+                  <span className={styles.value}>BCA (8.73 CGPA), CVMU</span>
+                </div>
               </div>
               <button
+                type="button"
                 className={styles.infoCard}
                 onClick={() => {
                   try { navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {}); } catch (_) {}
@@ -148,14 +153,21 @@ const About = () => {
                 style={{ textAlign: 'left', cursor: 'pointer', fontFamily: 'inherit', width: '100%' }}
                 title="Click to compose in Gmail (copies address to clipboard)"
               >
-                <div className={styles.iconWrapper}><Mail className={styles.icon} /></div>
-                <span className={styles.label}>Email</span>
-                <span className={styles.value}>{personalInfo.email}</span>
+                <div className={styles.iconWrapper}><Mail size={18} className={styles.icon} /></div>
+                <div className={styles.infoMeta}>
+                  <span className={styles.label}>Email</span>
+                  <span className={styles.value}>{personalInfo.email}</span>
+                </div>
               </button>
               <div className={styles.infoCard}>
-                <div className={styles.iconWrapper}><Circle fill="currentColor" className={`${styles.icon} ${styles.statusIcon}`} /></div>
-                <span className={styles.label}>Status</span>
-                <span className={styles.value}>Available for Internships &amp; Jobs</span>
+                <div className={styles.iconWrapper}><Briefcase size={18} className={styles.icon} /></div>
+                <div className={styles.infoMeta}>
+                  <span className={styles.label}>Status</span>
+                  <span className={styles.value}>
+                    <span className={styles.inlineStatusDot} aria-hidden="true" />
+                    Available for Internships &amp; Jobs
+                  </span>
+                </div>
               </div>
             </div>
 

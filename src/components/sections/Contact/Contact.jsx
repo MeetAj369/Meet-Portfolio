@@ -200,7 +200,7 @@ const Contact = () => {
           {/* Channel 1: Email Me */}
           <div className={styles.primaryChannelCard}>
             <div className={styles.channelIconWrap}>
-              <Mail size={22} color="white" />
+              <Mail size={19} />
             </div>
             <div className={styles.channelMeta}>
               <span className={styles.channelTag}>Email</span>
@@ -242,7 +242,7 @@ const Contact = () => {
             className={`${styles.primaryChannelCard} ${styles.interactiveCard}`}
           >
             <div className={styles.channelIconWrap}>
-              <LinkedinIcon size={22} color="white" />
+              <LinkedinIcon size={19} />
             </div>
             <div className={styles.channelMeta}>
               <span className={styles.channelTag}>LinkedIn</span>
@@ -267,7 +267,7 @@ const Contact = () => {
             className={`${styles.primaryChannelCard} ${styles.interactiveCard}`}
           >
             <div className={styles.channelIconWrap}>
-              <GithubIcon size={22} color="white" />
+              <GithubIcon size={19} />
             </div>
             <div className={styles.channelMeta}>
               <span className={styles.channelTag}>Code</span>
@@ -552,7 +552,7 @@ const Contact = () => {
 
             {/* Location & Timezone Summary */}
             <div className={styles.locationCard}>
-              <div className={styles.locIcon}><MapPin size={20} color="white" /></div>
+              <div className={styles.locIcon}><MapPin size={18} /></div>
               <div className={styles.locText}>
                 <div className={styles.locTitle}>Based in Anand, Gujarat, India</div>
                 <div className={styles.locSubtitle}>Open to remote worldwide & on-site software engineering roles</div>

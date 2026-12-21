@@ -11,20 +11,20 @@
 
 .eyebrow {
   display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
   color: var(--accent-text);
-  margin-bottom: 12px;
-  text-transform: uppercase;
+  margin-bottom: 8px;
 }
 
 .title {
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
-  font-weight: 800;
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 500;
   color: var(--text-primary);
-  margin-bottom: 12px;
-  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+  letter-spacing: -0.025em;
 }
 
 .subtitle {
@@ -38,91 +38,62 @@
   gap: 22px;
 }
 
-/* Liquid Glass Stat Card */
 .statCard {
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-xl);
-  padding: 34px 24px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 22px;
   text-align: center;
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: border-color 0.2s ease, transform 0.2s ease;
   position: relative;
   overflow: hidden;
-  box-shadow: var(--glass-shadow), var(--glass-specular);
 }
 
-.statCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--accent-gradient);
-  opacity: 0.85;
-}
-
+.statCard::before,
 .statCard::after {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -60%;
-  width: 50%;
-  height: 200%;
-  background: linear-gradient(60deg, transparent, rgba(255, 255, 255, 0.16), transparent);
-  transform: rotate(25deg);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.statCard:hover::after {
-  opacity: 1;
-  animation: shimmerSweep 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  display: none;
 }
 
 [data-theme='light'] .statCard {
-  background: rgba(255, 255, 255, 0.82);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 10px 25px rgba(158, 76, 36, 0.08), inset 0 1.5px 1.5px #ffffff;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
 }
 
 .statCard:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--glass-shadow-hover), var(--liquid-glow);
-  border-color: var(--accent-primary);
-  background: var(--glass-bg-hover);
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
 }
 
 [data-theme='light'] .statCard:hover {
-  background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 18px 40px rgba(158, 76, 36, 0.16), inset 0 2px 2px #ffffff;
+  background: #ffffff;
+  border-color: var(--border-hover);
 }
 
 .iconWrap {
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: var(--accent-gradient);
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 20px;
-  color: #fff;
-  box-shadow: 0 6px 20px rgba(217, 138, 91, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+  margin: 0 auto 14px;
+  color: var(--accent-text);
 }
 
 .statValue {
-  font-size: 2.3rem;
-  font-weight: 800;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  line-height: 1;
-  margin-bottom: 10px;
+  font-family: var(--font-heading);
+  font-size: 2.35rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: none;
+  -webkit-background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  background-clip: border-box;
+  line-height: 1.05;
+  margin-bottom: 8px;
 }
 
 .statLabel {

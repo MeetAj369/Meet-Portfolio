@@ -378,15 +378,15 @@
 
 [data-theme='light'] .questionChip {
   background: #ffffff;
-  border: 1px solid rgba(158, 76, 36, 0.2);
-  color: #1e1b4b;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  box-shadow: 0 1px 2px rgba(24, 24, 27, 0.05);
 }
 
 [data-theme='light'] .questionChip:hover {
-  background: #eef2ff;
-  border-color: #d98a5b;
-  color: #7f3c1b;
+  background: var(--bg-tertiary);
+  border-color: var(--border-hover);
+  color: var(--accent-primary);
 }
 
 /* Messages Area */
@@ -689,9 +689,9 @@
 }
 
 [data-theme='light'] .voiceNoticeBar {
-  background: #eef2ff;
-  color: #26282e;
-  border-top: 1px solid rgba(158, 76, 36, 0.2);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-top: 1px solid var(--border);
 }
 
 .voiceNoticeClose {

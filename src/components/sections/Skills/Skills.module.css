@@ -16,16 +16,12 @@
 }
 
 .title {
-  font-family: var(--font-heading, var(--font-heading));
+  font-family: var(--font-heading);
   font-size: clamp(2rem, 3.5vw, 2.75rem);
-  font-weight: 800;
+  font-weight: 500;
   color: var(--text-primary);
   margin-bottom: 8px;
   letter-spacing: -0.025em;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
   display: inline-block;
   overflow-wrap: break-word;
 }
@@ -88,15 +84,15 @@
 }
 
 .tabActive {
-  background: var(--accent-gradient) !important;
-  color: #ffffff !important;
-  box-shadow: 0 6px 20px rgba(217, 138, 91, 0.45), inset 0 1.5px 1.5px rgba(255, 255, 255, 0.45) !important;
+  background: var(--ink-btn-bg) !important;
+  color: var(--ink-btn-fg) !important;
+  box-shadow: none !important;
   border-color: transparent !important;
-  transform: translateY(-2px);
+  transform: none;
 }
 
 [data-theme='light'] .tabActive {
-  box-shadow: 0 6px 20px rgba(158, 76, 36, 0.35), inset 0 1.5px 1.5px rgba(255, 255, 255, 0.6) !important;
+  box-shadow: none !important;
 }
 
 /* Skills Container & Bento Grid */
@@ -119,88 +115,32 @@
 }
 
 .bentoCard {
-  background: radial-gradient(
-      480px circle at var(--spot-x, 50%) var(--spot-y, 50%),
-      rgba(217, 138, 91, 0.13),
-      transparent 55%
-    ),
-    var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-xl);
-  padding: 24px 26px;
-  box-shadow: var(--glass-shadow), var(--glass-specular);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  animation: bentoCascadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  animation: bentoCascadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
 }
 
+.bentoCard::before,
 .bentoCard::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-  pointer-events: none;
-}
-
-/* Staggered cascade entrance for bento cards */
-.bentoCard:nth-child(1) { animation-delay: 0.03s; }
-.bentoCard:nth-child(2) { animation-delay: 0.07s; }
-.bentoCard:nth-child(3) { animation-delay: 0.11s; }
-.bentoCard:nth-child(4) { animation-delay: 0.15s; }
-.bentoCard:nth-child(5) { animation-delay: 0.19s; }
-.bentoCard:nth-child(6) { animation-delay: 0.23s; }
-.bentoCard:nth-child(n+7) { animation-delay: 0.27s; }
-
-@keyframes bentoCascadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.bentoCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--accent-gradient);
-  opacity: 0.65;
-  transition: opacity 0.3s ease;
+  display: none;
 }
 
 [data-theme='light'] .bentoCard {
-  background: radial-gradient(
-      480px circle at var(--spot-x, 50%) var(--spot-y, 50%),
-      rgba(158, 76, 36, 0.08),
-      transparent 55%
-    ),
-    rgba(255, 255, 255, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 10px 28px rgba(158, 76, 36, 0.07), inset 0 1.5px 1.5px #ffffff;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
 }
 
 .bentoCard:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent-primary);
-  box-shadow: var(--glass-shadow-hover), var(--liquid-glow);
-}
-
-.bentoCard:hover::before {
-  opacity: 1;
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
 }
 
 /* Bento Header */

@@ -27,7 +27,7 @@ const Education = () => {
               <div key={index} className={styles.timelineItem}>
                 <div className={styles.timelineTrack}>
                   <div className={styles.timelineNode}>
-                    <Icon size={22} color="white" />
+                    <Icon size={19} />
                   </div>
                 </div>
 

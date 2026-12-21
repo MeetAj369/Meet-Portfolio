@@ -55,16 +55,16 @@
 .filterTabActive,
 [data-theme='light'] .filterTab.filterTabActive,
 [data-theme='light'] .filterTabActive {
-  background: var(--accent-gradient) !important;
-  color: #ffffff !important;
+  background: var(--ink-btn-bg) !important;
+  color: var(--ink-btn-fg) !important;
   border-color: transparent !important;
-  box-shadow: 0 4px 18px rgba(217, 138, 91, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.45) !important;
-  transform: translateY(-2px);
+  box-shadow: none !important;
+  transform: none;
 }
 
 [data-theme='light'] .filterTab.filterTabActive,
 [data-theme='light'] .filterTabActive {
-  box-shadow: 0 4px 18px rgba(158, 76, 36, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.6) !important;
+  box-shadow: none !important;
 }
 
 .searchWrap {
@@ -141,14 +141,13 @@
 .resetSearchBtn {
   margin-top: 16px;
   padding: 9px 22px;
-  background: var(--accent-gradient);
-  color: #fff;
+  background: var(--ink-btn-bg);
+  color: var(--ink-btn-fg);
   border-radius: var(--radius-full);
   font-size: 0.875rem;
   font-weight: 600;
   cursor: pointer;
   border: none;
-  box-shadow: 0 4px 15px rgba(217, 138, 91, 0.4);
 }
 
 .projectsGrid {
@@ -201,54 +200,9 @@
   }
 }
 
-.projectCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
-  pointer-events: none;
-  z-index: 2;
-}
-
-/* Glass Specular Shimmer Beam */
+.projectCard::before,
 .projectCard::after {
-  content: '';
-  position: absolute;
-  top: -60%;
-  left: -130%;
-  width: 70%;
-  height: 220%;
-  background: linear-gradient(
-    115deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0) 30%,
-    rgba(255, 255, 255, 0.12) 50%,
-    rgba(255, 255, 255, 0) 70%,
-    transparent 100%
-  );
-  transform: rotate(25deg);
-  pointer-events: none;
-  z-index: 5;
-  opacity: 0;
-}
-
-[data-theme='light'] .projectCard::after {
-  background: linear-gradient(
-    115deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0) 25%,
-    rgba(255, 255, 255, 0.32) 50%,
-    rgba(255, 255, 255, 0) 75%,
-    transparent 100%
-  );
-}
-
-.projectCard:hover::after {
-  opacity: 1;
-  animation: glassSpecularSweep 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  display: none;
 }
 
 @keyframes glassSpecularSweep {

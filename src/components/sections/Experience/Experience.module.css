@@ -16,10 +16,9 @@
   left: 50%;
   top: 0;
   bottom: 0;
-  width: 2px;
-  background: var(--accent-gradient);
+  width: 1px;
+  background: var(--border);
   transform: translateX(-50%);
-  box-shadow: 0 0 16px rgba(217, 138, 91, 0.5), 0 0 32px rgba(108, 168, 152, 0.25);
 }
 
 .timelineItem {
@@ -44,43 +43,28 @@
 .timelineDot {
   position: absolute;
   top: 40px;
-  width: 16px;
-  height: 16px;
-  background: var(--accent-gradient);
-  border: 3px solid var(--bg-primary);
+  width: 10px;
+  height: 10px;
+  background: var(--accent-primary);
+  border: 2px solid var(--bg-primary);
   border-radius: 50%;
   z-index: 1;
-  box-shadow: 0 0 16px rgba(217, 138, 91, 0.75), 0 0 30px rgba(108, 168, 152, 0.35);
-  animation: dotPulseGlow 2.8s ease-in-out infinite;
-}
-
-@keyframes dotPulseGlow {
-  0%, 100% {
-    box-shadow: 0 0 12px rgba(217, 138, 91, 0.7), 0 0 24px rgba(108, 168, 152, 0.3);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(217, 138, 91, 0.95), 0 0 40px rgba(108, 168, 152, 0.55);
-  }
 }
 
 .timelineItem:nth-child(odd) .timelineDot {
-  right: -8px;
+  right: -5px;
 }
 
 .timelineItem:nth-child(even) .timelineDot {
-  left: -8px;
+  left: -5px;
 }
 
-/* Liquid Glass Timeline Card */
 .timelineCard {
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-xl);
-  padding: 26px 28px;
-  box-shadow: var(--glass-shadow), var(--glass-specular);
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
   display: inline-block;
   width: 100%;
   position: relative;
@@ -88,44 +72,36 @@
 }
 
 .timelineCard::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  display: none;
 }
 
 [data-theme='light'] .timelineCard {
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 10px 25px rgba(158, 76, 36, 0.08), inset 0 1.5px 1.5px #ffffff;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
 }
 
 .timelineCard:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--glass-shadow-hover), var(--liquid-glow);
-  border-color: var(--accent-primary);
-  background: var(--glass-bg-hover);
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
 }
 
 [data-theme='light'] .timelineCard:hover {
-  background: rgba(255, 255, 255, 0.95);
-  box-shadow: 0 16px 35px rgba(158, 76, 36, 0.16), inset 0 2px 2px #ffffff;
+  background: #ffffff;
+  border-color: var(--border-hover);
 }
 
 .timelineIcon {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: var(--accent-gradient);
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #fff;
+  color: var(--accent-text);
   margin-bottom: 14px;
-  box-shadow: 0 4px 15px rgba(217, 138, 91, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4);
 }
 
 .timelineItem:nth-child(odd) .timelineIcon {
@@ -164,7 +140,7 @@
   gap: 6px;
   color: var(--text-secondary);
   font-size: 0.775rem;
-  font-family: 'Inter', monospace;
+  font-family: var(--font-mono);
   background: rgba(255, 255, 255, 0.04);
   padding: 4px 10px;
   border-radius: var(--radius-full);
@@ -182,23 +158,21 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #10b981;
-  background: rgba(16, 185, 129, 0.1);
-  border: 1px solid rgba(16, 185, 129, 0.25);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #2f9e66;
+  background: rgba(47, 158, 102, 0.1);
+  border: 1px solid rgba(47, 158, 102, 0.25);
   border-radius: var(--radius-full);
-  padding: 4px 12px;
-  margin-bottom: 12px;
-  box-shadow: 0 0 12px rgba(16, 185, 129, 0.15);
+  padding: 3px 10px;
+  margin-bottom: 10px;
 }
 
 .currentDot {
   width: 6px;
   height: 6px;
-  background-color: #10b981;
+  background-color: #2f9e66;
   border-radius: 50%;
-  animation: pulse 2s infinite;
 }
 
 @keyframes pulse {

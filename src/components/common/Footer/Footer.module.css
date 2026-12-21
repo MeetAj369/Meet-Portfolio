@@ -166,11 +166,10 @@ button.footerContactItem:hover {
 }
 
 .footerSocialLink:hover {
-  background: var(--accent-gradient) !important;
-  color: #ffffff !important;
+  background: var(--ink-btn-bg) !important;
+  color: var(--ink-btn-fg) !important;
   border-color: transparent !important;
-  transform: translateY(-3px) scale(1.1);
-  box-shadow: 0 10px 25px rgba(217, 138, 91, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.4) !important;
+  transform: translateY(-2px);
 }
 
 .footerSocialLink:active {
@@ -180,7 +179,7 @@ button.footerContactItem:hover {
 
 .divider {
   height: 1px;
-  background: linear-gradient(90deg, transparent, var(--glass-border), rgba(217, 138, 91, 0.35), var(--glass-border), transparent);
+  background: var(--border);
   margin: 44px 0 24px;
 }
 

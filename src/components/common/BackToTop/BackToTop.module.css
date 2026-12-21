@@ -34,11 +34,11 @@
 }
 
 .backToTop:hover {
-  background: var(--accent-gradient) !important;
-  color: #ffffff !important;
+  background: var(--ink-btn-bg) !important;
+  color: var(--ink-btn-fg) !important;
   border-color: transparent !important;
-  transform: scale(1.1) translateY(-3px);
-  box-shadow: 0 12px 28px rgba(217, 138, 91, 0.5) !important;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md) !important;
 }
 
 @media (max-width: 768px) {
