@@ -16,8 +16,8 @@ import { personalInfo } from '../../../data/personalInfo';
 import styles from './AIAssistant.module.css';
 
 const QUICK_PROMPTS = [
-  { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker — his WealthPulse MERN + PWA finance app." },
-  { label: "🌐 GenOS (MERN + AI Live)", query: "Tell me about GenOS — his live generational intelligence platform." },
+  { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker - his WealthPulse MERN + PWA finance app." },
+  { label: "🌐 GenOS (MERN + AI Live)", query: "Tell me about GenOS - his live generational intelligence platform." },
   { label: "🚀 CareerSync (Hackathon)", query: "What did Meet build in the TechSprint 2.0 Hackathon?" },
   { label: "💡 Why Hire Meet?", query: "Why should we hire Meet for a Full-Stack developer role?" },
   { label: "🛠️ Tech Stack & MERN/Python", query: "What are his strongest database & backend skills?" },
@@ -220,7 +220,7 @@ const getAIResponse = (query) => {
     q.includes('council of 11')
   ) {
     return {
-      text: `🌐 **GenOS — Generational Intelligence & Chrono-Cultural OS (Live Flagship)**:\n\n• **Overview**: Unites **ChronoShift + CuspLab** into a full-stack **MERN + AI** platform exploring **11 human generations across 186 years (1883–2069)**.\n• **ChronoShift 11-Era Engine**: Dynamically transforms CSS design tokens, typography, and textures across 11 eras (from 1890s broadsheet to 2065 holographic HUD).\n• **Council of 11 & Translator**: Real-time SSE AI debate arena between generations plus Cross-Era Message Translator (1918 Telegraph -> 2062 Shared Node).\n• **CuspLab DNA & Stress-Tester**: 6D behavioral DNA profiler with SVG Radar Charts, MongoDB \`$facet\` analytics, Policy Stress-Tester & 2025–2069 Future Scenario Lab.\n• **Stack**: React 19, Node.js, Express, MongoDB, Tailwind v4, Gemini/OpenAI + local RAG fallback.`,
+      text: `🌐 **GenOS - Generational Intelligence & Chrono-Cultural OS (Live Flagship)**:\n\n• **Overview**: Unites **ChronoShift + CuspLab** into a full-stack **MERN + AI** platform exploring **11 human generations across 186 years (1883–2069)**.\n• **ChronoShift 11-Era Engine**: Dynamically transforms CSS design tokens, typography, and textures across 11 eras (from 1890s broadsheet to 2065 holographic HUD).\n• **Council of 11 & Translator**: Real-time SSE AI debate arena between generations plus Cross-Era Message Translator (1918 Telegraph -> 2062 Shared Node).\n• **CuspLab DNA & Stress-Tester**: 6D behavioral DNA profiler with SVG Radar Charts, MongoDB \`$facet\` analytics, Policy Stress-Tester & 2025–2069 Future Scenario Lab.\n• **Stack**: React 19, Node.js, Express, MongoDB, Tailwind v4, Gemini/OpenAI + local RAG fallback.`,
       actions: [
         { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View GitHub Repo', url: 'https://github.com/MeetAj369/GenOS' },
@@ -282,7 +282,7 @@ const getAIResponse = (query) => {
     q.includes('money')
   ) {
     return {
-      text: `💰 **HP Personal Expense Tracker (WealthPulse MERN & PWA Finance OS — Live)**:\n\n• **Core Concept**: Built around **"understand your money in seconds"** — one-line smart NLP transaction parsing (\`"₹595 fuel UPI Shell pump"\`), wallet transfers, custom categories & bill splitting (\`Paid / Pending\`).\n• **Multi-Wallet & Intelligence**: Atomic balance tracking across Bank Accounts, UPI Wallets, Credit Cards & Cash, dynamic **WealthPulse Score (0–100)**, Safe-to-Spend daily runway & What-If financial simulator.\n• **Fixed Bills & Statements**: 30-day upcoming due queue with 1-tap recording, annual subscription reality check, Chart.js 4 analytics, Command Palette (\`Ctrl+K\`), and CSV/JSON/PDF export.\n• **MERN + Offline PWA Stack**: React 19, Vite 6, Tailwind CSS 4, React Router 7, Express, MongoDB + Mongoose 8 (9 models, 11 API routes, Zod, JWT, Helmet, embedded MongoDB persistence), Service Worker (\`sw.js\`) offline queue & live Render cloud deployment.`,
+      text: `💰 **HP Personal Expense Tracker (WealthPulse MERN & PWA Finance OS - Live)**:\n\n• **Core Concept**: Built around **"understand your money in seconds"** - one-line smart NLP transaction parsing (\`"₹595 fuel UPI Shell pump"\`), wallet transfers, custom categories & bill splitting (\`Paid / Pending\`).\n• **Multi-Wallet & Intelligence**: Atomic balance tracking across Bank Accounts, UPI Wallets, Credit Cards & Cash, dynamic **WealthPulse Score (0–100)**, Safe-to-Spend daily runway & What-If financial simulator.\n• **Fixed Bills & Statements**: 30-day upcoming due queue with 1-tap recording, annual subscription reality check, Chart.js 4 analytics, Command Palette (\`Ctrl+K\`), and CSV/JSON/PDF export.\n• **MERN + Offline PWA Stack**: React 19, Vite 6, Tailwind CSS 4, React Router 7, Express, MongoDB + Mongoose 8 (9 models, 11 API routes, Zod, JWT, Helmet, embedded MongoDB persistence), Service Worker (\`sw.js\`) offline queue & live Render cloud deployment.`,
       actions: [
         { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
         { label: 'View GitHub Repository', url: 'https://github.com/MeetAj369/HP-Expense-Tracker' },
@@ -346,7 +346,7 @@ const getAIResponse = (query) => {
     q.includes('data science')
   ) {
     return {
-      text: `🏆 **Meet's Verified Certifications**:\n\n1. **Building AI-Powered Search with MongoDB Vector Search** — MongoDB, Inc. (Dec 2026 · Credly Verified)\n2. **Artificial Intelligence (AI)** — Techfest @IIT Bombay\n3. **Machine Learning (ML)** — Techfest @IIT Bombay\n4. **Claude AI** — AI-Assisted Coding, Debugging & Developer Workflows (Anthropic)\n5. **Data Science** — Data Analysis & Visualization Fundamentals\n6. **Web Development & SQL Database Management** — Full Stack, Relational Schemas & Normalization`,
+      text: `🏆 **Meet's Verified Certifications**:\n\n1. **Building AI-Powered Search with MongoDB Vector Search** - MongoDB, Inc. (Dec 2026 · Credly Verified)\n2. **Artificial Intelligence (AI)** - Techfest @IIT Bombay\n3. **Machine Learning (ML)** - Techfest @IIT Bombay\n4. **Claude AI** - AI-Assisted Coding, Debugging & Developer Workflows (Anthropic)\n5. **Data Science** - Data Analysis & Visualization Fundamentals\n6. **Web Development & SQL Database Management** - Full Stack, Relational Schemas & Normalization`,
       actions: [
         { label: 'Verify MongoDB Credly Badge', url: 'https://www.credly.com/badges/9c86e183-0701-462c-b0cc-f588eddd556d' },
         { label: 'View Verified Credentials', onClick: () => scrollToSection('certifications') }
@@ -655,7 +655,7 @@ const AIAssistant = ({ initialOpen = false }) => {
       };
 
       recognition.onnomatch = () => {
-        showVoiceStatus("Didn't catch that clearly — tap the mic and speak a bit closer.");
+        showVoiceStatus("Didn't catch that clearly - tap the mic and speak a bit closer.");
       };
 
       recognition.onerror = (event) => {

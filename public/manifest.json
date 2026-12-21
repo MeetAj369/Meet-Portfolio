@@ -1,7 +1,7 @@
 {
-  "name": "Meet Chauhan — Portfolio",
+  "name": "Meet Chauhan - Portfolio",
   "short_name": "Meet Portfolio",
-  "description": "Personal portfolio of Meet Chauhan — Full Stack & Frontend Developer (MERN, React, Next.js, Python FastAPI & AI).",
+  "description": "Meet Chauhan - Full stack, AI & MERN developer (React, Next.js, Node.js, MongoDB, and Python FastAPI).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#111214",

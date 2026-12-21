@@ -17,7 +17,7 @@
   line-gap-override: 0%;
 }
 
-/* Type scale — fonts loaded non-blockingly in index.html */
+/* Type scale - fonts loaded non-blockingly in index.html */
 :root {
   --font-heading: 'Newsreader', 'Newsreader Fallback', Georgia, 'Times New Roman', serif;
   --font-body: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;

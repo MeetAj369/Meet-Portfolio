@@ -7,7 +7,7 @@
   contain: strict;
 }
 
-/* Restrained warm ambient tone — no neon blobs */
+/* Restrained warm ambient tone - no neon blobs */
 .glowPrimary {
   position: absolute;
   top: -22%;

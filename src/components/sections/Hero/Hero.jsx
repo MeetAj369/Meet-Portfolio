@@ -120,7 +120,7 @@ const Hero = () => {
               type="button"
               onClick={() => {
                 try { navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {}); } catch (_) {}
-                const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`;
+                const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry - Meet Chauhan')}`;
                 const win = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
                 if (!win || win.closed || typeof win.closed === 'undefined') {
                   window.location.href = `mailto:${personalInfo.email}`;
@@ -154,7 +154,7 @@ const Hero = () => {
                   />
                   <img
                     src="/uploads/photo.jpg"
-                    alt="Meet Chauhan — Full Stack & Frontend Developer"
+                    alt="Meet Chauhan - Full Stack & Frontend Developer"
                     className={styles.photo}
                     width="380"
                     height="380"

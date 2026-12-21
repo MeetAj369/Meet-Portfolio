@@ -2,12 +2,12 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 
-/* Global styles — order matters */
+/* Global styles - order matters */
 import './styles/typography.css';
 import './styles/animations.css';
 import './styles/globals.css';
 
-/* Optional privacy-friendly analytics — disabled unless configured via env vars */
+/* Optional privacy-friendly analytics - disabled unless configured via env vars */
 function loadAnalytics() {
   if (typeof document === 'undefined' || !import.meta.env.PROD) return;
 

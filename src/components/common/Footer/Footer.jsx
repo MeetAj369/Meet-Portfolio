@@ -81,7 +81,7 @@ const Footer = () => {
             <h2 className={styles.footerTitle}>Contact</h2>
             <div className={styles.footerLinks}>
               <a
-                href={`mailto:${personalInfo.email}?subject=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`}
+                href={`mailto:${personalInfo.email}?subject=${encodeURIComponent('Portfolio Inquiry - Meet Chauhan')}`}
                 className={styles.footerContactItem}
                 onClick={handleEmailCopy}
                 title="Click to email Meet Chauhan"

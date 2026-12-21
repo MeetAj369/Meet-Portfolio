@@ -1,7 +1,7 @@
 export const projects = [
   {
     id: 1,
-    title: 'HP Personal Expense Tracker — WealthPulse MERN & PWA Finance OS',
+    title: 'HP Personal Expense Tracker - WealthPulse MERN & PWA Finance OS',
     fileName: 'nlpParser.js',
     codeSnippet: `// One-line NLP Quick Entry + WealthPulse MERN Engine
 const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
@@ -27,7 +27,7 @@ const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
   },
   {
     id: 2,
-    title: 'GenOS — Generational Intelligence & Chrono-Cultural OS',
+    title: 'GenOS - Generational Intelligence & Chrono-Cultural OS',
     fileName: 'GenOS.jsx',
     codeSnippet: `// ChronoShift + CuspLab Unified MERN + AI Engine
 const debate = await genOs.streamCouncil({
@@ -55,7 +55,7 @@ const debate = await genOs.streamCouncil({
   },
   {
     id: 3,
-    title: 'CareerSync — AI Career Guidance Platform',
+    title: 'CareerSync - AI Career Guidance Platform',
     fileName: 'CareerSync.tsx',
     codeSnippet: `const careerSync = new AIPlatform({
   paths: 49, fields: 11,
@@ -82,7 +82,7 @@ await careerSync.matchMentor(assessment);`,
   },
   {
     id: 4,
-    title: 'HP TechPulse — Enterprise IT Asset Lifecycle & Gadget Health Intelligence',
+    title: 'HP TechPulse - Enterprise IT Asset Lifecycle & Gadget Health Intelligence',
     fileName: 'gadget_passport.php',
     codeSnippet: `function calculate_health_score($conn, $gadget_id) {
   $score = 100 - min(30, floor($age_months / 2));
@@ -113,7 +113,7 @@ await careerSync.matchMentor(assessment);`,
   },
   {
     id: 5,
-    title: 'HP Mobile Store — Full-Stack E-Commerce & Retail POS Platform',
+    title: 'HP Mobile Store - Full-Stack E-Commerce & Retail POS Platform',
     fileName: 'invoice.php',
     codeSnippet: `// Pure PHP PDF Tax Invoice & POS Billing Engine
 $items = mysqli_query($conn, "SELECT m.name, oi.quantity, oi.price 

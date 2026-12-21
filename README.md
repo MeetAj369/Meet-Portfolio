@@ -1,6 +1,6 @@
-# Meet Chauhan — Personal Portfolio
+# Meet Chauhan - Personal Portfolio
 
-Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer — MERN, React, Next.js, Python FastAPI & AI), hosted on GitHub Pages with a custom domain at **[https://meetportfolio.dev/](https://meetportfolio.dev/)**.
+Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer - MERN, React, Next.js, Python FastAPI & AI), hosted on GitHub Pages with a custom domain at **[https://meetportfolio.dev/](https://meetportfolio.dev/)**.
 
 ![Live](https://img.shields.io/badge/Live-meetportfolio.dev-6366f1?style=flat)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react)
@@ -10,36 +10,36 @@ Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer — 
 
 ## Highlights
 
-- **Dark & Light Themes** — Persisted in `localStorage` with `Alt + T` keyboard shortcut and FOUC prevention.
-- **Performance First** — Responsive WebP portrait (`320w` / `640w` / `760w`) with LCP preload, metric-adjusted font fallbacks, non-blocking Google Fonts, and `React.lazy` section code splitting.
-- **Accessible & Responsive** — Desktop (`1440px+`) through mobile (`390px`) layouts, portal-isolated right slide-in mobile drawer, keyboard `Escape` handling, and ARIA labels.
-- **Ask Meet's AI** — Lazy-loaded conversational assistant with voice input/readout (Web Speech API) covering projects, stack, education, certifications, and resume download.
-- **SEO & Discoverability** — Canonical URL, Open Graph/Twitter cards, JSON-LD `Person` schema (including `hasCredential`), `manifest.json`, `robots.txt`, and `sitemap.xml`.
-- **Contact Options** — Direct email (`contact@meetportfolio.dev`), LinkedIn, GitHub, WhatsApp, draft composer (Gmail Web / mail app / copy text), and optional env-gated in-page POST form (`VITE_CONTACT_ENDPOINT`).
+- **Dark & Light Themes** - Persisted in `localStorage` with `Alt + T` keyboard shortcut and FOUC prevention.
+- **Performance First** - Responsive WebP portrait (`320w` / `640w` / `760w`) with LCP preload, metric-adjusted font fallbacks, non-blocking Google Fonts, and `React.lazy` section code splitting.
+- **Accessible & Responsive** - Desktop (`1440px+`) through mobile (`390px`) layouts, portal-isolated right slide-in mobile drawer, keyboard `Escape` handling, and ARIA labels.
+- **Ask Meet's AI** - Lazy-loaded conversational assistant with voice input/readout (Web Speech API) covering projects, stack, education, certifications, and resume download.
+- **SEO & Discoverability** - Canonical URL, Open Graph/Twitter cards, JSON-LD `Person` schema (including `hasCredential`), `manifest.json`, `robots.txt`, and `sitemap.xml`.
+- **Contact Options** - Direct email (`contact@meetportfolio.dev`), LinkedIn, GitHub, WhatsApp, draft composer (Gmail Web / mail app / copy text), and optional env-gated in-page POST form (`VITE_CONTACT_ENDPOINT`).
 
 ## Sections
 
-1. **Hero** — Introduction, typewriter role strip, portrait showcase, and credential marquee
-2. **About Me** — Bio, core strengths, active R&D strip, and interactive CLI card
-3. **Statistics** — Animated key metrics
-4. **What I Build** — Core engineering domains
-5. **Skills** — Categorized technical stack
-6. **Projects** — Featured projects with code preview & detail modals
-7. **Experience** — Career and hackathon timeline
-8. **Certifications** — Verified credentials (including **MongoDB Vector Search** Credly badge + PDF viewer)
-9. **Education** — Academic background (CVMU BCA `8.73 CGPA` & LSBU Foundation)
-10. **Resume** — In-page PDF preview modal, new-tab view, and download
-11. **Contact** — Primary channels, direct message form, availability status, and WhatsApp link
-12. **Footer** — Quick navigation, branded contact links, and copyright
+1. **Hero** - Introduction, typewriter role strip, portrait showcase, and credential marquee
+2. **About Me** - Bio, core strengths, active R&D strip, and interactive CLI card
+3. **Statistics** - Animated key metrics
+4. **What I Build** - Core engineering domains
+5. **Skills** - Categorized technical stack
+6. **Projects** - Featured projects with code preview & detail modals
+7. **Experience** - Career and hackathon timeline
+8. **Certifications** - Verified credentials (including **MongoDB Vector Search** Credly badge + PDF viewer)
+9. **Education** - Academic background (CVMU BCA `8.73 CGPA` & LSBU Foundation)
+10. **Resume** - In-page PDF preview modal, new-tab view, and download
+11. **Contact** - Primary channels, direct message form, availability status, and WhatsApp link
+12. **Footer** - Quick navigation, branded contact links, and copyright
 
 ## Featured Projects
 
-- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** — [Live](https://hp-expense-tracker.onrender.com) · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
-- **GenOS (Generational Intelligence OS)** — [Live](https://meetaj369.github.io/GenOS/) · [GitHub](https://github.com/MeetAj369/GenOS)
-- **CareerSync (TechSprint 2.0 Hackathon)** — Next.js 16, React 19, FastAPI & PostgreSQL
-- **HP TechPulse (Enterprise IT Asset Lifecycle)** — [GitHub](https://github.com/MeetAj369/HP-TechPulse)
-- **HP Mobile Store (E-Commerce & POS)** — [Live](https://meetaj369.github.io/HP_MobileStore_Final/) · [GitHub](https://github.com/MeetAj369/HP_MobileStore_Final)
-- **AI Chat Assistant** — [GitHub](https://github.com/MeetAj369/AI-Chat-Assistant)
+- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** - [Live](https://hp-expense-tracker.onrender.com) · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
+- **GenOS (Generational Intelligence OS)** - [Live](https://meetaj369.github.io/GenOS/) · [GitHub](https://github.com/MeetAj369/GenOS)
+- **CareerSync (TechSprint 2.0 Hackathon)** - Next.js 16, React 19, FastAPI & PostgreSQL
+- **HP TechPulse (Enterprise IT Asset Lifecycle)** - [GitHub](https://github.com/MeetAj369/HP-TechPulse)
+- **HP Mobile Store (E-Commerce & POS)** - [Live](https://meetaj369.github.io/HP_MobileStore_Final/) · [GitHub](https://github.com/MeetAj369/HP_MobileStore_Final)
+- **AI Chat Assistant** - [GitHub](https://github.com/MeetAj369/AI-Chat-Assistant)
 
 ## Tech Stack
 

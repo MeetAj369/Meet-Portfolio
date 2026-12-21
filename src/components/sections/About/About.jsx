@@ -36,9 +36,9 @@ const TERMINAL_COMMANDS = [
   },
   {
     cmd: 'meet --projects',
-    output: `Flagship: HP Expense Tracker — MERN + PWA Finance OS (Live)
-Live AI:  GenOS — 11-Era MERN + AI OS (Live)
-Hackathon: CareerSync — 49+ Career Paths (Next+FastAPI)
+    output: `Flagship: HP Expense Tracker - MERN + PWA Finance OS (Live)
+Live AI:  GenOS - 11-Era MERN + AI OS (Live)
+Hackathon: CareerSync - 49+ Career Paths (Next+FastAPI)
 Systems:  HP TechPulse (QR Passports) & HP Mobile Store`
   },
   {
@@ -144,7 +144,7 @@ const About = () => {
                 className={styles.infoCard}
                 onClick={() => {
                   try { navigator.clipboard?.writeText(personalInfo.email)?.catch(() => {}); } catch (_) {}
-                  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry — Meet Chauhan')}`;
+                  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(personalInfo.email)}&su=${encodeURIComponent('Portfolio Inquiry - Meet Chauhan')}`;
                   const win = window.open(gmailUrl, '_blank', 'noopener,noreferrer');
                   if (!win || win.closed || typeof win.closed === 'undefined') {
                     window.location.href = `mailto:${personalInfo.email}`;

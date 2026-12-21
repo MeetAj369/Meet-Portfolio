@@ -56,7 +56,7 @@ const Resume = () => {
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className={styles.btnOutline} 
-                aria-label="New Tab — Open Resume PDF"
+                aria-label="New Tab - Open Resume PDF"
               >
                 <ExternalLink size={18} /> New Tab
               </a>
@@ -64,7 +64,7 @@ const Resume = () => {
                 href={RESUME_URL} 
                 download="Meet_Chauhan_Resume.pdf" 
                 className={styles.btnOutline} 
-                aria-label="Download PDF — Meet Chauhan Resume"
+                aria-label="Download PDF - Meet Chauhan Resume"
               >
                 <Download size={18} /> Download PDF
               </a>
@@ -98,7 +98,7 @@ const Resume = () => {
                   <FileText size={18} />
                 </div>
                 <div>
-                  <h3 className={styles.modalTitle}>Meet Chauhan — Resume</h3>
+                  <h3 className={styles.modalTitle}>Meet Chauhan - Resume</h3>
                   <p className={styles.modalSubtitle}>Bachelor of Computer Applications (8.73 CGPA) • Full Stack Developer</p>
                 </div>
               </div>

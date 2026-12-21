@@ -85,7 +85,7 @@ export const certifications = [
   },
   {
     id: 8,
-    title: 'AI Bootcamp — Intelligent Systems & Deployment',
+    title: 'AI Bootcamp - Intelligent Systems & Deployment',
     issuer: 'Tech Bootcamp',
     date: '2024',
     description: 'Intensive practical training covering full-lifecycle machine learning pipelines, dataset preparation, model tuning, and web API integration.',

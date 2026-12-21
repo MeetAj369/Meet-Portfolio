@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import styles from './ScrollProgress.module.css';
 
-// GPU transform scaleX bar — zero React re-renders & zero layout reflows on scroll
+// GPU transform scaleX bar - zero React re-renders & zero layout reflows on scroll
 const ScrollProgress = () => {
   const barRef = useRef(null);
 
