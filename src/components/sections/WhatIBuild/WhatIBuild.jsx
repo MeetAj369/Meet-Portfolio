@@ -12,12 +12,12 @@ const BUILD_PILLARS = [
     title: 'Web Applications',
     tag: 'Frontend & Full-Stack',
     icon: Globe,
-    description: 'Responsive, fast, and accessible single-page web applications with modern component architecture, state management, and intuitive UX.',
+    description: 'Responsive single-page apps with clean component structure, offline PWA caching, and straightforward navigation.',
     capabilities: [
-      'React 19, Next.js 16, Vite & Offline-First PWA engineering',
-      'Dynamic multi-era theming, Command Palettes & Liquid Glass UI',
-      'Mobile-first responsive layouts across all device viewports',
-      'JWT session management, Service Workers & secure API routing'
+      'React 19, Next.js 16, Vite & offline-first PWA apps',
+      'Light/dark theming, keyboard navigation & command palettes',
+      'Mobile-first layouts tested across phones and desktops',
+      'JWT sessions, service workers & clean API routing'
     ],
     proofProject: 'HP Expense Tracker & GenOS',
     proofTarget: 'projects',
@@ -41,15 +41,15 @@ const BUILD_PILLARS = [
   },
   {
     id: 'database-systems',
-    title: 'Database & Enterprise Systems',
-    tag: 'Schemas & Data Engines',
+    title: 'Database & Internal Tools',
+    tag: 'Schemas & Dashboards',
     icon: Database,
-    description: 'Normalized database architectures, ACID transactional workflows, enterprise asset management, and role-based access control.',
+    description: 'Structured relational and document schemas, ticket workflows, asset tracking, and role-based dashboards.',
     capabilities: [
-      'Normalized 3NF relational schemas in PostgreSQL & MySQL (up to 18 tables)',
-      'Digital Gadget Passports™ with verifiable cryptographic QR codes',
-      '5-stage IT support ticket lifecycles with full audit logging',
-      'Automated Written Down Value (WDV) asset depreciation schedules'
+      'Normalized 3NF schemas in PostgreSQL & MySQL (up to 18 tables)',
+      'Digital asset passports with QR codes and printable PDFs',
+      '5-stage IT support ticket tracking with audit logs',
+      'Written Down Value (WDV) depreciation calculations'
     ],
     proofProject: 'HP TechPulse & CareerSync',
     proofTarget: 'projects',
@@ -60,7 +60,7 @@ const BUILD_PILLARS = [
     title: 'Automation & Python Tools',
     tag: 'APIs & AI Integration',
     icon: Cpu,
-    description: 'High-throughput asynchronous backends, AI/LLM integrations, automated document processing, and background calculation engines.',
+    description: 'REST APIs, streaming responses, LLM integrations, and automated PDF/Word exports.',
     capabilities: [
       'Node.js + Express & Python FastAPI microservices with SSE streaming',
       'Hybrid Gemini/Claude LLM orchestration & vector RAG fallbacks',
@@ -81,7 +81,7 @@ const WhatIBuild = () => {
       <div className="container">
         <SectionTitle
           title="What I Build"
-          subtitle="Translating modern software engineering skills into production-grade systems"
+          subtitle="The kinds of web apps, APIs, and data tools I work on most."
         />
 
         <div className={styles.pillarsGrid}>

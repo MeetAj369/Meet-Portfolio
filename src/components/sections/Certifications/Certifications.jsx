@@ -32,7 +32,7 @@ const Certifications = () => {
   return (
     <section id="certifications" className={styles.section} ref={revealRef}>
       <div className="container">
-        <SectionTitle title="Certifications" subtitle="Validated skills & achievements" />
+        <SectionTitle title="Certifications" subtitle="Courses, badges, and certificates completed so far." />
         
         <div className={styles.certsGrid}>
           {(certifications || []).map((cert, index) => {

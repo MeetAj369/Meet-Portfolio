@@ -17,7 +17,7 @@ const Education = () => {
   return (
     <section id="education" className={styles.educationSection} ref={revealRef}>
       <div className="container">
-        <SectionTitle title="Education" subtitle="Academic background & qualifications" />
+        <SectionTitle title="Education" subtitle="Where I've studied and what I'm currently working on." />
         
         <div className={styles.educationTimeline}>
           {education.map((item, index) => {

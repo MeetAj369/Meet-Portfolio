@@ -13,9 +13,9 @@ const Statistics = () => {
     <section id="statistics" className={styles.statsSection} ref={revealRef}>
       <div className="container">
         <div className={styles.header}>
-          <span className={styles.eyebrow}>ACHIEVEMENTS</span>
-          <h2 className={styles.title}>By The <span className="gradient-text">Numbers</span></h2>
-          <p className={styles.subtitle}>A snapshot of verified project history and software engineering momentum</p>
+          <span className={styles.eyebrow}>Snapshot</span>
+          <h2 className={styles.title}>By the numbers</h2>
+          <p className={styles.subtitle}>Projects, certifications, coursework, and commits so far.</p>
         </div>
 
         <div className={styles.statsGrid}>

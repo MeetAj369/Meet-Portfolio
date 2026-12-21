@@ -183,8 +183,8 @@ const Contact = () => {
       <div className="container">
         {/* Action-Oriented Title & Subtitle */}
         <SectionTitle 
-          title="Let's build something." 
-          subtitle="I'm currently open to Job, freelance opportunities, collaborations and interesting development projects." 
+          title="Contact" 
+          subtitle="Open to internships, full-stack roles, and straightforward project collaborations." 
         />
 
         {/* Floating Toast Notification */}
@@ -203,9 +203,9 @@ const Contact = () => {
               <Mail size={22} color="white" />
             </div>
             <div className={styles.channelMeta}>
-              <span className={styles.channelTag}>PRIMARY CHANNEL</span>
+              <span className={styles.channelTag}>Email</span>
               <h3 className={styles.channelTitle}>Email Me</h3>
-              <p className={styles.channelDesc}>Direct inquiries, job offers & project proposals</p>
+              <p className={styles.channelDesc}>Best for job roles, internships, and project details</p>
               <a 
                 href={`mailto:${personalInfo.email}`}
                 className={styles.channelActionLink}
@@ -245,11 +245,11 @@ const Contact = () => {
               <LinkedinIcon size={22} color="white" />
             </div>
             <div className={styles.channelMeta}>
-              <span className={styles.channelTag}>PROFESSIONAL NETWORK</span>
+              <span className={styles.channelTag}>LinkedIn</span>
               <h3 className={styles.channelTitle}>
                 LinkedIn <ArrowUpRight size={18} className={styles.arrowIcon} />
               </h3>
-              <p className={styles.channelDesc}>Connect, review background & message directly</p>
+              <p className={styles.channelDesc}>Work history, education, and direct messages</p>
               <span className={styles.channelHandle}>linkedin.com/in/meetaj0369</span>
             </div>
             <div className={styles.channelBtnRow}>
@@ -270,11 +270,11 @@ const Contact = () => {
               <GithubIcon size={22} color="white" />
             </div>
             <div className={styles.channelMeta}>
-              <span className={styles.channelTag}>CODE & CONTRIBUTIONS</span>
+              <span className={styles.channelTag}>Code</span>
               <h3 className={styles.channelTitle}>
                 GitHub <ArrowUpRight size={18} className={styles.arrowIcon} />
               </h3>
-              <p className={styles.channelDesc}>Explore repositories, hackathons & code commits</p>
+              <p className={styles.channelDesc}>Repositories, source code, and recent commits</p>
               <span className={styles.channelHandle}>github.com/MeetAj369</span>
             </div>
             <div className={styles.channelBtnRow}>
@@ -531,8 +531,8 @@ const Contact = () => {
             {/* Secondary WhatsApp Channel (Discreet & Subordinate) */}
             <div className={styles.secondaryChannelBox}>
               <div className={styles.secondaryHeader}>
-                <span className={styles.secondaryBadge}>SECONDARY CHANNEL</span>
-                <span className={styles.secondaryLabel}>Quick messaging & casual inquiries</span>
+                <span className={styles.secondaryBadge}>WhatsApp</span>
+                <span className={styles.secondaryLabel}>Quick questions</span>
               </div>
               <p className={styles.secondaryDesc}>
                 For formal opportunities, please use Email or LinkedIn above. For quick questions or casual chats:

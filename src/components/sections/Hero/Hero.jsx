@@ -62,36 +62,35 @@ const Hero = () => {
         <div className={styles.left}>
           <div className={`${styles.badge} ${styles.heroReveal}`} style={{ animationDelay: '0.03s' }}>
             <span className={styles.dot} />
-            Available for opportunities
+            Open to internships &amp; full-time roles
           </div>
 
           <p className={`${styles.greeting} ${styles.heroReveal}`} style={{ animationDelay: '0.07s' }}>
-            Hi there, I'm
+            Hi, I&apos;m
           </p>
           <h1 className={`${styles.name} ${styles.heroReveal}`} style={{ animationDelay: '0.11s' }}>
-            <span className="gradient-text-animated">Meet</span>{' '}Chauhan
+            Meet Chauhan
           </h1>
 
           <div className={`${styles.typeRow} ${styles.heroReveal}`} style={{ animationDelay: '0.15s' }}>
-            <span className={styles.typePre}>I'm a </span>
+            <span className={styles.typePre}>I work as a </span>
             <span className={styles.typeText}>{text}</span>
             <span className={styles.typeCursor} aria-hidden="true">|</span>
           </div>
 
           <p className={`${styles.bio} ${styles.heroReveal}`} style={{ animationDelay: '0.19s' }}>
-            Full Stack &amp; Frontend Developer passionate about building high-performance
-            web applications, enterprise platforms, and AI-powered systems. BCA undergraduate
-            (<strong>CGPA: 8.73</strong>) at Charutar Vidya Mandal University, Anand, Gujarat.
+            I build practical full-stack web apps with React, Next.js, Node.js, and Python.
+            Currently pursuing my BCA (<strong>8.73 CGPA</strong>) at Charutar Vidya Mandal University in Anand, Gujarat.
           </p>
 
           {/* Recruiter Context Banner */}
           <div className={`${styles.currentlyBanner} ${styles.heroReveal}`} style={{ animationDelay: '0.23s' }}>
             <div className={styles.currentlyHeader}>
               <span className={styles.currentlyPulse} />
-              <span className={styles.currentlyTag}>CURRENT FOCUS</span>
+              <span className={styles.currentlyTag}>Recently</span>
             </div>
             <p className={styles.currentlyText}>
-              Shipping full-stack MERN &amp; PWA apps like <strong>HP Expense Tracker</strong> &amp; <strong>GenOS</strong> alongside <strong>CareerSync</strong>, strengthening <strong>React 19, Next.js 16 &amp; Python FastAPI</strong>, and open for <strong>Job opportunities</strong>.
+              Shipped <strong>HP Expense Tracker</strong> (MERN + offline PWA) and <strong>GenOS</strong>, built <strong>CareerSync</strong> for TechSprint 2.0, and earned the <strong>MongoDB Vector Search</strong> badge.
             </p>
           </div>
 

@@ -10,7 +10,7 @@ const highlights = [
   { icon: Briefcase, label: 'Full Stack', desc: 'MERN, Next.js & Python' },
   { icon: GraduationCap, label: 'BCA (8.73)', desc: 'Charutar Vidya Mandal Univ' },
   { icon: Award, label: '9+ Certs', desc: 'MongoDB, IIT Bombay AI & SQL' },
-  { icon: FileText, label: '7+ Flagships', desc: 'Expense Tracker, GenOS & AI' },
+  { icon: FileText, label: '7+ Projects', desc: 'Expense Tracker, GenOS & more' },
 ];
 
 const Resume = () => {
@@ -38,10 +38,10 @@ const Resume = () => {
       <div className="container">
         <div className={`${styles.card} reveal`}>
           <div className={styles.left}>
-            <span className={styles.eyebrow}>OFFICIAL CV & RESUME</span>
-            <h2 className={styles.title}>My <span className="gradient-text">Resume</span></h2>
+            <span className={styles.eyebrow}>Resume</span>
+            <h2 className={styles.title}>Curriculum Vitae</h2>
             <p className={styles.desc}>
-              View or download my verified resume directly. Includes full details on my technical stack, project history, education, and certifications.
+              Preview or download my current PDF resume with details on my stack, projects, education, and certificates.
             </p>
             <div className={styles.btns}>
               <button 
@@ -98,7 +98,7 @@ const Resume = () => {
                   <FileText size={18} />
                 </div>
                 <div>
-                  <h3 className={styles.modalTitle}>Meet Chauhan — Official Verified Resume</h3>
+                  <h3 className={styles.modalTitle}>Meet Chauhan — Resume</h3>
                   <p className={styles.modalSubtitle}>Bachelor of Computer Applications (8.73 CGPA) • Full Stack Developer</p>
                 </div>
               </div>

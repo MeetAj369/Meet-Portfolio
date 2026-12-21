@@ -485,33 +485,49 @@ const AIAssistant = ({ initialOpen = false }) => {
     };
   }, []);
 
-  // Lock background body scroll and listen for Escape key when chat is open
+  // Hard scroll lock on both <html> and <body> when chat is open
   useEffect(() => {
-    if (isOpen) {
-      const scrollY = window.scrollY;
-      const prevOverflow = document.body.style.overflow;
-      const prevPosition = document.body.style.position;
-      const prevTop = document.body.style.top;
-      const prevWidth = document.body.style.width;
+    if (!isOpen) return undefined;
+    const scrollY = window.scrollY;
+    const html = document.documentElement;
+    const body = document.body;
+    const prevHtmlOverflow = html.style.overflow;
+    const prevHtmlOverscroll = html.style.overscrollBehavior;
+    const prevOverflow = body.style.overflow;
+    const prevPosition = body.style.position;
+    const prevTop = body.style.top;
+    const prevLeft = body.style.left;
+    const prevRight = body.style.right;
+    const prevWidth = body.style.width;
+    const prevOverscroll = body.style.overscrollBehavior;
 
-      document.body.style.overflow = 'hidden';
-      document.body.style.position = 'fixed';
-      document.body.style.top = `-${scrollY}px`;
-      document.body.style.width = '100%';
+    html.style.overflow = 'hidden';
+    html.style.overscrollBehavior = 'none';
+    body.style.overflow = 'hidden';
+    body.style.position = 'fixed';
+    body.style.top = `-${scrollY}px`;
+    body.style.left = '0';
+    body.style.right = '0';
+    body.style.width = '100%';
+    body.style.overscrollBehavior = 'none';
 
-      const handleKeyDown = (e) => {
-        if (e.key === 'Escape') setIsOpen(false);
-      };
-      window.addEventListener('keydown', handleKeyDown);
-      return () => {
-        document.body.style.overflow = prevOverflow;
-        document.body.style.position = prevPosition;
-        document.body.style.top = prevTop;
-        document.body.style.width = prevWidth;
-        window.scrollTo(0, scrollY);
-        window.removeEventListener('keydown', handleKeyDown);
-      };
-    }
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setIsOpen(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      html.style.overflow = prevHtmlOverflow;
+      html.style.overscrollBehavior = prevHtmlOverscroll;
+      body.style.overflow = prevOverflow;
+      body.style.position = prevPosition;
+      body.style.top = prevTop;
+      body.style.left = prevLeft;
+      body.style.right = prevRight;
+      body.style.width = prevWidth;
+      body.style.overscrollBehavior = prevOverscroll;
+      window.scrollTo(0, scrollY);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
   }, [isOpen]);
 
   const stopSpeaking = () => {
@@ -847,18 +863,15 @@ const AIAssistant = ({ initialOpen = false }) => {
         <button
           className={styles.fabBtn}
           onClick={() => setIsOpen(true)}
-          title="Ask Meet's AI Anything"
-          aria-label="Ask Meet's AI Assistant"
+          title="Ask about Meet"
+          aria-label="Ask about Meet"
         >
           <div className={styles.fabIconWrap}>
-            <Bot size={20} className={styles.botIcon} />
+            <Bot size={18} className={styles.botIcon} />
           </div>
           <span className={styles.fabLabel}>
             <span className={styles.liveDot} />
-            Ask Meet's AI
-          </span>
-          <span className={styles.fabAiBadge}>
-            <Sparkles size={12} className={styles.fabSparkle} />
+            Ask about Meet
           </span>
         </button>
       )}
@@ -881,9 +894,9 @@ const AIAssistant = ({ initialOpen = false }) => {
                 </div>
                 <div>
                   <h3 className={styles.headerTitle}>
-                    Ask Me Anything About Meet <Sparkles size={15} className={styles.headerSparkle} />
+                    Ask about Meet
                   </h3>
-                  <p className={styles.headerSubtitle}>I can answer questions about Meet's experience, projects, and skills.</p>
+                  <p className={styles.headerSubtitle}>Quick answers on projects, stack, education, and contact info.</p>
                 </div>
               </div>
               <button
@@ -905,7 +918,7 @@ const AIAssistant = ({ initialOpen = false }) => {
               >
                 {msg.sender === 'bot' && (
                   <div className={styles.botAvatar}>
-                    <Sparkles size={14} color="#6366f1" />
+                    <Sparkles size={14} color="#d98a5b" />
                   </div>
                 )}
                 <div className={`${styles.bubble} ${msg.sender === 'user' ? styles.userBubble : styles.botBubble}`}>
@@ -968,7 +981,7 @@ const AIAssistant = ({ initialOpen = false }) => {
             {isTyping && (
               <div className={`${styles.messageRow} ${styles.botRow}`}>
                 <div className={styles.botAvatar}>
-                  <Sparkles size={14} color="#6366f1" />
+                  <Sparkles size={14} color="#d98a5b" />
                 </div>
                 <div className={`${styles.bubble} ${styles.botBubble}`}>
                   <div className={styles.typingIndicator}>

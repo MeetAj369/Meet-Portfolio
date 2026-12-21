@@ -40,7 +40,7 @@ const Projects = () => {
   return (
     <section id="projects" className={styles.section} ref={revealRef}>
       <div className="container">
-        <SectionTitle title="Featured Projects" subtitle="Academic, Hackathon & Enterprise Systems" />
+        <SectionTitle title="Projects" subtitle="Personal builds, coursework, and hackathon work." />
         
         {/* Controls: Filter Tabs + Search */}
         <div className={styles.controlsWrap}>
@@ -60,7 +60,7 @@ const Projects = () => {
             <Search size={16} className={styles.searchIcon} />
             <input
               type="text"
-              placeholder="Search tech (e.g. Next.js, Python, MySQL)..."
+              placeholder="Search by tech or title..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className={styles.searchInput}

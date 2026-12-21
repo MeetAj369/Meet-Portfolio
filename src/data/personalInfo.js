@@ -2,7 +2,7 @@ export const personalInfo = {
   name: 'Meet Chauhan',
   firstName: 'Meet',
   lastName: 'Chauhan',
-  headline: 'Full Stack & Frontend Developer (ReactJS / NodeJS / Python) | Anand, Gujarat, India',
+  headline: 'Full-Stack Developer (React, Node.js, Next.js & Python) | Anand, Gujarat',
   location: 'Anand, Gujarat, India',
   email: 'contact@meetportfolio.dev',
   phone: '+91 91064 77426',
@@ -10,13 +10,12 @@ export const personalInfo = {
   github: 'https://github.com/MeetAj369',
   portfolio: 'https://meetportfolio.dev/',
   resumePath: '/uploads/Meet_Chauhan_Resume.pdf',
-  about: `Tech-enthusiastic BCA undergraduate with hands-on experience in Full Stack Web Development across MERN (MongoDB, Express, ReactJS, NodeJS), Next.js, Python FastAPI, TypeScript, PHP, and PostgreSQL/MySQL. Proven ability to architect, build, and deploy scalable MERN, PWA, and AI web applications such as HP Expense Tracker, GenOS, CareerSync, and HP TechPulse. Holds certifications in AI, Machine Learning, MongoDB Vector Search, and Data Science.`,
+  about: `I'm a BCA student at Charutar Vidya Mandal University (8.73 CGPA) focused on full-stack web development with React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Python FastAPI. Most of my learning happens by shipping real apps end to end—from database schema design and APIs to responsive frontends—like HP Expense Tracker, GenOS, CareerSync, and HP TechPulse.`,
   roles: [
-    'Full Stack Developer',
-    'MERN & Next.js Engineer',
-    'ReactJS & Frontend Developer',
-    'Python & FastAPI Developer',
-    'AI Systems Builder'
+    'Full-Stack Developer',
+    'React & Next.js Developer',
+    'MERN Stack Builder',
+    'Python & FastAPI Developer'
   ],
   currentlyLearning: ['React 19', 'Next.js 16', 'MongoDB & Express', 'FastAPI', 'Tailwind CSS 4', 'AI/ML'],
   education: {

@@ -1,27 +1,27 @@
-/* Metric-adjusted local fallbacks reduce CLS when Google Fonts swap in */
+/* Metric-adjusted local fallbacks keep layout steady while Google Fonts load */
 @font-face {
-  font-family: 'Inter Fallback';
+  font-family: 'DM Sans Fallback';
   src: local('Arial');
-  size-adjust: 107%;
-  ascent-override: 90.2%;
-  descent-override: 22.48%;
+  size-adjust: 103.5%;
+  ascent-override: 93%;
+  descent-override: 25%;
   line-gap-override: 0%;
 }
 
 @font-face {
-  font-family: 'Space Grotesk Fallback';
-  src: local('Arial');
-  size-adjust: 102.5%;
+  font-family: 'Newsreader Fallback';
+  src: local('Georgia');
+  size-adjust: 95%;
   ascent-override: 96%;
-  descent-override: 24%;
+  descent-override: 26%;
   line-gap-override: 0%;
 }
 
 /* Type scale — fonts loaded non-blockingly in index.html */
 :root {
-  --font-heading: 'Space Grotesk', 'Space Grotesk Fallback', sans-serif;
-  --font-body: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-heading: 'Newsreader', 'Newsreader Fallback', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --fs-xs: 0.75rem;    /* 12px */
   --fs-sm: 0.875rem;   /* 14px */
   --fs-base: 1rem;     /* 16px */
@@ -32,23 +32,34 @@
   --fs-3xl: 2.5rem;    /* 40px */
   --fs-4xl: 3.5rem;    /* 56px */
   --fs-5xl: 4.5rem;    /* 72px */
-  --lh-tight: 1.1;
+  --lh-tight: 1.12;
   --lh-snug: 1.3;
-  --lh-normal: 1.6;
-  --lh-relaxed: 1.8;
+  --lh-normal: 1.62;
+  --lh-relaxed: 1.78;
   --ls-tight: -0.02em;
   --ls-normal: 0;
-  --ls-wide: 0.05em;
-  --ls-wider: 0.1em;
+  --ls-wide: 0.04em;
+  --ls-wider: 0.08em;
 }
 
-h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: var(--lh-tight); letter-spacing: var(--ls-tight); color: var(--text-primary); }
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-tight);
+  color: var(--text-primary);
+}
 h1 { font-size: var(--fs-4xl); }
 h2 { font-size: var(--fs-3xl); }
 h3 { font-size: var(--fs-2xl); }
 h4 { font-size: var(--fs-xl); }
 
-p { font-family: var(--font-body); font-size: var(--fs-base); line-height: var(--lh-normal); color: var(--text-secondary); }
+p {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--lh-normal);
+  color: var(--text-secondary);
+}
 
 .mono { font-family: var(--font-mono); }
 

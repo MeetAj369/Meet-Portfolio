@@ -5,7 +5,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(6, 11, 23, 0.94);
+  background: rgba(17, 18, 20, 0.94);
   pointer-events: none;
   transition: opacity 0.18s ease-out;
 }
@@ -28,7 +28,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, #6366f1 0%, #22d3ee 50%, #a855f7 100%);
+  background: linear-gradient(90deg, #d98a5b 0%, #6ca898 50%, #c49b66 100%);
   transform-origin: left center;
   animation: progressSweep 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
@@ -60,8 +60,8 @@
   inset: 0;
   border-radius: 50%;
   border: 3px solid transparent;
-  border-top-color: #6366f1;
-  border-right-color: #22d3ee;
+  border-top-color: #d98a5b;
+  border-right-color: #6ca898;
   animation: spinOrbit 0.6s linear infinite;
 }
 
@@ -70,8 +70,8 @@
   inset: 8px;
   border-radius: 50%;
   border: 2.5px solid transparent;
-  border-bottom-color: #38bdf8;
-  border-left-color: #a855f7;
+  border-bottom-color: #7db5a6;
+  border-left-color: #c49b66;
   animation: spinOrbitReverse 0.45s linear infinite;
 }
 
@@ -79,16 +79,16 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  background: linear-gradient(135deg, #d98a5b, #6ca898);
 }
 
 .destPill {
   padding: 5px 14px;
   border-radius: 999px;
-  background: rgba(99, 102, 241, 0.14);
-  border: 1px solid rgba(99, 102, 241, 0.35);
-  color: #e0e7ff;
-  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
+  background: rgba(217, 138, 91, 0.14);
+  border: 1px solid rgba(217, 138, 91, 0.35);
+  color: #f3e5d8;
+  font-family: var(--font-heading, var(--font-heading));
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -96,9 +96,9 @@
 }
 
 [data-theme='light'] .destPill {
-  background: rgba(79, 70, 229, 0.1);
-  border: 1px solid rgba(79, 70, 229, 0.25);
-  color: #4f46e5;
+  background: rgba(158, 76, 36, 0.1);
+  border: 1px solid rgba(158, 76, 36, 0.25);
+  color: #9e4c24;
 }
 
 @keyframes spinOrbit {

@@ -7,34 +7,33 @@
   contain: strict;
 }
 
+/* Restrained warm ambient tone — no neon blobs */
 .glowPrimary {
   position: absolute;
-  top: -18%;
-  left: -12%;
-  width: 65vw;
-  height: 65vw;
-  max-width: 720px;
-  max-height: 720px;
-  background: radial-gradient(circle, rgba(99, 102, 241, 0.14) 0%, rgba(99, 102, 241, 0.04) 45%, transparent 72%);
-  transform: translateZ(0);
+  top: -22%;
+  right: -12%;
+  width: 58vw;
+  height: 58vw;
+  max-width: 680px;
+  max-height: 680px;
+  background: radial-gradient(circle, rgba(217, 138, 91, 0.06) 0%, transparent 70%);
 }
 
 .glowSecondary {
   position: absolute;
-  bottom: -20%;
-  right: -10%;
-  width: 60vw;
-  height: 60vw;
-  max-width: 680px;
-  max-height: 680px;
-  background: radial-gradient(circle, rgba(34, 211, 238, 0.11) 0%, rgba(168, 85, 247, 0.04) 45%, transparent 72%);
-  transform: translateZ(0);
+  bottom: -24%;
+  left: -12%;
+  width: 54vw;
+  height: 54vw;
+  max-width: 640px;
+  max-height: 640px;
+  background: radial-gradient(circle, rgba(108, 168, 152, 0.045) 0%, transparent 70%);
 }
 
 [data-theme='light'] .glowPrimary {
-  background: radial-gradient(circle, rgba(79, 70, 229, 0.09) 0%, rgba(79, 70, 229, 0.02) 50%, transparent 72%);
+  background: radial-gradient(circle, rgba(158, 76, 36, 0.045) 0%, transparent 70%);
 }
 
 [data-theme='light'] .glowSecondary {
-  background: radial-gradient(circle, rgba(8, 145, 178, 0.08) 0%, rgba(124, 58, 237, 0.02) 50%, transparent 72%);
+  background: radial-gradient(circle, rgba(47, 111, 98, 0.035) 0%, transparent 70%);
 }

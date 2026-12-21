@@ -44,7 +44,7 @@ const Footer = () => {
               />
             </button>
             <p className={styles.tagline}>
-              Full Stack &amp; Frontend Developer crafting scalable web applications and intelligent systems.
+              Full-stack developer studying BCA at CVMU, building web apps with React, Node.js, and Python.
             </p>
             <div className={styles.footerSocial}>
               {linkedinLink && (

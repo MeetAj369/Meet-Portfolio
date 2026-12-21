@@ -47,7 +47,7 @@
   font-size: 6rem;
   font-weight: 900;
   font-family: monospace;
-  color: rgba(99, 102, 241, 0.04);
+  color: rgba(217, 138, 91, 0.04);
   pointer-events: none;
   white-space: nowrap;
   user-select: none;
@@ -56,12 +56,12 @@
 [data-theme='light'] .card {
   background: rgba(255, 255, 255, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 16px 45px rgba(79, 70, 229, 0.08), inset 0 2px 2px #ffffff;
+  box-shadow: 0 16px 45px rgba(158, 76, 36, 0.08), inset 0 2px 2px #ffffff;
 }
 
 [data-theme='light'] .card:hover {
   background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 22px 55px rgba(79, 70, 229, 0.16), inset 0 2px 2px #ffffff;
+  box-shadow: 0 22px 55px rgba(158, 76, 36, 0.16), inset 0 2px 2px #ffffff;
 }
 
 .left {
@@ -110,14 +110,14 @@
   font-size: 0.9rem;
   text-decoration: none;
   transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease;
-  box-shadow: 0 4px 18px rgba(99, 102, 241, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 18px rgba(217, 138, 91, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4);
   border: none;
   cursor: pointer;
 }
 
 .btnPrimary:hover {
   transform: translateY(-2.5px) scale(1.02);
-  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.65);
+  box-shadow: 0 10px 30px rgba(217, 138, 91, 0.65);
   color: #fff;
 }
 
@@ -148,7 +148,7 @@
   border-color: var(--accent-primary);
   color: var(--accent-primary);
   transform: translateY(-2px) scale(1.02);
-  box-shadow: var(--glass-specular-hover), 0 6px 18px rgba(99, 102, 241, 0.25);
+  box-shadow: var(--glass-specular-hover), 0 6px 18px rgba(217, 138, 91, 0.25);
 }
 
 .btnOutline:active {
@@ -176,7 +176,7 @@
 
 [data-theme='light'] .item {
   background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(79, 70, 229, 0.14);
+  border: 1px solid rgba(158, 76, 36, 0.14);
 }
 
 .item:hover {
@@ -195,7 +195,7 @@
   justify-content: center;
   color: #fff;
   flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 12px rgba(217, 138, 91, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.35);
 }
 
 .itemVal {
@@ -271,7 +271,7 @@
   width: 100%;
   max-width: 960px;
   height: 90vh;
-  background: var(--bg-card, rgba(13, 22, 44, 0.94));
+  background: var(--bg-card, rgba(23, 25, 30, 0.94));
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-xl);
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55), var(--glass-specular);
@@ -283,8 +283,8 @@
 
 [data-theme='light'] .modalCard {
   background: rgba(255, 255, 255, 0.98);
-  border: 1px solid rgba(79, 70, 229, 0.2);
-  box-shadow: 0 25px 60px rgba(79, 70, 229, 0.25);
+  border: 1px solid rgba(158, 76, 36, 0.2);
+  box-shadow: 0 25px 60px rgba(158, 76, 36, 0.25);
 }
 
 .modalHeader {
@@ -367,7 +367,7 @@
 
 .modalBtnPrimary:hover {
   color: #fff;
-  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.4);
+  box-shadow: 0 4px 14px rgba(217, 138, 91, 0.4);
 }
 
 .modalCloseBtn {
@@ -399,7 +399,7 @@
 }
 
 [data-theme='light'] .modalBody {
-  background: #f8fafc;
+  background: #f9f7f3;
 }
 
 .pdfFrame {

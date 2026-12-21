@@ -1,5 +1,5 @@
 .container {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2.25rem;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -21,82 +21,51 @@
 }
 
 .title {
-  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
-  font-size: 2.75rem;
-  font-weight: 800;
-  margin: 0 0 0.5rem 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  margin: 0 0 0.65rem 0;
   letter-spacing: -0.025em;
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--text-primary);
   display: inline-block;
   position: relative;
 }
 
 .line {
-  height: 4px;
-  width: 0;
-  background: var(--accent-gradient);
-  border-radius: var(--radius-full, 999px);
-  margin-bottom: 1rem;
-  box-shadow: 0 0 16px rgba(99, 102, 241, 0.6);
-  animation: expandLine 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  height: 2px;
+  width: 36px;
+  background: var(--accent-primary);
+  border-radius: 2px;
+  margin-bottom: 0.9rem;
 }
 
 .subtitle {
   color: var(--text-secondary);
-  font-family: var(--font-body, 'Inter', sans-serif);
-  font-size: 1.125rem;
-  max-width: 620px;
+  font-family: var(--font-body);
+  font-size: 1.02rem;
+  max-width: 580px;
   margin: 0;
   line-height: 1.6;
   font-weight: 400;
 }
 
-@keyframes expandLine {
-  from {
-    width: 0;
-    opacity: 0;
-  }
-  to {
-    width: 72px;
-    opacity: 1;
-  }
-}
-
 @media (max-width: 768px) {
   .container {
-    margin-bottom: 2.5rem;
+    margin-bottom: 1.85rem;
   }
 
-  .title {
-    font-size: 2.1rem;
-    word-break: break-word;
-    overflow-wrap: break-word;
-  }
-  
   .subtitle {
-    font-size: 1rem;
-    overflow-wrap: break-word;
+    font-size: 0.96rem;
   }
 }
 
 @media (max-width: 480px) {
   .container {
-    margin-bottom: 2rem;
+    margin-bottom: 1.6rem;
   }
 
-  .title {
-    font-size: clamp(1.65rem, 6.5vw, 1.95rem);
-    word-break: break-word;
-    overflow-wrap: break-word;
-  }
-  
   .subtitle {
-    font-size: 0.925rem;
-    line-height: 1.5;
+    font-size: 0.92rem;
     padding: 0 4px;
-    overflow-wrap: break-word;
   }
 }

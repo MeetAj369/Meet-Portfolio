@@ -53,23 +53,23 @@ Email:    contact@meetportfolio.dev`
 const CORE_STRENGTHS = [
   {
     icon: Zap,
-    title: 'MERN & Full-Stack Architecture',
-    description: 'Building high-velocity React 19 & Next.js 16 frontends backed by Node.js/Express, Python FastAPI & REST APIs.'
+    title: 'Full-Stack Web Apps',
+    description: 'React 19 and Next.js 16 frontends paired with Node.js, Express, Python FastAPI, and clean REST APIs.'
   },
   {
     icon: Award,
-    title: 'GenOS & Hackathon Proven',
-    description: 'Shipped GenOS (11-era MERN + AI live OS) and CareerSync (49+ paths across 18 PostgreSQL tables at TechSprint 2.0).'
+    title: 'Shipped Projects & Hackathons',
+    description: 'Built GenOS, HP Expense Tracker, and CareerSync (49+ paths across 18 PostgreSQL tables at TechSprint 2.0).'
   },
   {
     icon: Cpu,
-    title: 'AI-Augmented Engineering',
-    description: 'IIT Bombay AI/ML certified; integrating SSE LLM streams, Gemini/Claude models, and semantic vector search.'
+    title: 'Search & LLM Workflows',
+    description: 'MongoDB Vector Search and IIT Bombay AI/ML certified, with hands-on SSE streaming and RAG fallbacks.'
   },
   {
     icon: Database,
     title: 'MongoDB, PostgreSQL & MySQL',
-    description: 'Designing indexed NoSQL schemas with $facet analytics alongside normalized 3NF SQL architectures.'
+    description: 'Comfortable modeling document collections with $facet pipelines as well as normalized SQL schemas.'
   }
 ];
 
@@ -81,8 +81,8 @@ const About = () => {
     <section id="about" className={styles.about} ref={aboutRef} aria-label="About Me">
       <div className={styles.container}>
         <div className={styles.sectionHeader}>
-          <h2 className={styles.title}>About Me</h2>
-          <p className={styles.subtitle}>Engineering Scalable Web Applications &amp; Intelligent Systems</p>
+          <h2 className={styles.title}>About</h2>
+          <p className={styles.subtitle}>Background, stack, and how I like to build.</p>
         </div>
 
         <div className={styles.content}>
@@ -116,8 +116,8 @@ const About = () => {
                 <span className={styles.beaconDot} />
               </div>
               <div className={styles.radarText}>
-                <span className={styles.radarLabel}>ACTIVE R&amp;D:</span>
-                <span className={styles.radarContent}>GenOS AI • Next.js 16 App Router • Python FastAPI • MongoDB &amp; PostgreSQL</span>
+                <span className={styles.radarLabel}>Currently learning:</span>
+                <span className={styles.radarContent}>Next.js 16, Python FastAPI, MongoDB Vector Search &amp; PostgreSQL</span>
               </div>
             </div>
           </div>

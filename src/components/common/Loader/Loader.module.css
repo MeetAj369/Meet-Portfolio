@@ -4,7 +4,7 @@
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: var(--bg-primary, #0f172a);
+  background-color: var(--bg-primary, #18181b);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -36,11 +36,11 @@
   inset: 0;
   border-radius: 50%;
   border: 4px solid transparent;
-  border-top-color: var(--accent-primary, #6366f1);
-  border-right-color: var(--accent-secondary, #22d3ee);
+  border-top-color: var(--accent-primary, #d98a5b);
+  border-right-color: var(--accent-secondary, #6ca898);
   animation: spin 1.8s linear infinite;
   z-index: 1;
-  box-shadow: 0 0 30px rgba(99, 102, 241, 0.25);
+  box-shadow: 0 0 30px rgba(217, 138, 91, 0.25);
 }
 
 .ring2 {
@@ -48,12 +48,12 @@
   inset: 20px;
   border-radius: 50%;
   border: 4px solid transparent;
-  border-bottom-color: var(--accent-tertiary, #a855f7);
-  border-left-color: var(--accent-primary, #6366f1);
+  border-bottom-color: var(--accent-tertiary, #c49b66);
+  border-left-color: var(--accent-primary, #d98a5b);
   animation: spin 2.2s linear infinite reverse;
   z-index: 1;
   opacity: 0.8;
-  box-shadow: 0 0 20px rgba(168, 85, 247, 0.25);
+  box-shadow: 0 0 20px rgba(196, 155, 102, 0.25);
 }
 
 .logo {
@@ -74,7 +74,7 @@
 
 .logoFallback {
   z-index: 2;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-size: 5rem;
   font-weight: 800;
   background: var(--accent-gradient, linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%));
@@ -93,32 +93,32 @@
 @keyframes float-fallback {
   0%, 100% {
     transform: translateY(0) scale(1);
-    filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
+    filter: drop-shadow(0 0 20px rgba(217, 138, 91, 0.5));
   }
   50% {
     transform: translateY(-12px) scale(1.1);
-    filter: drop-shadow(0 0 45px rgba(34, 211, 238, 0.9));
+    filter: drop-shadow(0 0 45px rgba(108, 168, 152, 0.9));
   }
 }
 
 @keyframes float-dark {
   0%, 100% {
     transform: translateY(0) scale(1);
-    filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
+    filter: drop-shadow(0 0 20px rgba(217, 138, 91, 0.5));
   }
   50% {
     transform: translateY(-12px) scale(1.1);
-    filter: drop-shadow(0 0 45px rgba(34, 211, 238, 0.9));
+    filter: drop-shadow(0 0 45px rgba(108, 168, 152, 0.9));
   }
 }
 
 @keyframes float-light {
   0%, 100% {
     transform: translateY(0) scale(1);
-    filter: invert(1) drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
+    filter: invert(1) drop-shadow(0 0 20px rgba(217, 138, 91, 0.5));
   }
   50% {
     transform: translateY(-12px) scale(1.1);
-    filter: invert(1) drop-shadow(0 0 45px rgba(34, 211, 238, 0.9));
+    filter: invert(1) drop-shadow(0 0 45px rgba(108, 168, 152, 0.9));
   }
 }

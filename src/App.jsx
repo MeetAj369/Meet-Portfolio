@@ -149,15 +149,15 @@ function App() {
           className={styles.aiFabBtn}
           onClick={() => setAiState({ mount: true, openOnMount: true })}
           onMouseEnter={() => setAiState((prev) => (prev.mount ? prev : { ...prev, mount: true }))}
-          title="Ask Meet's AI Anything"
-          aria-label="Ask Meet's AI Assistant"
+          title="Ask about Meet"
+          aria-label="Ask about Meet"
         >
           <span className={styles.aiFabIconWrap}>
             <Bot size={20} className={styles.aiBotIcon} />
           </span>
           <span className={styles.aiFabLabel}>
             <span className={styles.aiLiveDot} />
-            Ask Meet&apos;s AI
+            Ask about Meet
           </span>
           <span className={styles.aiFabBadge}>
             <Sparkles size={12} />

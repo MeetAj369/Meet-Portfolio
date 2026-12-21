@@ -19,7 +19,7 @@
   width: 2px;
   background: var(--accent-gradient);
   transform: translateX(-50%);
-  box-shadow: 0 0 16px rgba(99, 102, 241, 0.5), 0 0 32px rgba(34, 211, 238, 0.25);
+  box-shadow: 0 0 16px rgba(217, 138, 91, 0.5), 0 0 32px rgba(108, 168, 152, 0.25);
 }
 
 .timelineItem {
@@ -50,16 +50,16 @@
   border: 3px solid var(--bg-primary);
   border-radius: 50%;
   z-index: 1;
-  box-shadow: 0 0 16px rgba(99, 102, 241, 0.75), 0 0 30px rgba(34, 211, 238, 0.35);
+  box-shadow: 0 0 16px rgba(217, 138, 91, 0.75), 0 0 30px rgba(108, 168, 152, 0.35);
   animation: dotPulseGlow 2.8s ease-in-out infinite;
 }
 
 @keyframes dotPulseGlow {
   0%, 100% {
-    box-shadow: 0 0 12px rgba(99, 102, 241, 0.7), 0 0 24px rgba(34, 211, 238, 0.3);
+    box-shadow: 0 0 12px rgba(217, 138, 91, 0.7), 0 0 24px rgba(108, 168, 152, 0.3);
   }
   50% {
-    box-shadow: 0 0 20px rgba(99, 102, 241, 0.95), 0 0 40px rgba(34, 211, 238, 0.55);
+    box-shadow: 0 0 20px rgba(217, 138, 91, 0.95), 0 0 40px rgba(108, 168, 152, 0.55);
   }
 }
 
@@ -100,7 +100,7 @@
 [data-theme='light'] .timelineCard {
   background: rgba(255, 255, 255, 0.8);
   border: 1px solid rgba(255, 255, 255, 0.95);
-  box-shadow: 0 10px 25px rgba(79, 70, 229, 0.08), inset 0 1.5px 1.5px #ffffff;
+  box-shadow: 0 10px 25px rgba(158, 76, 36, 0.08), inset 0 1.5px 1.5px #ffffff;
 }
 
 .timelineCard:hover {
@@ -112,7 +112,7 @@
 
 [data-theme='light'] .timelineCard:hover {
   background: rgba(255, 255, 255, 0.95);
-  box-shadow: 0 16px 35px rgba(79, 70, 229, 0.16), inset 0 2px 2px #ffffff;
+  box-shadow: 0 16px 35px rgba(158, 76, 36, 0.16), inset 0 2px 2px #ffffff;
 }
 
 .timelineIcon {
@@ -125,7 +125,7 @@
   justify-content: center;
   color: #fff;
   margin-bottom: 14px;
-  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 15px rgba(217, 138, 91, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.4);
 }
 
 .timelineItem:nth-child(odd) .timelineIcon {
@@ -174,8 +174,8 @@
 
 [data-theme='light'] .timelinePeriod,
 [data-theme='light'] .timelineLocation {
-  background: rgba(79, 70, 229, 0.05);
-  border-color: rgba(79, 70, 229, 0.12);
+  background: rgba(158, 76, 36, 0.05);
+  border-color: rgba(158, 76, 36, 0.12);
 }
 
 .currentBadge {
