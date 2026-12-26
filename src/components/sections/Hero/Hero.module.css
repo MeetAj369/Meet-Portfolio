@@ -641,25 +641,25 @@
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
-    gap: 16px;
+    gap: 14px;
   }
   .right {
-    order: -1;
+    order: 0;
     width: 100%;
-    padding-top: 0;
-    margin-bottom: 4px;
+    padding-top: 6px;
+    margin-bottom: 0;
   }
   .showcaseWrap {
-    gap: 16px;
+    gap: 12px;
   }
   .photoCard {
-    width: 245px;
-    height: 245px;
-    border-radius: 26px;
+    width: 210px;
+    height: 210px;
+    border-radius: 22px;
     padding: 6px;
   }
   .innerFrame {
-    border-radius: 20px;
+    border-radius: 17px;
   }
   .techPillGrid {
     width: 290px;
@@ -702,21 +702,43 @@
 
 @media (max-width: 480px) {
   .hero {
-    padding-top: 78px;
+    padding-top: 76px;
     padding-bottom: 24px;
   }
+  .left {
+    gap: 12px;
+  }
+  .badge {
+    padding: 6px 14px;
+    font-size: 0.78rem;
+  }
+  .greeting {
+    margin-bottom: -8px;
+    font-size: 0.96rem;
+  }
   .name {
-    font-size: clamp(2rem, 8vw, 2.5rem);
+    font-size: clamp(2.15rem, 9vw, 2.65rem);
     letter-spacing: -0.025em;
   }
+  .bio {
+    font-size: 0.92rem;
+    line-height: 1.56;
+  }
+  .currentlyBanner {
+    padding: 10px 14px;
+  }
+  .currentlyText {
+    font-size: 0.82rem;
+    line-height: 1.48;
+  }
   .photoCard {
-    width: 210px;
-    height: 210px;
-    border-radius: 22px;
+    width: 184px;
+    height: 184px;
+    border-radius: 20px;
     padding: 5px;
   }
   .innerFrame {
-    border-radius: 17px;
+    border-radius: 15px;
   }
   .statusBadge {
     padding: 6px 16px;

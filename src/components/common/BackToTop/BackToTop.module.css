@@ -43,9 +43,13 @@
 
 @media (max-width: 768px) {
   .backToTop {
-    bottom: max(20px, env(safe-area-inset-bottom, 20px));
-    right: 74px;
-    width: 42px;
-    height: 42px;
+    bottom: max(64px, calc(env(safe-area-inset-bottom, 0px) + 64px));
+    right: max(15px, env(safe-area-inset-right, 15px));
+    width: 36px;
+    height: 36px;
+  }
+
+  .backToTop.visible {
+    opacity: 0.9;
   }
 }

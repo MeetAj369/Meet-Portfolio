@@ -41,7 +41,7 @@ Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer - ME
 - **HP TechPulse (IT Asset Lifecycle)** - [GitHub](https://github.com/MeetAj369/HP-TechPulse)
 - **HP Mobile Store (E-Commerce & POS)** - [Live](https://meetaj369.github.io/HP_MobileStore_Final/) · [GitHub](https://github.com/MeetAj369/HP_MobileStore_Final)
 - **AI Chat Assistant** - [GitHub](https://github.com/MeetAj369/AI-Chat-Assistant)
-- **Personal Developer Portfolio** - [Live](https://meetportfolio.dev/) · [GitHub](https://github.com/MeetAj369/Meet-Portfolio)
+- **Personal Developer Portfolio** - [Live](https://meetportfolio.dev/)
 
 ## Tech Stack
 

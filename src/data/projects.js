@@ -212,7 +212,7 @@ const { theme, toggleTheme } = useTheme();`,
       'Interactive CLI card and built-in Ask about Meet assistant with voice input/readout',
       'Automated GitHub Actions CI/CD deployment to custom domain meetportfolio.dev'
     ],
-    github: 'https://github.com/MeetAj369/Meet-Portfolio',
+    github: null,
     liveDemo: 'https://meetportfolio.dev/',
     image: '/uploads/live-meet-portfolio.webp',
     logo: '/uploads/logo.webp',

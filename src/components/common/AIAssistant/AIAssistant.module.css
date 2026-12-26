@@ -906,20 +906,21 @@
   }
 
   .fabBtn {
-    bottom: max(18px, env(safe-area-inset-bottom, 18px)) !important;
-    right: max(16px, env(safe-area-inset-right, 16px)) !important;
+    bottom: max(12px, env(safe-area-inset-bottom, 12px)) !important;
+    right: max(12px, env(safe-area-inset-right, 12px)) !important;
     z-index: 99999 !important;
     padding: 0 !important;
-    width: 48px !important;
-    height: 48px !important;
+    width: 42px !important;
+    height: 42px !important;
     justify-content: center !important;
     border-radius: 50% !important;
-    box-shadow: 0 8px 22px rgba(158, 76, 36, 0.52) !important;
+    opacity: 0.92 !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.32) !important;
   }
 
   .fabIconWrap {
-    width: 48px !important;
-    height: 48px !important;
+    width: 42px !important;
+    height: 42px !important;
     border-radius: 50% !important;
     background: transparent !important;
     border: none !important;
