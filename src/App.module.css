@@ -93,3 +93,16 @@
     display: none;
   }
 }
+
+@media (max-width: 360px) {
+  .aiFabBtn {
+    bottom: max(10px, env(safe-area-inset-bottom, 10px));
+    right: max(10px, env(safe-area-inset-right, 10px));
+    width: 38px;
+    height: 38px;
+  }
+  .aiFabIconWrap {
+    width: 38px;
+    height: 38px;
+  }
+}

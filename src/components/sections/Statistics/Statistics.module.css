@@ -146,3 +146,20 @@
     letter-spacing: 0.06em;
   }
 }
+
+@media (max-width: 360px) {
+  .statsGrid {
+    gap: 8px;
+  }
+  .statCard {
+    padding: 14px 6px;
+  }
+  .statValue {
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+  .statLabel {
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+  }
+}

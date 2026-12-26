@@ -1,6 +1,6 @@
 .counter {
   font-family: var(--font-heading);
-  font-size: 3rem;
+  font-size: inherit;
   font-weight: 700;
   background: var(--accent-gradient, linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%));
   -webkit-background-clip: text;
@@ -9,10 +9,4 @@
   font-variant-numeric: tabular-nums;
   display: inline-block;
   line-height: 1.2;
-}
-
-@media (max-width: 768px) {
-  .counter {
-    font-size: 2.5rem;
-  }
 }

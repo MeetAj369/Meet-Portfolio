@@ -940,3 +940,17 @@
     display: none !important;
   }
 }
+
+@media (max-width: 360px) {
+  .fabBtn {
+    bottom: max(10px, env(safe-area-inset-bottom, 10px)) !important;
+    right: max(10px, env(safe-area-inset-right, 10px)) !important;
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  .fabIconWrap {
+    width: 38px !important;
+    height: 38px !important;
+  }
+}
