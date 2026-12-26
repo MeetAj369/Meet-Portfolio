@@ -183,10 +183,13 @@ const Projects = () => {
                         className={`${styles.projectBtn} ${styles.projectBtnPrimary}`}
                         onClick={(e) => e.stopPropagation()}
                       >
-                        <ExternalLink size={16} /> Live Working App
+                        <ExternalLink size={16} /> Live Demo
                       </a>
                     )}
                   </div>
+                  {project.liveNote && (
+                    <p className={styles.liveNote}>{project.liveNote}</p>
+                  )}
                 </div>
               </div>
               ))}
@@ -266,10 +269,13 @@ const Projects = () => {
                 )}
                 {selectedProject.liveDemo && selectedProject.liveDemo !== '#' && (
                   <a href={selectedProject.liveDemo} target="_blank" rel="noopener noreferrer" className={`${styles.projectBtn} ${styles.projectBtnPrimary}`}>
-                    <ExternalLink size={18} /> Open Live Working App
+                    <ExternalLink size={18} /> Open Live Demo
                   </a>
                 )}
               </div>
+              {selectedProject.liveNote && (
+                <p className={styles.liveNoteModal}>{selectedProject.liveNote}</p>
+              )}
             </div>
           )}
         </Modal>

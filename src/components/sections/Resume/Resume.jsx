@@ -9,8 +9,8 @@ const RESUME_URL = '/uploads/Meet_Chauhan_Resume.pdf';
 const highlights = [
   { icon: Briefcase, label: 'Full Stack', desc: 'MERN, Next.js & Python' },
   { icon: GraduationCap, label: 'BCA (8.73)', desc: 'Charutar Vidya Mandal Univ' },
-  { icon: Award, label: '9+ Certs', desc: 'MongoDB, IIT Bombay AI & SQL' },
-  { icon: FileText, label: '7+ Projects', desc: 'Expense Tracker, GenOS & more' },
+  { icon: Award, label: '4 Certs', desc: 'MongoDB, IIT Bombay & Anthropic' },
+  { icon: FileText, label: '8 Projects', desc: 'OmniBridge, Expense Tracker & more' },
 ];
 
 const Resume = () => {

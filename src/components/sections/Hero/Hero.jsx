@@ -22,7 +22,8 @@ import { scrollToSection } from '../../../utils/helpers';
 
 const MARQUEE_ITEMS = [
   { icon: Wallet, label: 'HP Expense Tracker (MERN + PWA)' },
-  { icon: Sparkles, label: 'GenOS Live (MERN + AI)' },
+  { icon: Terminal, label: 'OmniBridge (WebRTC + Socket.IO)' },
+  { icon: Sparkles, label: 'GenOS (MERN + AI)' },
   { icon: Code2, label: 'React 19 & Next.js 16' },
   { icon: Rocket, label: 'TechSprint 2.0 Hackathon' },
   { icon: GraduationCap, label: '8.73 / 10 CGPA @ CVMU' },
@@ -90,7 +91,7 @@ const Hero = () => {
               <span className={styles.currentlyTag}>Recently</span>
             </div>
             <p className={styles.currentlyText}>
-              Shipped <strong>HP Expense Tracker</strong> (MERN + offline PWA) and <strong>GenOS</strong>, built <strong>CareerSync</strong> for TechSprint 2.0, and earned the <strong>MongoDB Vector Search</strong> badge.
+              Shipped <strong>HP Expense Tracker</strong> (MERN + PWA), <strong>OmniBridge</strong> (WebRTC + Socket.IO), and <strong>GenOS</strong>, built <strong>CareerSync</strong> for TechSprint 2.0, and earned the <strong>MongoDB Vector Search</strong> badge.
             </p>
           </div>
 

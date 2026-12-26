@@ -111,7 +111,7 @@ const Footer = () => {
 
         <div className={styles.bottomBar}>
           <div>&copy; {getCurrentYear()} Meet Chauhan. All rights reserved.</div>
-          <div>Built by Meet AJ ❤️</div>
+          <div>Designed and developed by Meet Chauhan</div>
         </div>
       </div>
     </footer>

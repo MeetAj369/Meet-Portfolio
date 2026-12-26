@@ -32,14 +32,16 @@ Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer - ME
 11. **Contact** - Primary channels, direct message form, availability status, and WhatsApp link
 12. **Footer** - Quick navigation, branded contact links, and copyright
 
-## Featured Projects
+## Projects (8)
 
-- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** - [Live](https://hp-expense-tracker.onrender.com) · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
+- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** - [Live](https://hp-expense-tracker.onrender.com) *(Render free tier: ~30-60s wake-up)* · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
+- **OmniBridge (Phone-to-Laptop Remote, Camera & File Drop)** - [Live](https://omnibridge.tech) *(Render free tier: ~30-60s wake-up)*
 - **GenOS (Generational Intelligence OS)** - [Live](https://meetaj369.github.io/GenOS/) · [GitHub](https://github.com/MeetAj369/GenOS)
 - **CareerSync (TechSprint 2.0 Hackathon)** - Next.js 16, React 19, FastAPI & PostgreSQL
-- **HP TechPulse (Enterprise IT Asset Lifecycle)** - [GitHub](https://github.com/MeetAj369/HP-TechPulse)
+- **HP TechPulse (IT Asset Lifecycle)** - [GitHub](https://github.com/MeetAj369/HP-TechPulse)
 - **HP Mobile Store (E-Commerce & POS)** - [Live](https://meetaj369.github.io/HP_MobileStore_Final/) · [GitHub](https://github.com/MeetAj369/HP_MobileStore_Final)
 - **AI Chat Assistant** - [GitHub](https://github.com/MeetAj369/AI-Chat-Assistant)
+- **Personal Developer Portfolio** - [Live](https://meetportfolio.dev/) · [GitHub](https://github.com/MeetAj369/Meet-Portfolio)
 
 ## Tech Stack
 

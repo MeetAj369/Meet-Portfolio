@@ -17,11 +17,12 @@ import styles from './AIAssistant.module.css';
 
 const QUICK_PROMPTS = [
   { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker - his WealthPulse MERN + PWA finance app." },
-  { label: "🌐 GenOS (MERN + AI Live)", query: "Tell me about GenOS - his live generational intelligence platform." },
+  { label: "📱 OmniBridge (WebRTC + Socket.IO)", query: "Tell me about OmniBridge - his phone-to-laptop remote, camera & file drop app." },
+  { label: "🌐 GenOS (MERN + AI)", query: "Tell me about GenOS - his generational intelligence platform." },
   { label: "🚀 CareerSync (Hackathon)", query: "What did Meet build in the TechSprint 2.0 Hackathon?" },
   { label: "💡 Why Hire Meet?", query: "Why should we hire Meet for a Full-Stack developer role?" },
   { label: "🛠️ Tech Stack & MERN/Python", query: "What are his strongest database & backend skills?" },
-  { label: "📄 Download Resume (PDF)", query: "Where can I view & download Meet's verified Resume?" },
+  { label: "📄 Download Resume (PDF)", query: "Where can I view & download Meet's Resume?" },
   { label: "🎓 Education & CGPA", query: "What is Meet's academic history & CGPA?" }
 ];
 
@@ -36,10 +37,11 @@ const getAIResponse = (query) => {
 
   if (isGreeting) {
     return {
-      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's personal AI assistant. I can walk you through his latest live MERN + PWA/AI platforms (**HP Personal Expense Tracker**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
+      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's portfolio assistant. I can walk you through his latest web apps (**HP Personal Expense Tracker**, **OmniBridge**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
-        { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
+        { label: 'Open OmniBridge (Live)', url: 'https://omnibridge.tech' },
+        { label: 'Open Expense Tracker (Live)', url: 'https://hp-expense-tracker.onrender.com' },
+        { label: 'Open GenOS (Live)', url: 'https://meetaj369.github.io/GenOS/' },
         { label: 'View All Projects', onClick: () => scrollToSection('projects') }
       ]
     };
@@ -312,6 +314,25 @@ const getAIResponse = (query) => {
     };
   }
 
+  // 11b. OmniBridge
+  if (
+    q.includes('omnibridge') ||
+    q.includes('omni bridge') ||
+    q.includes('touchpad') ||
+    q.includes('webrtc') ||
+    q.includes('remote') ||
+    q.includes('camera') ||
+    q.includes('file drop')
+  ) {
+    return {
+      text: `📱 **OmniBridge (Phone-to-Laptop Remote, Camera & File Drop)**:\n\n• **Zero phone install**: Scan a QR code or enter a pairing code to connect your phone to your laptop.\n• **4 modes**: Presentation clicker + talk timer, Transfer (two-way SHA-256 verified files up to 100 MB + session clipboard), Remote touchpad/keyboard/air-mouse, and live WebRTC Camera (144p to 4K with PiP & snapshot).\n• **Stack**: React 19, Socket.IO, WebRTC, Node.js, Express, MongoDB, PWA, plus Windows helper.\n• **Note**: Hosted on Render free tier - first visit may take up to a minute while the server wakes up.`,
+      actions: [
+        { label: 'Open OmniBridge (Live)', url: 'https://omnibridge.tech' },
+        { label: 'View in Projects', onClick: () => scrollToSection('projects') }
+      ]
+    };
+  }
+
   // 12. Projects Overview
   if (
     q.includes('project') ||
@@ -322,11 +343,11 @@ const getAIResponse = (query) => {
     q.includes('app')
   ) {
     return {
-      text: `💻 **Meet's Key Engineering Projects**:\n\n1. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet atomic ledgers, 0–100 health score & offline support.\n2. **GenOS (Live MERN + AI App)**: Generational Intelligence OS spanning 11 eras (1883–2069), SSE AI debates & 6D DNA radar profiler.\n3. **CareerSync**: AI Career Navigation Platform (Next.js 16, React 19, FastAPI, PostgreSQL, 49+ career paths).\n4. **HP TechPulse**: Enterprise IT Asset Lifecycle & Gadget Health platform with digital QR Passports & WDV depreciation.\n5. **HP Mobile Store & AI Chat Assistant**: Full-stack e-commerce POS & real-time SSE AI chat.`,
+      text: `💻 **Meet's 8 Projects**:\n\n1. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet ledgers & offline support *(Render free tier: ~30-60s wake-up)*.\n2. **OmniBridge (Live WebRTC + Socket.IO)**: QR-paired phone-to-laptop touchpad, slide clicker, live camera & SHA-256 file drop *(Render free tier: ~30-60s wake-up)*.\n3. **GenOS (Live MERN + AI)**: Generational guide across 11 eras (1883-2069) with SSE debates & cited Pew/McCrindle boundaries.\n4. **CareerSync**: TechSprint 2.0 platform (Next.js 16, FastAPI, PostgreSQL, 49+ career paths).\n5. **HP TechPulse, HP Mobile Store, AI Chat Assistant & Developer Portfolio**.`,
       actions: [
-        { label: 'Open Live Expense Tracker', url: 'https://hp-expense-tracker.onrender.com' },
-        { label: 'Open Live GenOS App', url: 'https://meetaj369.github.io/GenOS/' },
-        { label: 'View All Featured Projects', onClick: () => scrollToSection('projects') }
+        { label: 'Open OmniBridge (Live)', url: 'https://omnibridge.tech' },
+        { label: 'Open Expense Tracker (Live)', url: 'https://hp-expense-tracker.onrender.com' },
+        { label: 'View All 8 Projects', onClick: () => scrollToSection('projects') }
       ]
     };
   }
@@ -346,10 +367,10 @@ const getAIResponse = (query) => {
     q.includes('data science')
   ) {
     return {
-      text: `🏆 **Meet's Verified Certifications**:\n\n1. **Building AI-Powered Search with MongoDB Vector Search** - MongoDB, Inc. (Dec 2026 · Credly Verified)\n2. **Artificial Intelligence (AI)** - Techfest @IIT Bombay\n3. **Machine Learning (ML)** - Techfest @IIT Bombay\n4. **Claude AI** - AI-Assisted Coding, Debugging & Developer Workflows (Anthropic)\n5. **Data Science** - Data Analysis & Visualization Fundamentals\n6. **Web Development & SQL Database Management** - Full Stack, Relational Schemas & Normalization`,
+      text: `🏆 **Meet's 4 Verified Certifications**:\n\n1. **Building AI-Powered Search with MongoDB Vector Search** - MongoDB, Inc. (Dec 2026 · Credly Verified)\n2. **Artificial Intelligence (AI)** - Techfest @IIT Bombay (2026)\n3. **Machine Learning (ML)** - Techfest @IIT Bombay (2026)\n4. **Claude AI** - AI-Assisted Coding, Debugging & Development Workflows - Anthropic (2025)`,
       actions: [
         { label: 'Verify MongoDB Credly Badge', url: 'https://www.credly.com/badges/9c86e183-0701-462c-b0cc-f588eddd556d' },
-        { label: 'View Verified Credentials', onClick: () => scrollToSection('certifications') }
+        { label: 'View Certifications', onClick: () => scrollToSection('certifications') }
       ]
     };
   }

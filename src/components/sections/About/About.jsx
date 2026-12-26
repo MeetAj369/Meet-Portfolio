@@ -36,10 +36,10 @@ const TERMINAL_COMMANDS = [
   },
   {
     cmd: 'meet --projects',
-    output: `Flagship: HP Expense Tracker - MERN + PWA Finance OS (Live)
-Live AI:  GenOS - 11-Era MERN + AI OS (Live)
-Hackathon: CareerSync - 49+ Career Paths (Next+FastAPI)
-Systems:  HP TechPulse (QR Passports) & HP Mobile Store`
+    output: `Live:     HP Expense Tracker (MERN + PWA, Render)
+Live:     OmniBridge (WebRTC + Socket.IO, omnibridge.tech)
+Live:     GenOS (11-era MERN + AI, GitHub Pages)
+More:     CareerSync, HP TechPulse, HP Mobile Store`
   },
   {
     cmd: 'meet --status',

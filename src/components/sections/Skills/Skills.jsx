@@ -116,7 +116,7 @@ const Skills = () => {
                     <div 
                       key={`${skill.name}-${index}`} 
                       className={styles.techChip}
-                      title={`${skill.name} • ${skill.level}% Proficiency`}
+                      title={skill.name}
                     >
                       <div className={styles.chipIconWrap}>
                         {skill.icon && skill.icon.startsWith('http') ? (
@@ -142,7 +142,6 @@ const Skills = () => {
                         </span>
                       </div>
                       <span className={styles.chipName}>{skill.name}</span>
-                      <span className={styles.chipLevel}>{skill.level}%</span>
                     </div>
                   ))}
                 </div>

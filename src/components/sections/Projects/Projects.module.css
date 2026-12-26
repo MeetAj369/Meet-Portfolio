@@ -621,6 +621,21 @@
   transform: translateY(1px) scale(0.97);
 }
 
+.liveNote {
+  margin: 10px 0 0 0;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  color: var(--text-tertiary);
+}
+
+.liveNoteModal {
+  margin: 10px 0 0 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
 .showMoreWrap {
   display: flex;
   justify-content: center;

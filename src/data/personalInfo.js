@@ -10,7 +10,7 @@ export const personalInfo = {
   github: 'https://github.com/MeetAj369',
   portfolio: 'https://meetportfolio.dev/',
   resumePath: '/uploads/Meet_Chauhan_Resume.pdf',
-  about: `I'm a BCA student at Charutar Vidya Mandal University (8.73 CGPA) focused on full-stack web development with React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Python FastAPI. Most of my learning happens by shipping real apps end to end - from database schema design and APIs to responsive frontends - like HP Expense Tracker, GenOS, CareerSync, and HP TechPulse.`,
+  about: `I'm a BCA student at Charutar Vidya Mandal University (8.73 CGPA) focused on full-stack web development with React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Python FastAPI. Most of my learning happens by shipping real apps end to end - from database schema design and APIs to responsive frontends - like HP Expense Tracker, OmniBridge, GenOS, CareerSync, and HP TechPulse.`,
   roles: [
     'Full-Stack Developer',
     'React & Next.js Developer',
@@ -45,10 +45,10 @@ export const socialLinks = [
 ];
 
 export const stats = [
-  { label: 'Projects Built', value: 15, suffix: '+', icon: 'FolderGit2' },
-  { label: 'Certificates Earned', value: 9, suffix: '+', icon: 'Award' },
-  { label: 'Technologies', value: 18, suffix: '+', icon: 'Code2' },
+  { label: 'Projects Shown', value: 8, suffix: '', icon: 'FolderGit2' },
+  { label: 'Verified Certificates', value: 4, suffix: '', icon: 'Award' },
+  { label: 'Skills & Tools', value: 36, suffix: '', icon: 'Code2' },
+  { label: 'Public GitHub Repos', value: 10, suffix: '', icon: 'GitCommitHorizontal' },
   { label: 'Learning Hours', value: 600, suffix: '+', icon: 'Clock' },
-  { label: 'Git Commits', value: 250, suffix: '+', icon: 'GitCommitHorizontal' },
   { label: 'Degree CGPA', value: 8.73, suffix: '/10', icon: 'GraduationCap' },
 ];
