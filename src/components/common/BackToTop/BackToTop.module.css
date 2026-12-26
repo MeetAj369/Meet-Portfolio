@@ -43,10 +43,10 @@
 
 @media (max-width: 768px) {
   .backToTop {
-    bottom: max(64px, calc(env(safe-area-inset-bottom, 0px) + 64px));
-    right: max(15px, env(safe-area-inset-right, 15px));
-    width: 36px;
-    height: 36px;
+    bottom: max(14px, env(safe-area-inset-bottom, 14px));
+    right: max(14px, env(safe-area-inset-right, 14px));
+    width: 38px;
+    height: 38px;
   }
 
   .backToTop.visible {

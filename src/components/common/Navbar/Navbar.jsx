@@ -13,7 +13,8 @@ import {
   GraduationCap,
   FileText,
   Mail,
-  Download
+  Download,
+  Bot
 } from 'lucide-react';
 import styles from './Navbar.module.css';
 import ThemeToggle from '../ThemeToggle/ThemeToggle';
@@ -32,7 +33,7 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact', icon: Mail },
 ];
 
-const Navbar = ({ theme, toggleTheme, activeSection }) => {
+const Navbar = ({ theme, toggleTheme, activeSection, onOpenAI }) => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -203,6 +204,17 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
         </nav>
 
         <div className={styles.actions}>
+          {onOpenAI && (
+            <button
+              type="button"
+              className={styles.mobileAiBtn}
+              onClick={onOpenAI}
+              aria-label="Ask about Meet"
+              title="Ask about Meet"
+            >
+              <Bot size={19} />
+            </button>
+          )}
           <ThemeToggle theme={theme} toggleTheme={toggleTheme} />
           <button
             type="button"

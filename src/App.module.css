@@ -70,13 +70,8 @@
   display: none;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 900px) {
   .aiFabBtn {
-    bottom: 16px;
-    right: 16px;
-    padding: 9px;
-  }
-  .aiFabLabel {
-    display: none;
+    display: none !important;
   }
 }

@@ -906,16 +906,7 @@
   }
 
   .fabBtn {
-    bottom: max(12px, env(safe-area-inset-bottom, 12px)) !important;
-    right: max(12px, env(safe-area-inset-right, 12px)) !important;
-    z-index: 99999 !important;
-    padding: 0 !important;
-    width: 42px !important;
-    height: 42px !important;
-    justify-content: center !important;
-    border-radius: 50% !important;
-    opacity: 0.92 !important;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.32) !important;
+    display: none !important;
   }
 
   .fabIconWrap {
