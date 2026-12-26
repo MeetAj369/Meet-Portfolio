@@ -10,7 +10,7 @@ export const personalInfo = {
   github: 'https://github.com/MeetAj369',
   portfolio: 'https://meetportfolio.dev/',
   resumePath: '/uploads/Meet_Chauhan_Resume.pdf',
-  about: `I'm a BCA student at Charutar Vidya Mandal University (8.73 CGPA) focused on full-stack web development with React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Python FastAPI. Most of my learning happens by shipping real apps end to end - from database schema design and APIs to responsive frontends - like HP Expense Tracker, OmniBridge, GenOS, CareerSync, and HP TechPulse.`,
+  about: `I'm a BCA student at Charutar Vidya Mandal University (8.73 CGPA) focused on full-stack web development with React, Next.js, Node.js, Express, MongoDB, PostgreSQL, and Python FastAPI. Most of my learning happens by shipping real apps end to end - from database schema design and APIs to responsive frontends - like OmniBridge, HP Expense Tracker, GenOS, CareerSync, and HP TechPulse.`,
   roles: [
     'Full-Stack Developer',
     'React & Next.js Developer',

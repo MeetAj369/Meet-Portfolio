@@ -36,8 +36,8 @@ const TERMINAL_COMMANDS = [
   },
   {
     cmd: 'meet --projects',
-    output: `Live:     HP Expense Tracker (MERN + PWA, Render)
-Live:     OmniBridge (WebRTC + Socket.IO, omnibridge.tech)
+    output: `Live:     OmniBridge (WebRTC + Socket.IO, omnibridge.tech)
+Live:     HP Expense Tracker (MERN + PWA, Render)
 Live:     GenOS (11-era MERN + AI, GitHub Pages)
 More:     CareerSync, HP TechPulse, HP Mobile Store`
   },
@@ -59,7 +59,7 @@ const CORE_STRENGTHS = [
   {
     icon: Award,
     title: 'Shipped Projects & Hackathons',
-    description: 'Built GenOS, HP Expense Tracker, and CareerSync (49+ paths across 18 PostgreSQL tables at TechSprint 2.0).'
+    description: 'Built OmniBridge, HP Expense Tracker, GenOS, and CareerSync (49+ paths across 18 PostgreSQL tables at TechSprint 2.0).'
   },
   {
     icon: Cpu,

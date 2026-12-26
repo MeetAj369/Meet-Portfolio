@@ -1,5 +1,30 @@
 export const projects = [
   {
+    id: 8,
+    title: 'OmniBridge - Phone-to-Laptop Remote, Camera & File Drop',
+    fileName: 'omnibridge.js',
+    codeSnippet: `// QR-paired real-time room across phone & laptop
+socket.emit('room:mode', { roomCode, mode: 'camera' });
+// Modes: Presentation | Transfer (SHA-256) | Remote | WebRTC Camera`,
+    description: 'Built OmniBridge, a cross-device web ecosystem that turns any phone into a wireless touchpad, presentation clicker, live WebRTC camera (144p to 4K), and SHA-256 verified file drop for a laptop with zero app install on the phone - scan a QR code or enter a pairing code to connect. Supports four synchronized modes (Presentation with talk timer, Transfer with up to 100 MB relay & session clipboard, Remote touchpad with shortcuts & air-mouse, and Camera with Float Mini / PiP / Snapshot), backed by Node.js, Express, Socket.IO, WebRTC, MongoDB, and a Windows helper.',
+    shortDescription: 'QR-paired MERN + WebRTC + Socket.IO web app turning your phone into a wireless touchpad, slide clicker, live camera & SHA-256 file drop with no phone install.',
+    technologies: ['React 19', 'Socket.IO', 'WebRTC', 'Node.js', 'Express', 'MongoDB', 'PWA'],
+    features: [
+      'Zero-install phone pairing via QR code or typed room code with clean leave/reset flow',
+      'Presentation mode: Next/Back clicker, talk timer with 1-minute buzz alert & blank screen',
+      'Transfer mode: two-way SHA-256 verified file drop (up to 100 MB relay) & session clipboard',
+      'Remote mode: touchpad, two-finger scroll, keyboard, media controls & air-mouse via Windows helper',
+      'Camera mode: live front/back phone camera (144p to 4K) with Stage, Float Mini, PiP & PNG snapshot',
+      'Node.js + Express + Socket.IO + MongoDB/Mongoose backend with local Windows helper & Render deploy'
+    ],
+    github: null,
+    liveDemo: 'https://omnibridge.tech',
+    liveNote: 'Free hosting (Render) - first visit may take up to a minute while the server wakes up.',
+    image: '/uploads/live-omnibridge.webp',
+    featured: true,
+    category: 'Real-Time / Full Stack'
+  },
+  {
     id: 1,
     title: 'HP Personal Expense Tracker - WealthPulse MERN & PWA Finance OS',
     fileName: 'nlpParser.js',
@@ -25,31 +50,6 @@ const tx = parseQuickEntry('₹595 fuel UPI Shell pump', {
     image: '/uploads/live-hp-expensetracker.webp',
     featured: true,
     category: 'Financial / Full Stack'
-  },
-  {
-    id: 8,
-    title: 'OmniBridge - Phone-to-Laptop Remote, Camera & File Drop',
-    fileName: 'omnibridge.js',
-    codeSnippet: `// QR-paired real-time room across phone & laptop
-socket.emit('room:mode', { roomCode, mode: 'camera' });
-// Modes: Presentation | Transfer (SHA-256) | Remote | WebRTC Camera`,
-    description: 'Built OmniBridge, a cross-device web ecosystem that turns any phone into a wireless touchpad, presentation clicker, live WebRTC camera (144p to 4K), and SHA-256 verified file drop for a laptop with zero app install on the phone - scan a QR code or enter a pairing code to connect. Supports four synchronized modes (Presentation with talk timer, Transfer with up to 100 MB relay & session clipboard, Remote touchpad with shortcuts & air-mouse, and Camera with Float Mini / PiP / Snapshot), backed by Node.js, Express, Socket.IO, WebRTC, MongoDB, and a Windows helper.',
-    shortDescription: 'QR-paired MERN + WebRTC + Socket.IO web app turning your phone into a wireless touchpad, slide clicker, live camera & SHA-256 file drop with no phone install.',
-    technologies: ['React 19', 'Socket.IO', 'WebRTC', 'Node.js', 'Express', 'MongoDB', 'PWA'],
-    features: [
-      'Zero-install phone pairing via QR code or typed room code with clean leave/reset flow',
-      'Presentation mode: Next/Back clicker, talk timer with 1-minute buzz alert & blank screen',
-      'Transfer mode: two-way SHA-256 verified file drop (up to 100 MB relay) & session clipboard',
-      'Remote mode: touchpad, two-finger scroll, keyboard, media controls & air-mouse via Windows helper',
-      'Camera mode: live front/back phone camera (144p to 4K) with Stage, Float Mini, PiP & PNG snapshot',
-      'Node.js + Express + Socket.IO + MongoDB/Mongoose backend with local Windows helper & Render deploy'
-    ],
-    github: null,
-    liveDemo: 'https://omnibridge.tech',
-    liveNote: 'Free hosting (Render) - first visit may take up to a minute while the server wakes up.',
-    image: '/uploads/live-omnibridge.webp',
-    featured: true,
-    category: 'Real-Time / Full Stack'
   },
   {
     id: 2,

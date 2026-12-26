@@ -34,8 +34,8 @@ Live portfolio website of **Meet Chauhan** (Full Stack & Frontend Developer - ME
 
 ## Projects (8)
 
-- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** - [Live](https://hp-expense-tracker.onrender.com) *(Render free tier: ~30-60s wake-up)* · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
 - **OmniBridge (Phone-to-Laptop Remote, Camera & File Drop)** - [Live](https://omnibridge.tech) *(Render free tier: ~30-60s wake-up)*
+- **HP Personal Expense Tracker (WealthPulse MERN + PWA)** - [Live](https://hp-expense-tracker.onrender.com) *(Render free tier: ~30-60s wake-up)* · [GitHub](https://github.com/MeetAj369/HP-Expense-Tracker)
 - **GenOS (Generational Intelligence OS)** - [Live](https://meetaj369.github.io/GenOS/) · [GitHub](https://github.com/MeetAj369/GenOS)
 - **CareerSync (TechSprint 2.0 Hackathon)** - Next.js 16, React 19, FastAPI & PostgreSQL
 - **HP TechPulse (IT Asset Lifecycle)** - [GitHub](https://github.com/MeetAj369/HP-TechPulse)

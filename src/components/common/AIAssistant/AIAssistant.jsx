@@ -16,8 +16,8 @@ import { personalInfo } from '../../../data/personalInfo';
 import styles from './AIAssistant.module.css';
 
 const QUICK_PROMPTS = [
-  { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker - his WealthPulse MERN + PWA finance app." },
   { label: "📱 OmniBridge (WebRTC + Socket.IO)", query: "Tell me about OmniBridge - his phone-to-laptop remote, camera & file drop app." },
+  { label: "💰 HP Expense Tracker (MERN+PWA)", query: "Tell me about HP Personal Expense Tracker - his WealthPulse MERN + PWA finance app." },
   { label: "🌐 GenOS (MERN + AI)", query: "Tell me about GenOS - his generational intelligence platform." },
   { label: "🚀 CareerSync (Hackathon)", query: "What did Meet build in the TechSprint 2.0 Hackathon?" },
   { label: "💡 Why Hire Meet?", query: "Why should we hire Meet for a Full-Stack developer role?" },
@@ -37,7 +37,7 @@ const getAIResponse = (query) => {
 
   if (isGreeting) {
     return {
-      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's portfolio assistant. I can walk you through his latest web apps (**HP Personal Expense Tracker**, **OmniBridge**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
+      text: `Hello there! 👋 How can I help you today?\n\nI'm Meet's portfolio assistant. I can walk you through his latest web apps (**OmniBridge**, **HP Personal Expense Tracker**, **GenOS**), **CareerSync** (TechSprint 2.0), **HP TechPulse**, his stack (**React 19, MERN, Next.js 16, Python FastAPI**), or how to get in touch!`,
       actions: [
         { label: 'Open OmniBridge (Live)', url: 'https://omnibridge.tech' },
         { label: 'Open Expense Tracker (Live)', url: 'https://hp-expense-tracker.onrender.com' },
@@ -343,7 +343,7 @@ const getAIResponse = (query) => {
     q.includes('app')
   ) {
     return {
-      text: `💻 **Meet's 8 Projects**:\n\n1. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet ledgers & offline support *(Render free tier: ~30-60s wake-up)*.\n2. **OmniBridge (Live WebRTC + Socket.IO)**: QR-paired phone-to-laptop touchpad, slide clicker, live camera & SHA-256 file drop *(Render free tier: ~30-60s wake-up)*.\n3. **GenOS (Live MERN + AI)**: Generational guide across 11 eras (1883-2069) with SSE debates & cited Pew/McCrindle boundaries.\n4. **CareerSync**: TechSprint 2.0 platform (Next.js 16, FastAPI, PostgreSQL, 49+ career paths).\n5. **HP TechPulse, HP Mobile Store, AI Chat Assistant & Developer Portfolio**.`,
+      text: `💻 **Meet's 8 Projects**:\n\n1. **OmniBridge (Live WebRTC + Socket.IO)**: QR-paired phone-to-laptop touchpad, slide clicker, live camera & SHA-256 file drop *(Render free tier: ~30-60s wake-up)*.\n2. **HP Personal Expense Tracker (Live MERN + PWA)**: WealthPulse finance OS with 1-line NLP entry, multi-wallet ledgers & offline support *(Render free tier: ~30-60s wake-up)*.\n3. **GenOS (Live MERN + AI)**: Generational guide across 11 eras (1883-2069) with SSE debates & cited Pew/McCrindle boundaries.\n4. **CareerSync**: TechSprint 2.0 platform (Next.js 16, FastAPI, PostgreSQL, 49+ career paths).\n5. **HP TechPulse, HP Mobile Store, AI Chat Assistant & Developer Portfolio**.`,
       actions: [
         { label: 'Open OmniBridge (Live)', url: 'https://omnibridge.tech' },
         { label: 'Open Expense Tracker (Live)', url: 'https://hp-expense-tracker.onrender.com' },

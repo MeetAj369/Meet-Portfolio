@@ -19,7 +19,7 @@ const BUILD_PILLARS = [
       'Mobile-first layouts tested across phones and desktops',
       'JWT sessions, service workers & clean API routing'
     ],
-    proofProject: 'HP Expense Tracker & GenOS',
+    proofProject: 'OmniBridge, HP Expense Tracker & GenOS',
     proofTarget: 'projects',
     tech: ['React 19', 'Next.js 16', 'TypeScript', 'Tailwind CSS 4', 'Vite']
   },

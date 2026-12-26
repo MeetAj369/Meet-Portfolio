@@ -16,7 +16,7 @@ export const experiences = [
     organization: 'Personal & Academic Builds',
     period: '2024 - Present',
     location: 'Anand, Gujarat, India',
-    description: 'Built and deployed full-stack MERN, PWA, WebRTC, and AI web apps including HP Personal Expense Tracker (WealthPulse finance OS with NLP quick entry, multi-wallet ledgers & offline sync), OmniBridge (QR-paired phone-to-laptop remote, camera & file drop), GenOS (11-era platform with SSE debates), HP TechPulse (IT asset lifecycle & QR Gadget Passports), and HP Mobile Store POS.',
+    description: 'Built and deployed full-stack MERN, PWA, WebRTC, and AI web apps including OmniBridge (QR-paired phone-to-laptop remote, camera & file drop), HP Personal Expense Tracker (WealthPulse finance OS with NLP quick entry, multi-wallet ledgers & offline sync), GenOS (11-era platform with SSE debates), HP TechPulse (IT asset lifecycle & QR Gadget Passports), and HP Mobile Store POS.',
     type: 'project',
     icon: 'Code2',
     current: true
