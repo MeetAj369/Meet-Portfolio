@@ -72,6 +72,24 @@
 
 @media (max-width: 900px) {
   .aiFabBtn {
-    display: none !important;
+    bottom: max(14px, env(safe-area-inset-bottom, 14px));
+    right: max(14px, env(safe-area-inset-right, 14px));
+    padding: 0;
+    width: 42px;
+    height: 42px;
+    justify-content: center;
+    border-radius: 50%;
+    opacity: 0.92;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  }
+  .aiFabIconWrap {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: transparent;
+  }
+  .aiFabLabel,
+  .aiFabBadge {
+    display: none;
   }
 }

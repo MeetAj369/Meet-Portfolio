@@ -482,12 +482,6 @@ const AIAssistant = ({ initialOpen = false }) => {
   };
 
   useEffect(() => {
-    const handleOpenEvent = () => setIsOpen(true);
-    window.addEventListener('open-ai-assistant', handleOpenEvent);
-    return () => window.removeEventListener('open-ai-assistant', handleOpenEvent);
-  }, []);
-
-  useEffect(() => {
     if (isOpen) {
       scrollToBottom();
     }

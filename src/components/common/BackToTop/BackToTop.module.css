@@ -41,12 +41,12 @@
   box-shadow: var(--shadow-md) !important;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .backToTop {
-    bottom: max(14px, env(safe-area-inset-bottom, 14px));
-    right: max(14px, env(safe-area-inset-right, 14px));
-    width: 38px;
-    height: 38px;
+    bottom: max(68px, calc(env(safe-area-inset-bottom, 0px) + 68px));
+    right: max(17px, env(safe-area-inset-right, 17px));
+    width: 36px;
+    height: 36px;
   }
 
   .backToTop.visible {

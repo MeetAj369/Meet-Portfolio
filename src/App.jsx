@@ -85,11 +85,6 @@ function App() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [toggleTheme]);
 
-  const handleOpenAI = () => {
-    setAiState({ mount: true, openOnMount: true });
-    window.dispatchEvent(new CustomEvent('open-ai-assistant'));
-  };
-
   return (
     <div className={styles.app}>
       <PageTransition />
@@ -100,7 +95,6 @@ function App() {
         theme={theme}
         toggleTheme={toggleTheme}
         activeSection={activeSection}
-        onOpenAI={handleOpenAI}
       />
 
       <main className={styles.mainViewport}>
