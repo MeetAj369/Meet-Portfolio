@@ -237,15 +237,15 @@
   box-shadow: 0 20px 45px rgba(158, 76, 36, 0.18), inset 0 2px 2px #ffffff;
 }
 
-/* Developer Window IDE Header */
+/* Clean Project Card Header */
 .windowHeader {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
   padding: 11px 16px;
-  background: rgba(10, 16, 32, 0.88);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border);
   font-family: var(--font-mono, var(--font-mono));
 }
 
@@ -253,24 +253,6 @@
   background: rgba(239, 236, 230, 0.95);
   border-bottom: 1px solid rgba(158, 76, 36, 0.1);
 }
-
-.windowControls {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
-
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  display: inline-block;
-}
-
-.dotRed { background: #ff5f56; }
-.dotYellow { background: #ffbd2e; }
-.dotGreen { background: #27c93f; }
 
 .windowTab {
   display: flex;
@@ -502,16 +484,20 @@
 }
 
 .featuredBadge {
-  background: linear-gradient(135deg, #f59e0b, #d97706);
-  color: #fff;
-  padding: 2px 8px;
+  background: rgba(217, 138, 91, 0.14);
+  color: var(--accent-text);
+  border: 1px solid rgba(217, 138, 91, 0.3);
+  padding: 2px 9px;
   border-radius: var(--radius-full);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   flex-shrink: 0;
-  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+}
+
+[data-theme='light'] .featuredBadge {
+  background: rgba(158, 76, 36, 0.1);
+  border-color: rgba(158, 76, 36, 0.25);
 }
 
 .projectDesc {

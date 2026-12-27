@@ -92,13 +92,8 @@ const Projects = () => {
                 onMouseMove={handleSpotlightMove}
                 onMouseLeave={handleSpotlightLeave}
               >
-                {/* Developer Window Header Mockup */}
+                {/* Clean Card Header Bar */}
                 <div className={styles.windowHeader}>
-                  <div className={styles.windowControls}>
-                    <span className={`${styles.dot} ${styles.dotRed}`} />
-                    <span className={`${styles.dot} ${styles.dotYellow}`} />
-                    <span className={`${styles.dot} ${styles.dotGreen}`} />
-                  </div>
                   <div className={styles.windowTab}>
                     <Code size={13} className={styles.tabIcon} />
                     <span>{project.fileName || 'app.tsx'}</span>

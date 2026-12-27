@@ -174,11 +174,6 @@ const About = () => {
             {/* Interactive Developer Terminal */}
             <div className={styles.terminalCard}>
               <div className={styles.terminalHeader}>
-                <div className={styles.terminalControls}>
-                  <span className={`${styles.termDot} ${styles.termRed}`} />
-                  <span className={`${styles.termDot} ${styles.termYellow}`} />
-                  <span className={`${styles.termDot} ${styles.termGreen}`} />
-                </div>
                 <div className={styles.terminalTitle}>
                   <TerminalIcon size={14} className={styles.termIcon} />
                   <span>meet@cvmu:~ (zsh)</span>

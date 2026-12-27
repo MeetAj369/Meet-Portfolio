@@ -179,11 +179,10 @@
 }
 
 .currentlyTag {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--accent-text);
-  text-transform: uppercase;
 }
 
 [data-theme='light'] .currentlyTag {
