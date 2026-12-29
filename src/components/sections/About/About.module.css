@@ -437,27 +437,6 @@
   border-bottom: 1px solid var(--border-subtle);
 }
 
-.terminalControls {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-}
-
-.termDot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  display: inline-block;
-  background: var(--text-tertiary);
-  opacity: 0.35;
-}
-
-.termRed,
-.termYellow,
-.termGreen {
-  background: var(--text-tertiary);
-}
-
 .terminalTitle {
   display: flex;
   align-items: center;

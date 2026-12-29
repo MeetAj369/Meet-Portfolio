@@ -3,9 +3,36 @@
   min-height: 100vh;
 }
 
+.skipLink {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 100100;
+  padding: 10px 16px;
+  border-radius: var(--radius-full);
+  background: var(--ink-btn-bg);
+  color: var(--ink-btn-fg);
+  border: 2px solid var(--accent-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: top 0.16s ease;
+}
+
+.skipLink:focus,
+.skipLink:focus-visible {
+  top: 14px;
+  outline: none;
+}
+
 .mainViewport {
   width: 100%;
   overflow-x: clip;
+}
+
+.mainViewport:focus {
+  outline: none;
 }
 
 .aiFabBtn {

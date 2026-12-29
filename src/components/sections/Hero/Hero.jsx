@@ -192,7 +192,7 @@ const Hero = () => {
               </div>
               <div className={styles.techPill}>
                 <Sparkles size={15} className={styles.pillIcon} />
-                <span>GenOS &amp; AI</span>
+                <span>OmniBridge &amp; AI</span>
               </div>
               <div className={styles.techPill}>
                 <Database size={15} className={styles.pillIcon} />

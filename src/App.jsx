@@ -87,6 +87,9 @@ function App() {
 
   return (
     <div className={styles.app}>
+      <a href="#main-content" className={styles.skipLink}>
+        Skip to main content
+      </a>
       <PageTransition />
       <ParticleBackground />
       <ScrollProgress />
@@ -97,7 +100,7 @@ function App() {
         activeSection={activeSection}
       />
 
-      <main className={styles.mainViewport}>
+      <main id="main-content" tabIndex={-1} className={styles.mainViewport}>
         <Hero />
         <ErrorBoundary>
           <hr className="section-divider" aria-hidden="true" />
