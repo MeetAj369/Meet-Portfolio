@@ -1,3 +1,5 @@
+/* Hallmark · built: the project · redesign: polish · genre: editorial */
+/* Critique: Kept the warm charcoal/ivory Newsreader + DM Sans + copper system; lifted Hero literals into :root tokens, snapped Hero spacing to 4px, replaced catch-all transitions repo-wide, removed .fallback gradient text. */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -131,6 +133,21 @@ ul, ol { list-style: none; }
   --navbar-height: 70px;
   --navbar-bg: rgba(17, 18, 20, 0.92);
   --progress-height: 2px;
+
+  /* Semantic & Hero chrome tokens (dark) */
+  --ink-on-accent: #f9f7f3;
+  --status-bg: rgba(47, 158, 102, 0.1);
+  --status-border: rgba(47, 158, 102, 0.28);
+  --status-ink: #57c48a;
+  --status-dot: #38b272;
+  --surface-ghost: rgba(255, 255, 255, 0.04);
+  --surface-frame: var(--bg-tertiary);
+  --border-frame: rgba(255, 255, 255, 0.08);
+  --accent-soft-bg: rgba(217, 138, 91, 0.12);
+  --accent-soft-border: rgba(217, 138, 91, 0.28);
+  --shadow-subtle-raise: 0 4px 12px rgba(0, 0, 0, 0.16);
+  --shadow-accent-hover: 0 8px 20px rgba(0, 0, 0, 0.28);
+  --mask-solid: #000000;
 }
 
 [data-theme='light'] {
@@ -183,6 +200,21 @@ ul, ol { list-style: none; }
   --navbar-bg: rgba(249, 247, 243, 0.94);
   --accent-secondary: #2f6f62;
   --accent-tertiary: #8a6236;
+
+  /* Semantic & Hero chrome tokens (light) */
+  --ink-on-accent: #f9f7f3;
+  --status-bg: rgba(16, 145, 96, 0.09);
+  --status-border: rgba(16, 145, 96, 0.3);
+  --status-ink: #0f6e49;
+  --status-dot: #109160;
+  --surface-ghost: rgba(24, 24, 27, 0.03);
+  --surface-frame: #efece6;
+  --border-frame: rgba(24, 24, 27, 0.08);
+  --accent-soft-bg: rgba(158, 76, 36, 0.08);
+  --accent-soft-border: rgba(158, 76, 36, 0.22);
+  --shadow-subtle-raise: 0 4px 12px rgba(24, 24, 27, 0.05);
+  --shadow-accent-hover: 0 8px 20px rgba(24, 24, 27, 0.1);
+  --mask-solid: #000000;
 }
 
 .container {
@@ -210,7 +242,7 @@ ul, ol { list-style: none; }
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-shadow), var(--glass-specular);
   border-radius: var(--radius-lg);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
 }
 
@@ -221,7 +253,7 @@ ul, ol { list-style: none; }
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-shadow), var(--glass-specular);
   border-radius: var(--radius-xl);
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
   position: relative;
   overflow: hidden;
 }
@@ -263,7 +295,7 @@ ul, ol { list-style: none; }
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--text-primary);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .liquid-pill:hover {

@@ -26,7 +26,7 @@
   align-items: start;
   gap: 44px;
   padding-top: 0;
-  padding-bottom: 18px;
+  padding-bottom: 16px;
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
@@ -36,7 +36,7 @@
 .left {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
   width: 100%;
   box-sizing: border-box;
 }
@@ -49,41 +49,35 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(34, 197, 94, 0.08);
-  border: 1px solid rgba(34, 197, 94, 0.28);
-  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.16), 0 4px 14px rgba(34, 197, 94, 0.1);
+  background: var(--status-bg);
+  border: 1px solid var(--status-border);
+  box-shadow: var(--glass-specular);
   border-radius: var(--radius-full);
-  padding: 7px 18px;
+  padding: 8px 16px;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #4ade80;
+  color: var(--status-ink);
   width: fit-content;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
 }
 [data-theme='light'] .badge {
-  background: rgba(16, 185, 129, 0.1);
-  border-color: rgba(16, 185, 129, 0.32);
-  color: #059669;
+  background: var(--status-bg);
+  border-color: var(--status-border);
+  color: var(--status-ink);
 }
 
 .dot {
-  width: 7px;
-  height: 7px;
-  background: #4ade80;
+  width: 8px;
+  height: 8px;
+  background: var(--status-dot);
   border-radius: 50%;
-  box-shadow: 0 0 8px rgba(74, 222, 128, 0.8);
-  animation: pulseDot 2s ease-in-out infinite;
-}
-@keyframes pulseDot {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.5; }
 }
 
 .greeting {
   font-size: 1.05rem;
   color: var(--text-secondary);
   font-weight: 500;
-  margin-bottom: -10px;
+  margin-bottom: -8px;
 }
 
 .name {
@@ -93,12 +87,14 @@
   line-height: 1.05;
   letter-spacing: -0.03em;
   color: var(--text-primary);
+  overflow-wrap: break-word;
+  min-width: 0;
 }
 
 .typeRow {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: clamp(1.05rem, 2.5vw, 1.35rem);
   font-weight: 500;
   min-height: 2rem;
@@ -128,12 +124,12 @@
 .currentlyBanner {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-specular), 0 4px 16px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--glass-specular), var(--shadow-subtle-raise);
   border-radius: var(--radius-lg);
-  padding: 12px 18px;
+  padding: 12px 16px;
   max-width: 540px;
   box-sizing: border-box;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
@@ -148,20 +144,20 @@
   top: 0;
   left: 0;
   bottom: 0;
-  width: 3.5px;
-  background: var(--accent-gradient);
+  width: 4px;
+  background: var(--accent-primary);
 }
 
 .currentlyBanner:hover {
   border-color: var(--accent-primary);
-  box-shadow: var(--glass-specular-hover), 0 8px 22px rgba(217, 138, 91, 0.2);
+  box-shadow: var(--glass-specular-hover), var(--shadow-accent-hover);
   transform: translateY(-2px);
 }
 
 [data-theme='light'] .currentlyBanner {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(158, 76, 36, 0.2);
-  box-shadow: 0 4px 16px rgba(158, 76, 36, 0.08), inset 0 1px 1px #ffffff;
+  background: var(--bg-secondary);
+  border: 1px solid var(--accent-soft-border);
+  box-shadow: var(--shadow-subtle-raise), var(--glass-specular);
 }
 
 .currentlyHeader {
@@ -171,11 +167,10 @@
 }
 
 .currentlyPulse {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  background: #10b981;
-  box-shadow: 0 0 8px #10b981;
+  background: var(--status-dot);
 }
 
 .currentlyTag {
@@ -255,22 +250,22 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 22px;
+  padding: 12px 20px;
   background: var(--glass-bg);
   color: var(--text-primary);
   border-radius: var(--radius-full);
   font-size: 0.92rem;
   font-weight: 600;
   border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-specular), 0 4px 14px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--glass-specular), var(--shadow-subtle-raise);
   cursor: pointer;
-  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.22s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
   text-decoration: none;
 }
 
 [data-theme='light'] .btnSecondary {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(158, 76, 36, 0.22);
+  background: var(--bg-secondary);
+  border: 1px solid var(--accent-soft-border);
 }
 
 .btnSecondary:hover {
@@ -278,7 +273,7 @@
   border-color: var(--accent-primary);
   color: var(--accent-primary);
   transform: translateY(-2px);
-  box-shadow: var(--glass-specular-hover), 0 8px 22px rgba(217, 138, 91, 0.24);
+  box-shadow: var(--glass-specular-hover), var(--shadow-accent-hover);
 }
 
 .btnGhost {
@@ -286,27 +281,27 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 22px;
-  background: rgba(255, 255, 255, 0.04);
+  padding: 12px 20px;
+  background: var(--surface-ghost);
   color: var(--text-secondary);
   border-radius: var(--radius-full);
   font-size: 0.92rem;
   font-weight: 500;
   border: 1px solid var(--border);
   cursor: pointer;
-  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease, color 0.2s ease;
+  transition: transform 0.22s ease, border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
 }
 
 [data-theme='light'] .btnGhost {
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(158, 76, 36, 0.16);
-  color: #475569;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
 }
 
 .btnGhost:hover {
   color: var(--text-primary);
   border-color: var(--accent-primary);
-  background: rgba(217, 138, 91, 0.1);
+  background: var(--accent-soft-bg);
   transform: translateY(-2px);
 }
 
@@ -327,19 +322,19 @@
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-specular);
   color: var(--text-secondary);
-  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease, background 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   text-decoration: none;
 }
 [data-theme='light'] .socialBtn {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(158, 76, 36, 0.16);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
 }
 .socialBtn:hover {
   background: var(--accent-primary);
   border-color: var(--accent-primary);
-  color: #fff;
-  transform: translateY(-3px) scale(1.06);
-  box-shadow: 0 8px 24px rgba(217, 138, 91, 0.45);
+  color: var(--ink-on-accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-accent-hover);
 }
 
 /* ---- RIGHT: COMPLETE FULL PORTRAIT + TECH PILL GRID (AS BEFORE) ---- */
@@ -357,7 +352,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 16px;
   width: fit-content;
   max-width: 100%;
 }
@@ -369,18 +364,18 @@
   width: 320px;
   height: 320px;
   padding: 8px;
-  border-radius: 26px;
+  border-radius: 24px;
   background: var(--bg-secondary);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-lg);
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+  transition: transform 0.22s ease, border-color 0.25s ease;
   will-change: transform;
 }
 
 [data-theme='light'] .photoCard {
-  background: #ffffff;
+  background: var(--bg-secondary);
   border: 1px solid var(--border);
-  box-shadow: 0 14px 36px -18px rgba(24, 24, 27, 0.2);
+  box-shadow: var(--shadow-lg);
 }
 
 .photoCard:hover {
@@ -391,15 +386,15 @@
   position: relative;
   width: 100%;
   height: 100%;
-  border-radius: 22px;
+  border-radius: 16px;
   overflow: hidden;
-  background: var(--bg-tertiary);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: var(--surface-frame);
+  border: 1px solid var(--border-frame);
 }
 
 [data-theme='light'] .innerFrame {
-  background: #efece6;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  background: var(--surface-frame);
+  border: 1px solid var(--border-frame);
 }
 
 .photo {
@@ -413,18 +408,16 @@
 .fallback {
   position: absolute;
   inset: 0;
-  border-radius: 20px;
+  border-radius: 16px;
   background: var(--bg-tertiary);
   display: none;
   align-items: center;
   justify-content: center;
   font-size: 4rem;
-  font-weight: 800;
+  font-weight: 600;
 }
 .fallback span {
-  background: var(--accent-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--accent-primary);
 }
 
 /* Status Pill cleanly below Portrait */
@@ -433,44 +426,42 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  height: 34px;
+  height: 36px;
   box-sizing: border-box;
-  padding: 6px 22px;
+  padding: 8px 20px;
   background: var(--glass-bg-elevated);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-full);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25), var(--glass-specular);
+  box-shadow: var(--shadow-subtle-raise), var(--glass-specular);
   white-space: nowrap;
   z-index: 2;
 }
 
 [data-theme='light'] .statusBadge {
-  background: #ffffff;
-  border: 1px solid rgba(158, 76, 36, 0.2);
-  box-shadow: 0 4px 14px rgba(158, 76, 36, 0.12);
+  background: var(--bg-secondary);
+  border: 1px solid var(--accent-soft-border);
+  box-shadow: var(--shadow-subtle-raise);
 }
 
 .statusDot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #10b981;
-  box-shadow: 0 0 10px #10b981;
-  animation: pulseDot 2s ease-in-out infinite;
+  background: var(--status-dot);
 }
 
 .statusText {
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--text-primary);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
 }
 
 /* 2x2 Tech Pill Grid Below Status Pill */
 .techPillGrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
+  gap: 8px;
   width: 320px;
   max-width: 100%;
   z-index: 2;
@@ -483,30 +474,30 @@
   gap: 8px;
   height: 36px;
   box-sizing: border-box;
-  padding: 8px 14px;
+  padding: 8px 12px;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-full);
   font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   color: var(--text-primary);
-  box-shadow: var(--glass-specular), 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--glass-specular), var(--shadow-subtle-raise);
   white-space: nowrap;
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.22s ease, box-shadow 0.22s ease;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 [data-theme='light'] .techPill {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(158, 76, 36, 0.16);
-  color: #18181b;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04), inset 0 1px 1px #ffffff;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-subtle-raise), var(--glass-specular);
 }
 
 .techPill:hover {
   border-color: var(--accent-primary);
   transform: translateY(-2px);
-  box-shadow: var(--glass-specular-hover), 0 8px 18px rgba(217, 138, 91, 0.25);
+  box-shadow: var(--glass-specular-hover), var(--shadow-accent-hover);
 }
 
 .pillIcon {
@@ -515,7 +506,7 @@
 }
 
 [data-theme='light'] .pillIcon {
-  color: #9e4c24;
+  color: var(--accent-primary);
 }
 
 /* ========================================================
@@ -527,8 +518,8 @@
   margin-top: 20px;
   padding: 8px 0;
   position: relative;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, var(--mask-solid) 10%, var(--mask-solid) 90%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, var(--mask-solid) 10%, var(--mask-solid) 90%, transparent 100%);
 }
 
 .marqueeTrack {
@@ -549,19 +540,19 @@
 .marqueeGroup {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding-right: 14px;
+  gap: 12px;
+  padding-right: 12px;
 }
 
 .marqueeChip {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 9px 16px;
+  padding: 8px 16px;
   border-radius: 999px;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-specular), 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--glass-specular), var(--shadow-subtle-raise);
   color: var(--text-primary);
   font-size: 0.82rem;
   font-weight: 600;
@@ -569,17 +560,15 @@
 }
 
 [data-theme='light'] .marqueeChip {
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(158, 76, 36, 0.16);
-  color: #18181b;
-  box-shadow: 0 4px 12px rgba(158, 76, 36, 0.06), inset 0 1px 1px #ffffff;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-subtle-raise), var(--glass-specular);
 }
 
 .marqueeIconWrap {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--glass-bg-subtle);
+  width: 16px;
+  height: 16px;
   color: var(--accent-text);
   display: flex;
   align-items: center;
@@ -587,13 +576,12 @@
 }
 
 [data-theme='light'] .marqueeIconWrap {
-  background: rgba(158, 76, 36, 0.08);
   color: var(--accent-primary);
 }
 
 /* Scroll indicator */
 .scrollDown {
-  margin: 10px auto 0;
+  margin: 12px auto 0;
   color: var(--text-tertiary);
   text-decoration: none;
   animation: scrollBounce 2s ease-in-out infinite;
@@ -640,12 +628,12 @@
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
-    gap: 14px;
+    gap: 16px;
   }
   .right {
     order: 0;
     width: 100%;
-    padding-top: 6px;
+    padding-top: 8px;
     margin-bottom: 0;
   }
   .showcaseWrap {
@@ -654,11 +642,11 @@
   .photoCard {
     width: 210px;
     height: 210px;
-    border-radius: 22px;
-    padding: 6px;
+    border-radius: 20px;
+    padding: 8px;
   }
   .innerFrame {
-    border-radius: 17px;
+    border-radius: 12px;
   }
   .techPillGrid {
     width: 290px;
@@ -666,7 +654,7 @@
   }
   .techPill {
     font-size: 0.75rem;
-    padding: 7px 10px;
+    padding: 8px 12px;
   }
   .typeRow {
     justify-content: center;
@@ -679,7 +667,7 @@
     width: 100%;
     text-align: center;
     line-height: 1.65;
-    padding: 0 6px;
+    padding: 0 8px;
     margin: 0 auto;
   }
   .currentlyBanner {
@@ -708,7 +696,7 @@
     gap: 12px;
   }
   .badge {
-    padding: 6px 14px;
+    padding: 8px 12px;
     font-size: 0.78rem;
   }
   .greeting {
@@ -724,7 +712,7 @@
     line-height: 1.56;
   }
   .currentlyBanner {
-    padding: 10px 14px;
+    padding: 12px 16px;
   }
   .currentlyText {
     font-size: 0.82rem;
@@ -734,13 +722,13 @@
     width: 184px;
     height: 184px;
     border-radius: 20px;
-    padding: 5px;
+    padding: 4px;
   }
   .innerFrame {
-    border-radius: 15px;
+    border-radius: 16px;
   }
   .statusBadge {
-    padding: 6px 16px;
+    padding: 8px 16px;
   }
   .statusText {
     font-size: 0.72rem;
@@ -748,33 +736,33 @@
   .techPillGrid {
     width: 100%;
     max-width: 280px;
-    gap: 7px;
+    gap: 8px;
   }
   .techPill {
     font-size: 0.72rem;
     height: 32px;
-    padding: 5px 8px;
-    gap: 5px;
+    padding: 4px 8px;
+    gap: 4px;
   }
   .cta {
     flex-direction: column;
     align-items: stretch;
-    gap: 10px;
+    gap: 12px;
     width: 100%;
   }
   .btnPrimary {
     width: 100%;
-    padding: 13px 20px;
+    padding: 12px 20px;
   }
   .secondaryActionsRow {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 12px;
     width: 100%;
   }
   .btnSecondary, .btnGhost {
     width: 100%;
-    padding: 11px 12px;
+    padding: 12px 12px;
     font-size: 0.86rem;
   }
 }
@@ -784,10 +772,10 @@
     padding-top: 68px;
   }
   .left {
-    gap: 9px;
+    gap: 8px;
   }
   .badge {
-    padding: 5px 12px;
+    padding: 4px 12px;
     font-size: 0.72rem;
   }
   .name {
@@ -810,11 +798,11 @@
     line-height: 1.42;
   }
   .btnPrimary {
-    padding: 10px 16px;
+    padding: 12px 16px;
     font-size: 0.86rem;
   }
   .btnSecondary, .btnGhost {
-    padding: 9px 8px;
+    padding: 8px 8px;
     font-size: 0.8rem;
   }
   .socialBtn {
