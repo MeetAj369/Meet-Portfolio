@@ -205,15 +205,6 @@
   display: none;
 }
 
-@keyframes glassSpecularSweep {
-  0% {
-    left: -130%;
-  }
-  100% {
-    left: 190%;
-  }
-}
-
 [data-theme='light'] .projectCard {
   background: radial-gradient(
       520px circle at var(--spot-x, 50%) var(--spot-y, 50%),

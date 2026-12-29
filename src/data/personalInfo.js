@@ -47,7 +47,7 @@ export const socialLinks = [
 export const stats = [
   { label: 'Projects Shown', value: 8, suffix: '', icon: 'FolderGit2' },
   { label: 'Verified Certificates', value: 4, suffix: '', icon: 'Award' },
-  { label: 'Skills & Tools', value: 36, suffix: '', icon: 'Code2' },
+  { label: 'Skills & Tools', value: 42, suffix: '', icon: 'Code2' },
   { label: 'Public GitHub Repos', value: 10, suffix: '', icon: 'GitCommitHorizontal' },
   { label: 'Learning Hours', value: 600, suffix: '+', icon: 'Clock' },
   { label: 'Degree CGPA', value: 8.73, suffix: '/10', icon: 'GraduationCap' },

@@ -8,12 +8,33 @@ import {
   Sparkles, 
   Layers, 
   Code,
-  CheckCircle2
+  CheckCircle2,
+  Globe,
+  Radio,
+  Video,
+  Activity,
+  ShieldCheck,
+  Search,
+  Bot,
+  Puzzle
 } from 'lucide-react';
 import styles from './Skills.module.css';
 import { skillCategories } from '../../../data/skills';
 import { useScrollReveal } from '../../../hooks/useScrollReveal';
 import { handleSpotlightMove, handleSpotlightLeave } from '../../../hooks/useCardSpotlight';
+
+const SKILL_ICON_MAP = {
+  Globe,
+  Radio,
+  Video,
+  Activity,
+  ShieldCheck,
+  Search,
+  Brain,
+  Bot,
+  Puzzle,
+  CheckCircle2
+};
 
 const CATEGORY_BADGES = {
   languages: 'Core Foundations',
@@ -118,7 +139,7 @@ const Skills = () => {
                       className={styles.techChip}
                       title={skill.name}
                     >
-                      <div className={styles.chipIconWrap}>
+                      <div className={`${styles.chipIconWrap} ${skill.icon && skill.icon.startsWith('lucide:') ? styles.chipIconWrapLucide : ''}`}>
                         {skill.icon && skill.icon.startsWith('http') ? (
                           <img 
                             src={skill.icon} 
@@ -130,16 +151,23 @@ const Skills = () => {
                             decoding="async"
                             onError={(e) => {
                               e.target.style.display = 'none';
-                              if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'inline';
+                              if (e.target.nextElementSibling) e.target.nextElementSibling.style.display = 'inline-flex';
                             }}
                           />
                         ) : null}
-                        <span
-                          className={styles.chipIconText}
-                          style={skill.icon && skill.icon.startsWith('http') ? { display: 'none' } : undefined}
-                        >
-                          {skill.icon && !skill.icon.startsWith('http') ? skill.icon : '⚡'}
-                        </span>
+                        {skill.icon && skill.icon.startsWith('lucide:') ? (
+                          (() => {
+                            const IconComp = SKILL_ICON_MAP[skill.icon.replace('lucide:', '')] || Code;
+                            return <IconComp size={16} strokeWidth={1.75} className={styles.chipIconText} />;
+                          })()
+                        ) : (
+                          <span
+                            className={styles.chipIconText}
+                            style={skill.icon && skill.icon.startsWith('http') ? { display: 'none' } : undefined}
+                          >
+                            {skill.icon && !skill.icon.startsWith('http') ? skill.icon : <Code size={15} strokeWidth={1.75} />}
+                          </span>
+                        )}
                       </div>
                       <span className={styles.chipName}>{skill.name}</span>
                     </div>

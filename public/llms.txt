@@ -1,0 +1,34 @@
+# Meet Chauhan - Full stack, AI & MERN developer
+
+> Official portfolio of Meet Chauhan, BCA undergraduate (8.73 / 10.0 CGPA) at Charutar Vidya Mandal University, Anand, Gujarat, India. Builds full-stack web applications with React 19, Next.js 16, Node.js, Express, MongoDB (Vector Search), Socket.IO, WebRTC, PostgreSQL, and Python FastAPI.
+
+Last updated: 2026-12-29
+
+## Identity & Contact
+- Name: Meet Chauhan
+- Portfolio: https://meetportfolio.dev/
+- Resume PDF: https://meetportfolio.dev/uploads/Meet_Chauhan_Resume.pdf
+- Email: contact@meetportfolio.dev
+- GitHub: https://github.com/MeetAj369 (10 public repositories)
+- LinkedIn: https://www.linkedin.com/in/meetaj0369/
+- Location: Anand, Gujarat, India (open to internships and full-time software engineering roles)
+
+## Projects (8)
+1. **OmniBridge - Phone-to-Laptop Remote, Camera & File Drop** (Live: https://omnibridge.tech; source repo private; Render free tier may take 30-60s to wake up). Stack: React 19, Socket.IO, WebRTC, Node.js, Express, MongoDB, PWA.
+2. **HP Personal Expense Tracker - WealthPulse Finance OS** (Live: https://hp-expense-tracker.onrender.com; GitHub: https://github.com/MeetAj369/HP-Expense-Tracker; Render free tier may take 30-60s to wake up). Stack: React 19, Node.js, Express, MongoDB, Tailwind CSS 4, Chart.js 4, PWA.
+3. **GenOS - Generational Intelligence & Chrono-Cultural OS** (Live: https://meetaj369.github.io/GenOS/; GitHub: https://github.com/MeetAj369/GenOS). Stack: React 19, Node.js, Express, MongoDB, Tailwind CSS 4, SSE Streaming, PWA.
+4. **CareerSync - AI Career Guidance Platform** (TechSprint 2.0 Hackathon; no dedicated public repo yet). Stack: Next.js 16, React 19, TypeScript, FastAPI, PostgreSQL (18 tables).
+5. **HP TechPulse - IT Asset Lifecycle & Health Management** (GitHub: https://github.com/MeetAj369/HP-TechPulse). Stack: PHP, MySQL (14 tables), FPDF, JavaScript.
+6. **HP Mobile Store - E-Commerce & Retail POS** (Live: https://meetaj369.github.io/HP_MobileStore_Final/; GitHub: https://github.com/MeetAj369/HP_MobileStore_Final). Stack: PHP, MySQL (7 tables), FPDF, JavaScript.
+7. **AI Chat Assistant** (GitHub: https://github.com/MeetAj369/AI-Chat-Assistant). Stack: FastAPI, Python 3.12, SSE Streaming, Web Speech API.
+8. **Personal Developer Portfolio** (Live: https://meetportfolio.dev/; repo link omitted on card). Stack: React 18, Vite 8, CSS Modules, GitHub Actions.
+
+## Education
+- Bachelor of Computer Applications (BCA), Charutar Vidya Mandal University, Anand, Gujarat (June 2024 - June 2027, CGPA: 8.73 / 10.0)
+- Foundation Programme (Computing), London South Bank University, London, UK (2023, Completed)
+
+## Verified Certifications (4)
+- Building AI-Powered Search with MongoDB Vector Search - MongoDB, Inc. (Dec 2026): https://www.credly.com/badges/9c86e183-0701-462c-b0cc-f588eddd556d
+- Artificial Intelligence (AI) - Fundamentals and Applications - Techfest @IIT Bombay (2026)
+- Machine Learning (ML) - Core Concepts and Algorithms - Techfest @IIT Bombay (2026)
+- Claude AI - AI-Assisted Coding, Debugging & Development Workflows - Anthropic (2025)

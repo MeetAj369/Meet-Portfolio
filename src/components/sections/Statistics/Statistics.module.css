@@ -104,15 +104,6 @@
   color: var(--text-secondary);
 }
 
-@keyframes shimmerSweep {
-  0% {
-    transform: translateX(-100%) rotate(25deg);
-  }
-  100% {
-    transform: translateX(300%) rotate(25deg);
-  }
-}
-
 @media (max-width: 768px) {
   .statsGrid {
     grid-template-columns: repeat(2, 1fr);
